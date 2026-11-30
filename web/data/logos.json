@@ -1,5 +1,5 @@
 {
- "note": "Casino logos: each brand's own site icon, app icon or press mark, fetched from its own domain (copied from CryptoSlotGuide, whose data/logo-sources.json records where each came from). Stake, Roobet and Razed use the larger marks this site has hosted since 2025.",
+ "note": "Casino logos: each brand's own site icon, app icon or press mark, fetched from its own domain (copied from CryptoSlotGuide, whose data/logo-sources.json records where each came from). Stake, Roobet and Razed use the larger marks this site has hosted since 2025. Sportsbet.io uses its own favicon mark (https://sportsbet.io/favicon.ico, 48px, fetched 2026-11-30): its app icon is a dark square with small text that does not read at logo size. Marks listed in lightBacking are dark on a transparent background, so they sit on a light tile.",
  "logos": {
   "roobet": "/wp-content/uploads/2025/07/roobet-logo.png",
   "stake": "/wp-content/uploads/2025/07/Untitled-design-79.png",
@@ -12,7 +12,7 @@
   "duelbits": "/assets/logos/duelbits.png",
   "rainbet": "/assets/logos/rainbet.png",
   "bitcasino-io": "/assets/logos/bitcasino-io.png",
-  "sportsbet-io": "/assets/logos/sportsbet-io.png",
+  "sportsbet-io": "/assets/logos/sportsbet-io-mark.png",
   "500-casino": "/assets/logos/500-casino.png",
   "vave": "/assets/logos/vave.png",
   "fortunejack": "/assets/logos/fortunejack.svg",
@@ -47,5 +47,8 @@
   "coincasino": "/assets/logos/coincasino.png",
   "bluff": "/assets/logos/bluff.png",
   "1win": "/assets/logos/1win.png"
- }
+ },
+ "lightBacking": [
+  "betplay"
+ ]
 }
