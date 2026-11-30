@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { CasinoMark } from "@/components/CasinoMark";
 import { useEffect, useMemo, useState } from "react";
 import { getGeo } from "@/lib/geo-client";
 import type { FinderCasino } from "@/lib/home-data";
@@ -57,7 +58,7 @@ export function CasinoFinder({ casinos }: { casinos: FinderCasino[] }) {
         {shown.map((c) => (
           <article key={c.slug} className="ccs-card ccs-lift flex min-w-0 flex-col p-5">
             <div className="flex items-center gap-3">
-              <span aria-hidden className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border-strong bg-surface-raised text-sm font-bold text-accent">{c.mono}</span>
+              <CasinoMark slug={c.slug} name={c.name} mono={c.mono} size={44} />
               <div className="min-w-0">
                 <h3 className="truncate font-semibold text-text-primary">{c.name}</h3>
                 {blocked.has(c.slug) && <p className="text-xs text-warning">Not available in your country</p>}

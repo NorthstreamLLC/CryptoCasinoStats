@@ -16,8 +16,8 @@ export default function Page() {
   const s = heroStats();
   const rtp = rtpStatus();
   const SOURCES = [
-    ["30-day deposit volume", "FairGambling, Tanzanite", "Third-party wallet attribution", "FairGambling weekly, automatically; Tanzanite by hand"],
-    ["Hot-wallet balance", "FairGambling", "Third-party wallet attribution", "Weekly, automatically"],
+    ["30-day deposit volume", "FairGambling, Tanzanite", "Third-party wallet attribution", "FairGambling daily, automatically; Tanzanite by hand"],
+    ["Hot-wallet balance", "FairGambling", "Third-party wallet attribution", "Daily, automatically"],
     ["RTP at a casino", "The casino's game page or in-game paytable", "Read by our team", rtp.overdue ? `Monthly, by hand; current set read ${fmtDate(rtp.last)}, overdue` : `Monthly, by hand; next by ${fmtDate(rtp.due)}`],
     ["Slot RTP, volatility, max win", "Studio data via slotessentials.com", "Studio-published", "With each catalogue export"],
     ["KYC, limits, fees, licence", "The casino's own terms and help pages", "Read by our team", "Re-checked periodically; each fact shows its date"],
@@ -94,14 +94,14 @@ export default function Page() {
                 <li>The two trackers can disagree for the same casino; we show both rather than pick one.</li>
               </ul>
               <p>
-                FairGambling&apos;s figures are re-read from its public casino pages every Monday; a figure that fails to read, or moves more than tenfold
+                FairGambling&apos;s figures are re-read from its public casino pages every day, and a snapshot is saved once a week for the weekly report; a figure that fails to read, or moves more than tenfold
                 in a week, is held back for a person to check rather than published. Tanzanite&apos;s figures are updated by hand. The latest run was on{" "}
                 {fmtDate(latestRun())}.
               </p>
               <h3>Totals, rankings and changes</h3>
               <ul>
                 <li>Each FairGambling deposit figure is that casino&apos;s trailing 30 days as of the day it was read, so figures read on different days cover different 30-day periods.</li>
-                <li>Totals and rankings only include figures read within {CURRENT_DAYS} days of the latest weekly run, so everything added together covers nearly the same 30 days. Older figures are shown separately with their own dates and are never added in.</li>
+                <li>Totals and rankings only include figures read within {CURRENT_DAYS} days of the latest run, so everything added together covers nearly the same 30 days. Older figures are shown separately with their own dates and are never added in.</li>
                 <li>A change (&ldquo;+4.3%&rdquo;) is only given between a casino&apos;s figures in two consecutive weekly snapshots, each read in its own week, and always with the dates it runs between.</li>
               </ul>
             </>

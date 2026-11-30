@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { CasinoMark } from "@/components/CasinoMark";
 import { useEffect, useMemo, useState } from "react";
 import { getGeo } from "@/lib/geo-client";
 
@@ -107,7 +108,7 @@ export function Directory({ rows }: { rows: DirRow[] }) {
           {list.map((r) => (
             <li key={r.slug} className="grid grid-cols-2 gap-x-4 gap-y-2 border-t border-row-divider px-4 py-4 first:border-t-0 sm:px-5 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr_1fr_1.2fr_auto] lg:items-center lg:py-3">
               <div className="col-span-2 flex min-w-0 items-center gap-3 lg:col-span-1">
-                <span aria-hidden className="ccs-num flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border-strong bg-surface-raised text-[11px] font-semibold text-accent">{r.mono}</span>
+                <CasinoMark slug={r.slug} name={r.name} mono={r.mono} size={36} />
                 <div className="min-w-0">
                   <Link href={r.path} className="block truncate font-semibold text-text-primary hover:text-accent">{r.name}</Link>
                   <span className="block truncate text-xs text-text-dim">{blocked.has(r.slug) ? <span className="text-warning">Not available in your country</span> : r.licence}</span>

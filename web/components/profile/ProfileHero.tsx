@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CountUp } from "@/components/home/CountUp";
+import { CasinoMark } from "@/components/CasinoMark";
 import { rtpStatus } from "@/lib/slots";
 import { fmtDate } from "@/lib/site";
 import type { CasinoProfileData } from "@/lib/casino-profile";
@@ -31,7 +32,7 @@ export function ProfileHero({ p, logo, tagline }: { p: CasinoProfileData; logo?:
             {logo ? (
               <Image src={logo} alt={`${o.name} logo`} width={88} height={88} priority className="h-16 w-16 shrink-0 rounded-2xl border border-border-strong object-cover sm:h-[88px] sm:w-[88px]" />
             ) : (
-              <span aria-hidden className="ccs-num flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-border-strong bg-surface-raised text-xl font-semibold text-accent sm:h-[88px] sm:w-[88px] sm:text-2xl">{o.mono}</span>
+              <CasinoMark slug={o.slug} name={o.name} mono={o.mono} size={88} className="rounded-2xl" />
             )}
             <div className="min-w-0">
               {updated && (

@@ -1,4 +1,4 @@
-# Weekly data refresh. Runs in GitHub's cloud, so it does not depend on anyone's
+# Daily data refresh (weekly report on Mondays). Runs in GitHub's cloud, so it does not depend on anyone's
 # computer being on.
 #
 # 1. If the CSG_READ_TOKEN secret is set, copies CryptoSlotGuide's shared data
@@ -6,11 +6,13 @@
 # 2. Re-reads FairGambling's public casino pages for the 30-day deposit volume
 #    and hot-wallet figures (scripts/refresh-onchain.mjs; skips anything that
 #    looks wrong and lists it in the run summary).
-# 3. Saves a dated snapshot (data/history/onchain/), which publishes that
-#    week's report at /reports/<date>/.
+# 3. Once a week (when the last snapshot is 6+ days old) saves a dated
+#    snapshot (data/history/onchain/), which publishes that week's report
+#    at /reports/<date>/.
 # 4. Type-checks and builds the whole site; only if that passes, commits the
 #    changed data to the default branch, which Vercel then deploys.
-# 5. Once Vercel reports the deploy live, pings IndexNow with every URL.
+# 5. Once Vercel reports the deploy live, pings IndexNow: every URL on a
+#    report day, otherwise just the pages whose figures changed daily.
 #
 # Nothing is committed when nothing changed or when the build fails, and a
 # failed run is emailed to the repository owner by GitHub.
@@ -18,8 +20,8 @@ name: refresh-data
 
 on:
   schedule:
-    # Mondays 06:17 UTC.
-    - cron: "17 6 * * 1"
+    # Every day 06:17 UTC; the snapshot step keeps reports weekly.
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -69,8 +71,12 @@ jobs:
         run: node scripts/refresh-onchain.mjs
 
       - name: Save weekly snapshot
+        id: snapshot
         working-directory: web
-        run: node scripts/snapshot-onchain.mjs
+        run: |
+          before=$(ls data/history/onchain | wc -l)
+          node scripts/snapshot-onchain.mjs --weekly
+          [ "$(ls data/history/onchain | wc -l)" -gt "$before" ] && echo "new=1" >> "$GITHUB_OUTPUT" || true
 
       - name: Run summary
         if: always()
@@ -94,7 +100,7 @@ jobs:
           fi
           git config user.name "crypto-casino-stats-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit -m "Weekly data refresh $(date -u +%Y-%m-%d)"
+          git commit -m "Data refresh $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do
             if git pull --rebase -q && git push; then echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"; exit 0; fi
             sleep 5
@@ -110,7 +116,12 @@ jobs:
         run: |
           for i in $(seq 1 40); do
             s=$(gh api "repos/${{ github.repository }}/commits/$SHA/statuses" --jq '[.[]|select(.context=="Vercel")][0].state' 2>/dev/null || true)
-            if [ "$s" = success ]; then sleep 20; node scripts/indexnow.mjs || echo "IndexNow ping failed (not fatal)"; exit 0; fi
+            if [ "$s" = success ]; then
+              sleep 20
+              if [ "${{ steps.snapshot.outputs.new }}" = 1 ]; then node scripts/indexnow.mjs || echo "IndexNow ping failed (not fatal)"
+              else node scripts/indexnow.mjs / /casinos/ /stake/ /roobet/ /razed/ || echo "IndexNow ping failed (not fatal)"; fi
+              exit 0
+            fi
             if [ "$s" = failure ] || [ "$s" = error ]; then echo "::error::Vercel deploy of $SHA failed"; exit 1; fi
             sleep 15
           done

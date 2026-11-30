@@ -9,7 +9,7 @@ export default function ReportsIndex() {
   const rs = reportDates().map((d) => report(d)!).filter(Boolean);
   return (
     <>
-      <DocHero eyebrow={<span>Weekly report · {rs.length} published</span>} title="Weekly crypto casino reports" lede="Every Monday we re-read the on-chain figures for every casino FairGambling covers and publish what moved: total deposits, the leaders, and the biggest risers and fallers." wide />
+      <DocHero eyebrow={<span>Weekly report · {rs.length} published</span>} title="Weekly crypto casino reports" lede="We re-read the on-chain figures for every casino FairGambling covers every day, and once a week publish what moved: total deposits, the leaders, and the biggest risers and fallers." wide />
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-3 px-4 py-12 sm:py-16 md:grid-cols-2">
         {rs.map((r, i) => (
           <Link key={r.date} href={`/reports/${r.date}/`} className={`ccs-card ccs-lift block p-6 ${i === 0 ? "ccs-card-glow md:col-span-2" : ""}`}>

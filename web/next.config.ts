@@ -37,6 +37,9 @@ const nextConfig: NextConfig = {
       // loops when they disagree.
       // Casinos the old site had at the root keep their root pages.
       { source: "/casinos/:slug(stake|roobet|razed)", destination: "/:slug/", permanent: true },
+      // WordPress's starter post and its default author page, retired.
+      { source: "/hello-world", destination: "/category/uncategorized/", permanent: true },
+      { source: "/author/user", destination: "/category/uncategorized/", permanent: true },
       // WordPress odds and ends that people or bots may still request.
       { source: "/wp-admin/:path*", destination: "/", permanent: false },
       { source: "/wp-login.php", destination: "/", permanent: false },

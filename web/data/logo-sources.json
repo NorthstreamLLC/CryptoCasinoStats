@@ -1,0 +1,246 @@
+{
+  "note": "Where each brand mark in public/assets/logos came from. Every file is the brand's own site icon, app icon or press mark, fetched from its own domain — never a logo aggregator or review site. The 12 entries below are the wallets, exchanges and stragglers fetched on 2026-09-22; the 101 casino and studio marks fetched on 2026-09-18 came from each brand's own apple-touch-icon or favicon by the same method, and their exact URLs are re-derivable with `node scripts/fetch-logos.mjs --all`. Marks whose own site publishes nothing larger stay small by necessity — Big Time Gaming (16px), NetEnt, Red Tiger, Evolution, Relax Gaming, Spribe (32px) and Stake (48px) are at their source's ceiling.",
+  "logos": {
+    "ledger": {
+      "url": "https://ledger-wp-website-s3-prd.ledger.com/uploads/2021/11/Ledger_favicon.png",
+      "size": "300x300",
+      "fetchedAt": "2026-09-22"
+    },
+    "metamask": {
+      "url": "https://metamask.io/favicons/default/apple-touch-icon.png",
+      "size": "180x180",
+      "fetchedAt": "2026-09-22"
+    },
+    "phantom": {
+      "url": "https://phantom.com/_web_platform_assets/apple-touch-icon.png",
+      "size": "180x180",
+      "fetchedAt": "2026-09-22"
+    },
+    "rabby": {
+      "url": "https://rabby.io/assets/logos/logo_twitter.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-22"
+    },
+    "trust-wallet": {
+      "url": "https://trustwallet.com/icon.svg",
+      "size": "svg",
+      "fetchedAt": "2026-09-22"
+    },
+    "kraken": {
+      "url": "https://www.kraken.com/_assets/icons/apple-touch-icon.png",
+      "size": "180x180",
+      "fetchedAt": "2026-09-22"
+    },
+    "okx": {
+      "url": "https://www.okx.com/cdn/assets/imgs/253/59830BB78B18A776.png",
+      "size": "200x200",
+      "fetchedAt": "2026-09-22"
+    },
+    "coinbase": {
+      "url": "https://www.coinbase.com/apple-touch-icon.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-22"
+    },
+    "bybit": {
+      "url": "https://announcements.bybit.com/images/favicon.ico",
+      "size": "256x256",
+      "fetchedAt": "2026-09-22",
+      "note": "256px PNG extracted from the multi-size .ico; www.bybit.com serves only a 48px BMP."
+    },
+    "kucoin": {
+      "url": "https://www.kucoin.com/logo.png",
+      "size": "144x144",
+      "fetchedAt": "2026-09-22"
+    },
+    "dara-casino": {
+      "url": "https://daracasino.com/dara512x512.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-22"
+    },
+    "nolimit-city": {
+      "url": "https://fan-cdn.nolimitcity.com/nlcboltyellow_15_4f7b3d308b.svg",
+      "size": "svg 60x60",
+      "fetchedAt": "2026-09-22",
+      "note": "The studio's own bolt mark; its site serves only a 32px favicon.ico and a wide wordmark."
+    },
+    "quickspin": {
+      "url": "https://quickspin.com/wp-content/uploads/2021/10/Profile-Picture-2.png",
+      "size": "1000x1000",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from a 16px favicon."
+    },
+    "goated": {
+      "url": "https://www.goated.com/favicon-1024x1024.png",
+      "size": "1024x1024",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 96px."
+    },
+    "7bit": {
+      "url": "https://7bitcasino.com/icons/ico_512.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 48px."
+    },
+    "nolimitcoins": {
+      "url": "https://nolimitcoins.com/nuxt-img/fav-512.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 48px."
+    },
+    "sixty6": {
+      "url": "https://sixty6.com/favicon/pwa-512x512.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 48px."
+    },
+    "fortune-wins": {
+      "url": "https://fortunewins.com/logo512.png",
+      "size": "512x512",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 80px."
+    },
+    "modo": {
+      "url": "https://modo.us/logos/modo-logo-512.webp",
+      "size": "512x512",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 32px; webp."
+    },
+    "realprize": {
+      "url": "https://realprize.com/img/120/icons/RP_App_Icon_256x256.webp",
+      "size": "256x256",
+      "fetchedAt": "2026-09-23",
+      "note": "Upgraded from 48px; webp."
+    },
+    "chumba-casino": {
+      "url": "https://chumbacasino.com/apple-touch-icon.png",
+      "size": "270x270",
+      "fetchedAt": "2026-09-23"
+    },
+    "polymarket": {
+      "url": "https://polymarket.com/icons/apple-touch-icon.png",
+      "size": "180x180",
+      "fetchedAt": "2026-09-25"
+    },
+    "draftkings": {
+      "url": "https://sportsbook.draftkings.com/static/Sportsbook_sideRail_icon_2.png",
+      "size": "200x200",
+      "fetchedAt": "2026-10-01"
+    },
+    "fanduel": {
+      "url": "https://fanduel.com/apple-touch-icon.png",
+      "size": "152x152",
+      "fetchedAt": "2026-10-01"
+    },
+    "betmgm": {
+      "url": "https://scmedia.nj.betmgm.com/$-$/5ff5107775984e9fbad8eec0b9efb25e.png",
+      "size": "32x32",
+      "fetchedAt": "2026-10-01"
+    },
+    "limitless": {
+      "url": "https://limitless.exchange/favicon.svg",
+      "size": "vector",
+      "fetchedAt": "2026-10-01"
+    },
+    "overtime": {
+      "url": "https://www.overtimemarkets.xyz/favicon.ico",
+      "size": "256x256",
+      "fetchedAt": "2026-10-01"
+    },
+    "myriad": {
+      "url": "https://myriad.markets/favicon-light.svg",
+      "size": "vector",
+      "fetchedAt": "2026-10-01"
+    },
+    "polymarket-us": {
+      "url": "https://polymarket.us/icons/android-chrome-384x384.png",
+      "size": "384x384",
+      "fetchedAt": "2026-10-01"
+    },
+    "robinhood": {
+      "url": "https://robinhood.com/us/en/rh_favicon_60.png?v=2024",
+      "size": "60x60",
+      "fetchedAt": "2026-10-01"
+    },
+    "caesars": {
+      "url": "https://www.caesarspalaceonline.com/astro-favicons/cpo-favicon-32x32.png",
+      "size": "32x32",
+      "fetchedAt": "2026-10-01"
+    },
+    "hard-rock-bet": {
+      "url": "https://www.hardrock.bet/wp-content/uploads/2026/09/favicon-300x300.png",
+      "size": "300x300",
+      "fetchedAt": "2026-10-01"
+    },
+    "bally-bet": {
+      "url": "https://play.ballybet.com/assets/common/images/favicon.png",
+      "size": "128x128",
+      "fetchedAt": "2026-10-01"
+    },
+    "circa-sports": {
+      "url": "https://www.circasports.com/wp-content/uploads/2020/06/cropped-Circa-Sports-icon-192x192.png",
+      "size": "192x192",
+      "fetchedAt": "2026-10-01"
+    },
+    "betparx": {
+      "url": "https://www.betparx.com/assets/images/touch-icons/website-betparx-primary-apple-touch-icons-020222-60x60.png",
+      "size": "60x60",
+      "fetchedAt": "2026-10-01"
+    },
+    "sporttrade": {
+      "url": "https://getsporttrade.com/favicon-32x32.png",
+      "size": "32x32",
+      "fetchedAt": "2026-10-01"
+    },
+    "prime-sportsbook": {
+      "url": "https://www.primesportsbook.com/assets/static/icon0.svg",
+      "size": "vector",
+      "fetchedAt": "2026-10-01"
+    },
+    "forecastex": {
+      "url": "https://forecastex.com/favicon.ico?favicon.3npzlfmzk_jkp.ico",
+      "size": "133x127",
+      "fetchedAt": "2026-10-05"
+    },
+    "predictit": {
+      "url": "https://cdn1.predictit.org/static/1857c6b80fc925696a64/icons/apple-touch-icon-152x152.png",
+      "size": "180x180",
+      "fetchedAt": "2026-10-05"
+    },
+    "kalshi": {
+      "url": "https://help.kalshi.com/assets/favicon",
+      "size": "192x192",
+      "fetchedAt": "2026-10-12"
+    }
+  },
+  "coins": {
+    "doge": {
+      "url": "https://dogecoin.com/apple-touch-icon.png",
+      "size": "180x180",
+      "fetchedAt": "2026-09-25"
+    }
+  },
+  "coinsNote": "Coin marks in public/assets/coins, each from the project's own site. XRP has no entry: the only mark fetchable was Ripple's, and Ripple is a company rather than the asset, so the chip falls back to the XRP glyph instead.",
+  "esports": {
+    "cs2": {
+      "url": "https://www.counter-strike.net/favicon.ico",
+      "size": "256x256",
+      "fetchedAt": "2026-10-29"
+    },
+    "dota-2": {
+      "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/global/dota2_logo_symbol.png",
+      "size": "634x591",
+      "fetchedAt": "2026-10-29"
+    },
+    "league-of-legends": {
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d3b7bd9decb1e1672dcb80be4f8bc1aa05490dc1-110x70.svg",
+      "size": "svg",
+      "fetchedAt": "2026-10-29"
+    },
+    "valorant": {
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cbf4460132cdfeb2a97fad5f9dd25ba0bc058f76-128x128.png",
+      "size": "128x128",
+      "fetchedAt": "2026-10-29"
+    }
+  },
+  "esportsNote": "Esports title marks in public/assets/logos/esports: each game's own site icon (counter-strike.net, Valve's Dota 2 CDN, the League of Legends and VALORANT sites' Riot CDN), set on a 128px square of the game's own background colour."
+}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CasinoMark } from "@/components/CasinoMark";
 import { GeoRanked } from "@/components/geo/GeoRanked";
 import type { PartnerCard } from "@/lib/partners";
 
@@ -12,7 +13,7 @@ export function PartnerCards({ cards, placement, count = 3 }: { cards: PartnerCa
     node: (
       <article className="ccs-card ccs-lift flex min-w-0 flex-col p-5">
         <div className="flex items-center gap-3">
-          <span aria-hidden className="ccs-num flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-border-strong bg-surface-raised text-xs font-semibold text-accent">{a.mono}</span>
+          <CasinoMark slug={a.slug} name={a.name} mono={a.mono} size={40} />
           <h3 className="truncate font-semibold text-text-primary">{a.name}</h3>
         </div>
         <p className="mt-3 text-sm text-text-secondary">{a.pitch}</p>

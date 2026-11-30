@@ -19,8 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ author: s
   const e = bySlug(slug);
   if (!e) return {};
   const [, a] = e;
-  // The default WordPress account has only the starter post: kept, out of the index.
-  return pageMeta(`${a.name}, Author at Crypto Casino Stats`, `Articles by ${a.name} on Crypto Casino Stats.`, `/author/${slug}/`, { noindex: slug === "user" });
+  return pageMeta(`${a.name}, Author at Crypto Casino Stats`, `Articles by ${a.name} on Crypto Casino Stats.`, `/author/${slug}/`);
 }
 
 export default async function AuthorPage({ params }: { params: Promise<{ author: string }> }) {

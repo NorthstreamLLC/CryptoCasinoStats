@@ -111,7 +111,7 @@ export function ReportView({ r }: { r: Report }) {
       <div className="mt-8 grid grid-cols-1 gap-3 md:grid-cols-2">
         <div className="ccs-card p-5 text-sm text-text-secondary">
           <p className="font-semibold text-text-primary">How this report is made</p>
-          <p className="mt-2">Every Monday we re-read FairGambling&apos;s public page for each casino it covers and save the figures. This report compares each casino only with its figure in the previous snapshot, and only when both were read in their own week; older figures are shown with their dates but never compared or totalled. A figure that fails to read, or moves more than tenfold, is held back and keeps its older date.</p>
+          <p className="mt-2">We re-read FairGambling&apos;s public page for each casino it covers every day, and save a snapshot once a week. This report compares each casino only with its figure in the previous snapshot, and only when both were read in their own week; older figures are shown with their dates but never compared or totalled. A figure that fails to read, or moves more than tenfold, is held back and keeps its older date.</p>
         </div>
         <div className="ccs-card p-5 text-sm text-text-secondary">
           <p className="font-semibold text-text-primary">What these numbers are</p>
