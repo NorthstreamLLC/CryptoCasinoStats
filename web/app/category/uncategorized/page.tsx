@@ -1,26 +1,26 @@
 import Image from "next/image";
 import Link from "next/link";
-import { allPosts, AUTHORS } from "@/lib/posts";
+import { articles, AUTHORS } from "@/lib/posts";
 import { prepareArticle } from "@/lib/article";
 import { pageMeta, fmtDate } from "@/lib/site";
 import { DocHero } from "@/components/doc/DocHero";
 import { Articles } from "@/components/home/Articles";
 
 export const metadata = pageMeta(
-  "Uncategorized Archives",
+  "Crypto Casino Analysis & Data Guides",
   "Analysis and guides from Crypto Casino Stats: how to read casino stats, which metrics matter, and where on-chain casino analytics is heading.",
   "/category/uncategorized/"
 );
 
 export default function Page() {
-  const posts = allPosts();
+  const posts = articles();
   const [lead, ...rest] = posts;
   const leadMin = prepareArticle(lead.html).minutes;
   return (
     <>
       <DocHero eyebrow={<span>Analysis · {posts.length} articles</span>} title="Analysis" lede="Guides to reading crypto casino numbers: which metrics matter, how to track your own sessions, and where on-chain analytics is heading." wide />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:py-16">
-        <Link href={`/${lead.slug}/`} className="ccs-card ccs-lift ccs-card-glow group grid grid-cols-1 overflow-hidden lg:grid-cols-[1.2fr_1fr]">
+        <Link href={`/${lead.slug}/`} className={`ccs-card ccs-lift ccs-card-glow group grid grid-cols-1 overflow-hidden ${lead.image ? "lg:grid-cols-[1.2fr_1fr]" : ""}`}>
           {lead.image && (
             <div className="overflow-hidden">
               <Image src={lead.image} alt="" width={1600} height={900} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02]" />
