@@ -1,0 +1,482 @@
+{
+ "date": "2026-11-30",
+ "source": "FairGambling",
+ "casinos": {
+  "1win": {
+   "deposits": {
+    "value": "$103.3M",
+    "num": 103300000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/1win"
+   },
+   "wallet": {
+    "value": "$21.4M",
+    "num": 21400000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/1win"
+   }
+  },
+  "500-casino": {
+   "deposits": {
+    "value": "$38.8M",
+    "num": 38800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/500casino"
+   },
+   "wallet": {
+    "value": "$3.6M",
+    "num": 3600000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/500casino"
+   }
+  },
+  "acebet": {
+   "deposits": {
+    "value": "$4.9M",
+    "num": 4900000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/acebet"
+   },
+   "wallet": {
+    "value": "$601.6K",
+    "num": 601600,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/acebet"
+   }
+  },
+  "bc-game": {
+   "deposits": {
+    "value": "$231.5M",
+    "num": 231500000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/bcgame"
+   },
+   "wallet": {
+    "value": "$22.3M",
+    "num": 22300000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/bcgame"
+   }
+  },
+  "betfury": {
+   "deposits": {
+    "value": "$36.0M",
+    "num": 36000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/betfury"
+   },
+   "wallet": {
+    "value": "$4.2M",
+    "num": 4200000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/betfury"
+   }
+  },
+  "cloudbet": {
+   "deposits": {
+    "value": "$51.6M",
+    "num": 51600000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/cloudbet"
+   },
+   "wallet": {
+    "value": "$13.6M",
+    "num": 13600000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/cloudbet"
+   }
+  },
+  "coincasino": {
+   "deposits": {
+    "value": "$5.1M",
+    "num": 5100000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/coincasino"
+   },
+   "wallet": {
+    "value": "$3.7M",
+    "num": 3700000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/coincasino"
+   }
+  },
+  "cybet": {
+   "deposits": {
+    "value": "$400.1K",
+    "num": 400100,
+    "asOf": "2026-07-28",
+    "sourceUrl": "https://www.fairgambling.com/cybet"
+   },
+   "wallet": {
+    "value": "$47.0K",
+    "num": 47000,
+    "asOf": "2026-07-28",
+    "sourceUrl": "https://www.fairgambling.com/cybet"
+   }
+  },
+  "degen": {
+   "deposits": {
+    "value": "$5.4M",
+    "num": 5400000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/degen"
+   },
+   "wallet": {
+    "value": "$581.9K",
+    "num": 581900,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/degen"
+   }
+  },
+  "degencity": {
+   "deposits": {
+    "value": "$694.3K",
+    "num": 694300,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/degencity"
+   },
+   "wallet": {
+    "value": "$44.4K",
+    "num": 44400,
+    "asOf": "2026-11-23",
+    "sourceUrl": "https://www.fairgambling.com/degencity"
+   }
+  },
+  "dicey": {
+   "deposits": {
+    "value": "$25.3M",
+    "num": 25300000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/dicey"
+   },
+   "wallet": {
+    "value": "$7.2M",
+    "num": 7200000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/dicey"
+   }
+  },
+  "duel": {
+   "deposits": {
+    "value": "$200.3M",
+    "num": 200300000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/duel"
+   },
+   "wallet": {
+    "value": "$16.1M",
+    "num": 16100000.000000002,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/duel"
+   }
+  },
+  "duelbits": {
+   "deposits": {
+    "value": "$20.7M",
+    "num": 20700000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/duelbits"
+   },
+   "wallet": {
+    "value": "$5.1M",
+    "num": 5100000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/duelbits"
+   }
+  },
+  "dustbit": {
+   "deposits": {
+    "value": "$222.5K",
+    "num": 222500,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/dustbit"
+   },
+   "wallet": {
+    "value": "$30.5K",
+    "num": 30500,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/dustbit"
+   }
+  },
+  "flush": {
+   "deposits": {
+    "value": "$21.9K",
+    "num": 21900,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/flush"
+   },
+   "wallet": {
+    "value": "$3.5K",
+    "num": 3500,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/flush"
+   }
+  },
+  "gamba": {
+   "deposits": {
+    "value": "$15.0M",
+    "num": 15000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/gamba"
+   },
+   "wallet": {
+    "value": "$469.2K",
+    "num": 469200,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/gamba"
+   }
+  },
+  "gamdom": {
+   "deposits": {
+    "value": "$160.2M",
+    "num": 160200000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/gamdom"
+   },
+   "wallet": {
+    "value": "$2.1M",
+    "num": 2100000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/gamdom"
+   }
+  },
+  "goated": {
+   "deposits": {
+    "value": "$2.8M",
+    "num": 2800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/goated"
+   },
+   "wallet": {
+    "value": "$517.2K",
+    "num": 517200.00000000006,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/goated"
+   }
+  },
+  "housebets": {
+   "deposits": {
+    "value": "$1.4M",
+    "num": 1400000,
+    "asOf": "2026-09-03",
+    "sourceUrl": "https://www.fairgambling.com/housebets"
+   },
+   "wallet": {
+    "value": "$453.5K",
+    "num": 453500,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/housebets"
+   }
+  },
+  "jackpotbet": {
+   "deposits": {
+    "value": "$30.2K",
+    "num": 30200,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/jackpotbet"
+   },
+   "wallet": {
+    "value": "$76.9K",
+    "num": 76900,
+    "asOf": "2026-07-28",
+    "sourceUrl": "https://www.fairgambling.com/jackpotbet"
+   }
+  },
+  "metawin": {
+   "deposits": {
+    "value": "$20.7M",
+    "num": 20700000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/metawin"
+   },
+   "wallet": {
+    "value": "$4.0M",
+    "num": 4000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/metawin"
+   }
+  },
+  "qzino": {
+   "deposits": {
+    "value": "$4.8M",
+    "num": 4800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/qzino"
+   },
+   "wallet": {
+    "value": "$890.3K",
+    "num": 890300,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/qzino"
+   }
+  },
+  "rainbet": {
+   "deposits": {
+    "value": "$313.7M",
+    "num": 313700000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/rainbet"
+   },
+   "wallet": {
+    "value": "$78.1M",
+    "num": 78100000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/rainbet"
+   }
+  },
+  "razed": {
+   "deposits": {
+    "value": "$26.8M",
+    "num": 26800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/razed"
+   },
+   "wallet": {
+    "value": "$3.8M",
+    "num": 3800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/razed"
+   }
+  },
+  "roobet": {
+   "deposits": {
+    "value": "$388.8M",
+    "num": 388800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/roobet"
+   },
+   "wallet": {
+    "value": "$33.3M",
+    "num": 33299999.999999996,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/roobet"
+   }
+  },
+  "shock": {
+   "deposits": {
+    "value": "$3.0M",
+    "num": 3000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/shock"
+   },
+   "wallet": {
+    "value": "$126.8K",
+    "num": 126800,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/shock"
+   }
+  },
+  "shuffle": {
+   "deposits": {
+    "value": "$282.4M",
+    "num": 282400000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/shuffle"
+   },
+   "wallet": {
+    "value": "$21.2M",
+    "num": 21200000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/shuffle"
+   }
+  },
+  "solcasino": {
+   "deposits": {
+    "value": "$10.8M",
+    "num": 10800000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/solcasino"
+   },
+   "wallet": {
+    "value": "$4.0M",
+    "num": 4000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/solcasino"
+   }
+  },
+  "stake": {
+   "deposits": {
+    "value": "$1.86B",
+    "num": 1860000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/stake"
+   },
+   "wallet": {
+    "value": "$86.7M",
+    "num": 86700000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/stake"
+   }
+  },
+  "thrill": {
+   "deposits": {
+    "value": "$65.9M",
+    "num": 65900000.00000001,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/thrill"
+   },
+   "wallet": {
+    "value": "$1.6M",
+    "num": 1600000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/thrill"
+   }
+  },
+  "toshibet": {
+   "deposits": {
+    "value": "$6.1M",
+    "num": 6100000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/toshibet"
+   },
+   "wallet": {
+    "value": "$580.5K",
+    "num": 580500,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/toshibet"
+   }
+  },
+  "whale-io": {
+   "deposits": {
+    "value": "$2.7M",
+    "num": 2700000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/whaleio"
+   },
+   "wallet": {
+    "value": "$123.6K",
+    "num": 123600,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/whaleio"
+   }
+  },
+  "winna": {
+   "deposits": {
+    "value": "$24.3M",
+    "num": 24300000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/winna"
+   },
+   "wallet": {
+    "value": "$1.2M",
+    "num": 1200000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/winna"
+   }
+  },
+  "yeet": {
+   "deposits": {
+    "value": "$21.0M",
+    "num": 21000000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/yeet"
+   },
+   "wallet": {
+    "value": "$3.1M",
+    "num": 3100000,
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://www.fairgambling.com/yeet"
+   }
+  }
+ }
+}

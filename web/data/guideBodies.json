@@ -386,6 +386,9 @@
     ],
     "body": [
       "Roobet launched Roo Jackpots on 12 October 2026. Its promotion page says that within the first 24 hours more than 400 winners landed over $530,000 in jackpot prizes, and that the top jackpot is worth over $1,000,000. Everything below comes from Roobet's own promotion page and its Roo Jackpots terms.",
+      "## The first Mega jackpot: $5.27 million",
+      "Roobet's promotion page, read on 29 November 2026, says the first Mega jackpot has landed: one player won $5,275,691.37 on a spin of Wild Frames. The same page says Roo Jackpots has paid more than $18,750,000 in prizes across more than 12,000 drops since it launched. These are Roobet's own figures; we can't see individual payouts.",
+      "A win like that is the rare tail the 80% average already counts in. It is one drop among more than 12,000, and most contributions win nothing at all.",
       "## How it works",
       "You opt in once, in a game or the casino lobby, and choose how much to add to each bet: $0.10, $1.00 or $5.00. From then on that amount is added to every bet and taken from your balance. Bet $1 with a $0.10 contribution and you are charged $1.10. You stay opted in until you opt out, and you can change the amount at any time.",
       "Each $0.10 counts as one attempt. A $1 contribution is ten attempts with a single bet, and $5 is fifty. A jackpot can trigger at random on any of them, and the winner is picked at random.",
@@ -402,7 +405,7 @@
     ],
     "sources": [
       {
-        "label": "Roobet: Roo Jackpots promotion page (12 October to 31 December 2026), and the Roo Jackpots General Terms & Conditions in its jackpot window",
+        "label": "Roobet: Roo Jackpots promotion page (12 October to 31 December 2026; first Mega jackpot and totals read 29 November 2026), and the Roo Jackpots General Terms & Conditions in its jackpot window",
         "url": "https://roobet.com/promotions/roo-jackpots"
       }
     ],
@@ -636,6 +639,142 @@
         "href": "/guides/bankroll-separation",
         "label": "Choose a wallet route",
         "hint": "When a self-custody wallet adds useful control."
+      }
+    ]
+  },
+  "curacao-register-20-november-2026": {
+    "published": "2026-11-21",
+    "contentType": "news",
+    "key": [
+      "The latest edition retains 669 rows and 668 distinct licence numbers, while changing four existing records."
+    ],
+    "body": [
+      "The Curaçao Gaming Authority’s register updated November 20 changes four existing licence records compared with its November 12 edition. No licence numbers were added or removed.",
+      "## Four records updated",
+      "Dreamtek Solutions B.V. now has an issue date of November 20, 2026 and expiry of May 20, 2027. Its status cell remains blank. Amadeus Technology B.V. and Cartwheel B.V. now carry **Assessment in progress** where their previous status cells were blank.",
+      "Ragnarok Corporation N.V. is recorded as revoked effective November 20 at the operator’s request. Its earlier entry had been under assessment.",
+      "## Counts and qualifications",
+      "Across all 20 pages, the document contains 669 rows covering 668 distinct licence numbers. Grouped row totals are 295 under assessment, four under re-evaluation, 203 indefinite, 56 expired, 63 revoked and 48 with no stated status.",
+      "The expired total includes one administrative appeal. The revoked grouping includes a source spelling error. Boom Line’s licence appears twice with conflicting statuses; blank cells are not confirmation of active status. The regulator cautions that the overview does not guarantee current licence validity."
+    ],
+    "sources": [
+      {
+        "label": "CGA register, updated November 20, 2026",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261120_20261120_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA register, updated November 12, 2026",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261112_20261112_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA register index and caveat",
+        "url": "https://www.cga.cw/en/133i348441001"
+      }
+    ]
+  },
+  "coinbase-global-derivatives-incident-november-20": {
+    "published": "2026-11-21",
+    "contentType": "news",
+    "key": [
+      "Coinbase’s incident log records a resumption of global derivatives trading and a resolved notice on November 20."
+    ],
+    "body": [
+      "Coinbase marked its global derivatives trading incident resolved at 22:32 UTC on November 20, following a day of performance problems and trading interruptions described in its official status log.",
+      "## What the incident affected",
+      "The first investigation notice, at 16:30 UTC, described latency or degraded derivatives performance. A later update said some customers could be unable to trade global derivatives or use margin trading, and might not see balances. That update explicitly excluded US derivatives.",
+      "Coinbase scheduled a pre-open phase for 21:25 UTC and a trading restart for 21:30 UTC. Its 21:43 UTC monitoring update confirmed trading had resumed, before the final resolved notice.",
+      "## Scope of the resolution",
+      "The incident page names International Derivatives and the Deribit website as affected components. It does not provide a root-cause analysis or customer-impact totals. The resolution is Coinbase’s reported service status, rather than an independent test of every account or trading function."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase official incident log",
+        "url": "https://status.coinbase.com/incidents/gt9nygt10ks5"
+      }
+    ]
+  },
+  "kraken-bitfi-bfi-listing-november-2026": {
+    "published": "2026-11-21",
+    "contentType": "news",
+    "key": [
+      "Kraken says BitFi trading went live November 20; the announcement leaves some availability details conditional or unspecified."
+    ],
+    "body": [
+      "Kraken announced that BitFi (BFI) trading was live from November 20, 2026. This is an exchange-listing announcement, not evidence that the token or project launched that day.",
+      "## Availability is not identical across products",
+      "The exchange says Kraken App trading and Instant Buy depend on liquidity conditions being met. It also warns that geographic restrictions may apply. The announcement does not identify every excluded jurisdiction or establish when the app condition was satisfied.",
+      "Kraken describes BFI as the native token of the BitFi ecosystem, with governance, staking-related utility and incentives among its stated functions. Those are attributed project characteristics in the exchange announcement, not independently established returns or investment benefits.",
+      "## Details still needed",
+      "The page cautions that deposits must use supported networks but does not name a network or contract address in the announcement text. Those details should be checked through official asset documentation before any transfer. The listing establishes neither universal availability nor regulatory approval of the asset."
+    ],
+    "sources": [
+      {
+        "label": "Kraken BitFi listing announcement",
+        "url": "https://blog.kraken.com/product/asset-listings/bfi-is-available-for-trading"
+      }
+    ]
+  },
+  "coinbase-forth-trading-suspension-november-2026": {
+    "published": "2026-11-24",
+    "contentType": "news",
+    "key": [
+      "Coinbase confirmed FORTH trading was disabled in a November 23 update.",
+      "The original notice covered Coinbase Simple and Advanced Trade, Coinbase Exchange and Coinbase Prime.",
+      "Coinbase says funds remain accessible and withdrawals remain available."
+    ],
+    "body": [
+      "Coinbase has disabled trading for Ampleforth Governance Token (FORTH), according to an official status update posted on November 23 at 11:09 a.m. Pacific Standard Time. The update says customers retain access to their funds and can continue withdrawing them.",
+      "## From advance notice to suspension",
+      "The exchange announced the planned suspension on October 22, targeting November 23 at around 2 p.m. Eastern Time. That notice named Coinbase Simple and Advanced Trade, Coinbase Exchange and Coinbase Prime. It also said the FORTH order book had moved to limit-only mode ahead of the suspension.",
+      "## Trading and withdrawals have different statuses",
+      "The November 23 update confirms trading has been disabled. It does not announce a withdrawal suspension. Coinbase attributes its decision to a review against its listing standards, without providing an asset-specific explanation in this notice. The announcement does not establish a change in FORTH trading on other venues."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase Exchange: FORTH trading suspension status",
+        "url": "https://status.exchange.coinbase.com/incidents/yv1jn77wbr9b"
+      }
+    ]
+  },
+  "coinbase-non-usd-trading-pairs-november-2026": {
+    "published": "2026-11-26",
+    "contentType": "news",
+    "key": [
+      "Suspension confirmed November 25 at 09:13 PST.",
+      "The update covers Coinbase Exchange, Advanced Trade and Coinbase Prime.",
+      "The notice distinguishes removed pairs from continued USD trading for eligible users."
+    ],
+    "body": [
+      "Coinbase has confirmed that trading was suspended on 12 non-USD markets across Coinbase Exchange, Advanced Trade and Coinbase Prime. Its official status update was posted on November 25 at 09:13 Pacific Standard Time.",
+      "## Which markets were affected",
+      "The affected pairs are APE-USDT, ATOM-USDT, ALGO-BTC, CRV-BTC, ETC-BTC, ICP-BTC, XLM-BTC, APE-EUR, ADA-ETH, 1INCH-GBP, CHZ-GBP and SNX-GBP.",
+      "## Pair removal has a defined scope",
+      "In its November 12 advance notice, Coinbase attributed the planned removals to an effort to consolidate liquidity and improve market health. That notice said Advanced Trade users in eligible regions could still trade the supported assets through USD order books.",
+      "The November 25 confirmation establishes that the listed pair suspensions occurred. It does not announce a blanket removal of those assets or establish their availability in every region. The notice provides no measurement of whether liquidity improved following the suspensions."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase Exchange: non-USD trading pair suspension",
+        "url": "https://status.exchange.coinbase.com/incidents/yjyrj9c0950m"
+      }
+    ]
+  },
+  "coinbase-honey-usd-limit-only-november-2026": {
+    "published": "2026-11-28",
+    "contentType": "news",
+    "key": [
+      "The notice was posted November 27 at 12:49 PST.",
+      "Market orders cannot be submitted under the stated mode."
+    ],
+    "body": [
+      "Coinbase announced on November 27 that HONEY-USD would enter limit-only mode on Exchange and Advanced. Customers can place and cancel limit orders, and matching may continue, but the notice excludes market orders.",
+      "## Status remains under monitoring",
+      "A same-time update says a fix was implemented and monitoring continues. It does not explicitly confirm restoration of market orders. The notice identifies neither a cause nor a timetable. This is a trading-pair notice; it does not announce a token-wide withdrawal suspension."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase Exchange: HONEY-USD limit-only notice",
+        "url": "https://status.exchange.coinbase.com/incidents/bvd9zgsqx870"
       }
     ]
   }

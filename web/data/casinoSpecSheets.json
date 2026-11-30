@@ -506,6 +506,13 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.500.casino/en/articles/5925173-how-does-the-affiliate-referrals-system-work",
             "asOf": "2026-09-19"
+          },
+          {
+            "label": "Welcome package conditions",
+            "value": "Advertised 300% up to $15,000 is unlockable rakeback: $1 per $400 wagered. First eligible deposit exceeds $25 within seven days. Rakeback expires after 90 days; free spins must be claimed within 48 hours. Casino bonus winnings require 40x, deposit 1x; bonus bet cap $100 and bonus expiry 14 days.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.500.casino/en/articles/9239792-how-does-the-new-welcome-package-work",
+            "asOf": "2026-11-20"
           }
         ]
       },
@@ -1519,6 +1526,20 @@
             "sourcing": "editorial",
             "sourceUrl": "https://docs.betfury.com/betfury/betfury-vip-club/vip-transfer-program",
             "asOf": "2026-09-19"
+          },
+          {
+            "label": "Monthly reward distribution",
+            "value": "The page allocates 25% immediately and 75% over 30 calendar days, reduced to 15 calendar days for VIP users except VIP transfers.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://docs.betfury.com/betfury/bonus-system/bonus-calendar",
+            "asOf": "2026-11-21"
+          },
+          {
+            "label": "Claim expiry",
+            "value": "Each daily calendar amount is divided into three claims eight hours apart. The page states 24-hour availability for each part, or four days for VIP users.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://docs.betfury.com/betfury/bonus-system/bonus-calendar",
+            "asOf": "2026-11-21"
           }
         ]
       },
@@ -4283,6 +4304,20 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.dicey.com/en/articles/13729989-understanding-the-rewards-program",
             "asOf": "2026-09-19"
+          },
+          {
+            "label": "Rakeback claim cooldown",
+            "value": "15-minute cooldown after a claim.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.dicey.com/en/articles/12612925-how-rakeback-works",
+            "asOf": "2026-11-28"
+          },
+          {
+            "label": "Rakeback claim currency",
+            "value": "Accumulated rewards are converted to the selected claim currency.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.dicey.com/en/articles/12612925-how-rakeback-works",
+            "asOf": "2026-11-28"
           }
         ]
       },
@@ -7374,6 +7409,20 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.mbitcasino.io/en/articles/8423842-refer-a-friend",
             "asOf": "2026-09-19"
+          },
+          {
+            "label": "MoneyBack wagering",
+            "value": "Daily MoneyBack is credited as a bonus with a 40x wagering requirement, lowered to 30x at Space Brigadier and 20x at Space General.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.mbitcasino.io/en/articles/4362463-does-the-moneyback-bonus-have-a-wagering-requirement",
+            "asOf": "2026-11-29"
+          },
+          {
+            "label": "MoneyBack eligible games",
+            "value": "The MoneyBack wagering requirement can only be met on slot games.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.mbitcasino.io/en/articles/4362463-does-the-moneyback-bonus-have-a-wagering-requirement",
+            "asOf": "2026-11-29"
           }
         ]
       },
@@ -7633,6 +7682,13 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.metawin.com/en/articles/9455021-metamax-rewards",
             "asOf": "2026-09-19"
+          },
+          {
+            "label": "Playable versus cash rewards",
+            "value": "The help page says playable rewards require at least one wager of the reward amount before cash withdrawal. Cash rewards have no reward wagering requirement.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.metawin.com/en/articles/9454888-playable-cash-rewards",
+            "asOf": "2026-11-21"
           }
         ]
       },
@@ -10848,6 +10904,13 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.stake.com/en/articles/4793601-crypto-what-are-the-withdrawal-limits",
             "asOf": "2026-10-29"
+          },
+          {
+            "label": "Crypto swap wagering",
+            "value": "Crypto swaps are treated as withdrawals and deposits. Incoming swapped coins require 100% wagering before withdrawal or another swap; outgoing balance must also meet wagering requirements.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.stake.com/en/articles/12679212-what-is-swap-crypto",
+            "asOf": "2026-11-20"
           }
         ]
       },

@@ -1,5 +1,65 @@
 [
   {
+    "slug": "coinbase-honey-usd-limit-only-november-2026",
+    "title": "Coinbase announces limit-only trading for HONEY-USD",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "A November 27 notice restricts order types on Coinbase Exchange and Advanced.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-11-28"
+  },
+  {
+    "slug": "coinbase-non-usd-trading-pairs-november-2026",
+    "title": "Coinbase confirms suspension of 12 non-USD trading pairs",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase confirmed the pair suspensions on November 25. Its advance notice said eligible Advanced Trade users could continue trading the assets through USD order books.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-11-26"
+  },
+  {
+    "slug": "coinbase-forth-trading-suspension-november-2026",
+    "title": "Coinbase disables FORTH trading while keeping withdrawals available",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase confirmed the trading suspension on November 23, following an October notice. The exchange says holders retain access to their funds and withdrawals.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-11-24"
+  },
+  {
+    "slug": "kraken-bitfi-bfi-listing-november-2026",
+    "title": "Kraken announces BitFi trading, with app availability conditional on liquidity",
+    "mono": "CR",
+    "tint": "#6FB7FF",
+    "standfirst": "Kraken says BitFi trading went live November 20; the announcement leaves some availability details conditional or unspecified.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-11-21"
+  },
+  {
+    "slug": "coinbase-global-derivatives-incident-november-20",
+    "title": "Coinbase marks global derivatives disruption resolved",
+    "mono": "CR",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase’s incident log records a resumption of global derivatives trading and a resolved notice on November 20.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-11-21"
+  },
+  {
+    "slug": "curacao-register-20-november-2026",
+    "title": "Curaçao register updates four licence records in November 20 edition",
+    "mono": "CW",
+    "tint": "#6FB7FF",
+    "standfirst": "The latest edition retains 669 rows and 668 distinct licence numbers, while changing four existing records.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-11-21"
+  },
+  {
     "slug": "hacksaw-atg-sweden-integration",
     "title": "Hacksaw brings slots to ATG through EveryMatrix",
     "mono": "HG",
@@ -44,10 +104,10 @@
     "title": "Roo Jackpots: what Roobet's new jackpot side bet costs you",
     "mono": "RJ",
     "tint": "#FFC531",
-    "standfirst": "Roobet now lets you add $0.10 to $5 to every bet for a shot at four jackpots, the top one over $1 million. Its own terms say the side bet returns 80% on average. Here is what that means per bet.",
+    "standfirst": "Roobet lets you add $0.10 to $5 to every bet for a shot at four jackpots. The first Mega has paid $5.27 million, yet Roobet's own terms say the side bet returns 80% on average. Here is what that means per bet.",
     "category": "Bonuses",
     "readMins": 4,
-    "updated": "2026-10-13"
+    "updated": "2026-11-29"
   },
   {
     "slug": "brazil-ban-crypto-casino-restricted-lists",
