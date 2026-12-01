@@ -5,6 +5,7 @@ import { allReadings } from "./slots";
 import { OPS, isRootCasino } from "./casinos";
 import { reportDates } from "./history";
 import { allPairs, comparePath } from "./compare-pairs";
+import { COINS, coinPath } from "./coins";
 
 /**
  * The same sitemap files the WordPress site (Yoast) published, so Search
@@ -26,6 +27,8 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
     ...OPS.filter((o) => !isRootCasino(o.slug)).map((o) => ({ path: `/casinos/${o.slug}/`, lastmod: dataDate() })),
     { path: "/crypto-casino-kyc/" },
     { path: "/crypto-casino-withdrawal-times/" },
+    { path: "/coins/", lastmod: dataDate() },
+    ...COINS.map((c) => ({ path: coinPath(c.ticker), lastmod: dataDate() })),
     { path: "/compare/", lastmod: dataDate() },
     ...allPairs().map((p) => ({ path: comparePath(p), lastmod: dataDate() })),
     { path: "/reports/", lastmod: reportDates()[0] },

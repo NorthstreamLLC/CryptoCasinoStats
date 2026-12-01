@@ -24,6 +24,11 @@ export function Glance({ p }: { p: CasinoProfileData }) {
               Every casino&apos;s stated time →
             </Link>
           )}
+          {i.k === "Coins" && (
+            <Link href="/coins/" className="mt-2 inline-block text-xs text-accent hover:underline">
+              Casinos by coin →
+            </Link>
+          )}
           {i.k === "KYC" && (
             <Link href="/crypto-casino-kyc/" className="mt-2 inline-block text-xs text-accent hover:underline">
               How {p.glance.kyc ? "this compares" : "casinos compare"} on KYC →
