@@ -4,7 +4,9 @@ import { getCasino, atAGlance, specGroups, shortFact, casinoPath } from "./casin
 import { readingsFor, getGame } from "./slots";
 import { hasLink } from "./outbound";
 import { partnerCards } from "./partners";
-import { latestChange } from "./history";
+import { latestChange, historySeries } from "./history";
+import { isCurrent } from "./volume";
+import { allPairs, comparePath } from "./compare-pairs";
 import { getSpecFact } from "./spec-sheet";
 import { volumeTable } from "./volume";
 import { OPS } from "./casinos";
@@ -46,6 +48,7 @@ export function casinoProfile(slug: string) {
     facts: grp.facts.map((f) => ({ label: f.label, value: shortFact(f), sourceUrl: f.sourceUrl ?? null, asOf: f.asOf ?? null })),
   }));
   const licenceFact = getSpecFact(slug, "Compliance", "Licence");
+  const fgDep = v?.deposits.find((x) => x.source === "FairGambling");
   return {
     o,
     glance: g,
@@ -61,6 +64,10 @@ export function casinoProfile(slug: string) {
     groups,
     licenceSource: licenceFact?.sourceUrl ? { url: licenceFact.sourceUrl, asOf: licenceFact.asOf ?? null } : null,
     change: latestChange(slug),
+    depSeries: historySeries(slug, "deposits", fgDep && Number.isFinite(fgDep.num) ? { ...fgDep, current: isCurrent(fgDep.asOf) } : null),
+    pairs: allPairs()
+      .filter((pr) => pr.a === slug || pr.b === slug)
+      .map((pr) => ({ path: comparePath(pr), other: getCasino(pr.a === slug ? pr.b : pr.a)! })),
     factCount: groups.reduce((n, gr) => n + gr.facts.filter((f) => f.sourceUrl).length, 0),
   };
 }

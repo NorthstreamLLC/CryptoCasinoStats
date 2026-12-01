@@ -4,6 +4,7 @@ import { latestAsOf } from "./volume";
 import { allReadings } from "./slots";
 import { OPS, isRootCasino } from "./casinos";
 import { reportDates } from "./history";
+import { allPairs, comparePath } from "./compare-pairs";
 
 /**
  * The same sitemap files the WordPress site (Yoast) published, so Search
@@ -23,6 +24,8 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
     { path: "/razed/", lastmod: dataDate() },
     { path: "/top-slots/", lastmod: dataDate() },
     ...OPS.filter((o) => !isRootCasino(o.slug)).map((o) => ({ path: `/casinos/${o.slug}/`, lastmod: dataDate() })),
+    { path: "/compare/", lastmod: dataDate() },
+    ...allPairs().map((p) => ({ path: comparePath(p), lastmod: dataDate() })),
     { path: "/reports/", lastmod: reportDates()[0] },
     ...reportDates().map((d) => ({ path: `/reports/${d}/`, lastmod: d })),
     { path: "/methodology/" },

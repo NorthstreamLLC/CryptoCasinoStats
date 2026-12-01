@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { allPairs } from "./lib/compare-pairs";
 
 /**
  * Crypto Casino Stats. Every URL from the old WordPress site keeps its exact
@@ -37,6 +38,8 @@ const nextConfig: NextConfig = {
       // loops when they disagree.
       // Casinos the old site had at the root keep their root pages.
       { source: "/casinos/:slug(stake|roobet|razed)", destination: "/:slug/", permanent: true },
+      // A comparison typed the other way round goes to the one canonical page.
+      ...allPairs().map((p) => ({ source: `/compare/${p.b}-vs-${p.a}`, destination: `/compare/${p.slug}/`, permanent: true })),
       // WordPress's starter post and its default author page, retired.
       { source: "/hello-world", destination: "/category/uncategorized/", permanent: true },
       { source: "/author/user", destination: "/category/uncategorized/", permanent: true },

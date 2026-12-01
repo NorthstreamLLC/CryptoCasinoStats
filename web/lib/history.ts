@@ -144,3 +144,26 @@ export function latestChange(slug: string): { deposits: Move | null; wallet: Mov
 
 export const pct = (x: number | null, digits = 1) => (x == null ? "—" : `${x > 0 ? "+" : ""}${(x * 100).toFixed(digits)}%`);
 export const big = (n: number) => (n >= 1e9 ? `$${(n / 1e9).toFixed(2)}B` : n >= 1e6 ? `$${(n / 1e6).toFixed(1)}M` : `$${(n / 1e3).toFixed(1)}K`);
+
+export interface SeriesPoint {
+  date: string; // the figure's own as-of date
+  num: number;
+  value: string;
+  sourceUrl: string;
+}
+
+/**
+ * A casino's FairGambling figures over time: one point per weekly snapshot in
+ * which the figure was current (read within a week of the snapshot), plus the
+ * latest daily reading when it is current and newer. Held-back or stale
+ * figures are left out rather than drawn as if they were new readings.
+ */
+export function historySeries(slug: string, k: "deposits" | "wallet", latest?: { value: string; num: number; asOf: string; sourceUrl: string; current: boolean } | null): SeriesPoint[] {
+  const pts = new Map<string, SeriesPoint>();
+  for (const s of snapshots()) {
+    const f = s.casinos[slug]?.[k];
+    if (currentIn(f, s.date) && Number.isFinite(f.num)) pts.set(f.asOf, { date: f.asOf, num: f.num, value: f.value, sourceUrl: f.sourceUrl });
+  }
+  if (latest?.current && Number.isFinite(latest.num)) pts.set(latest.asOf, { date: latest.asOf, num: latest.num, value: latest.value, sourceUrl: latest.sourceUrl });
+  return [...pts.values()].sort((a, b) => a.date.localeCompare(b.date));
+}
