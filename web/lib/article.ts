@@ -1,4 +1,5 @@
 import { cleanHtml } from "./posts";
+import { renderLive } from "./live-tokens";
 
 export interface TocItem {
   id: string;
@@ -26,7 +27,7 @@ const strip = (s: string) =>
 export function prepareArticle(html: string): { html: string; toc: TocItem[]; minutes: number } {
   const toc: TocItem[] = [];
   const seen = new Set<string>();
-  const out = cleanHtml(html).replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/g, (_m, attrs: string, inner: string) => {
+  const out = renderLive(cleanHtml(html)).replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/g, (_m, attrs: string, inner: string) => {
     const text = strip(inner);
     let id = slugify(text) || `section-${toc.length + 1}`;
     while (seen.has(id)) id += "-2";

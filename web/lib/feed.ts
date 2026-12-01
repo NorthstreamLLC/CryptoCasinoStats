@@ -1,5 +1,6 @@
 import { SITE_URL, SITE_NAME } from "./site";
 import { articles, AUTHORS, cleanHtml } from "./posts";
+import { renderLive } from "./live-tokens";
 import { reportDates, report } from "./history";
 import { summary } from "@/components/reports/ReportView";
 
@@ -18,7 +19,7 @@ export function postsFeed() {
 \t\t<dc:creator><![CDATA[${AUTHORS[p.author]?.name ?? ""}]]></dc:creator>
 \t\t<pubDate>${new Date(`${p.date}T12:00:00Z`).toUTCString()}</pubDate>
 \t\t<description><![CDATA[${p.description}]]></description>
-\t\t<content:encoded><![CDATA[${cleanHtml(p.html).replace(/(href|src)="\//g, `$1="${SITE_URL}/`)}]]></content:encoded>
+\t\t<content:encoded><![CDATA[${renderLive(cleanHtml(p.html)).replace(/(href|src)=(["'])\//g, `$1=$2${SITE_URL}/`)}]]></content:encoded>
 \t</item>`
     )
     .join("\n");

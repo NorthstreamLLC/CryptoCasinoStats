@@ -19,3 +19,17 @@ This site's own content: `data/ccs/casinoPages.json` (Stake, Roobet, Razed page 
 - `npm run dev`, `npm run build`
 - `npm run import:onchain -- file.csv`, `npm run import:rtp -- file.csv`
 - `../scripts/ship.sh --check` runs the type check and full build; without `--check` it pushes to main (only after the owner has approved).
+
+## Live figures in articles
+Article HTML in `web/data/ccs/posts.json` can include tokens that are filled from the current data at build time (the daily data commit rebuilds the site, so they never go stale). Defined in `web/lib/live-tokens.ts`:
+
+| Token | Gives |
+|---|---|
+| `{{run.date}}` | date of the latest on-chain reading, e.g. "30 November 2026" |
+| `{{deposits.casinos}}`, `{{deposits.total}}` | casinos in the current ranking, and their summed 30-day deposits ("$3.93 billion") |
+| `{{deposits.table:5}}` | table of the top N casinos by 30-day deposits, with a dated source note |
+| `{{wallet.casinos}}`, `{{wallet.total}}`, `{{wallet.top:5}}` | the same for hot-wallet balances; `top` is a sentence list ("Stake at $86.7 million, …") |
+| `{{report.link}}` | link to the latest weekly report |
+| `{{rtp.count}}`, `{{rtp.casinos}}`, `{{rtp.last}}`, `{{rtp.state}}`, `{{rtp.note}}` | casino RTP readings: count, casinos (in words), last read date, "historical " when overdue, and a sentence on review status |
+
+Write any figure that comes from the data as a token rather than typing the number.

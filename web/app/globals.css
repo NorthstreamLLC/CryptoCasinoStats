@@ -199,3 +199,7 @@ p {
 .ccs-prose blockquote { border-left: 3px solid var(--color-accent); background: var(--color-surface); border-radius: 0 12px 12px 0; padding: 1em 1.2em; color: var(--color-text-primary); }
 .ccs-prose img { border-radius: 14px; }
 .ccs-prose .wp-block-spacer { display: none; }
+.ccs-prose table { width: 100%; border-collapse: collapse; font-size: .95rem; border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; display: table; }
+.ccs-prose th { text-align: left; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-text-dim); background: var(--color-surface-raised); padding: .7em 1em; }
+.ccs-prose td { padding: .7em 1em; border-top: 1px solid var(--color-row-divider); color: var(--color-text-primary); font-variant-numeric: tabular-nums; }
+.ccs-prose .ccs-table-note { margin-top: .5em; font-size: .8rem; color: var(--color-text-dim); }
