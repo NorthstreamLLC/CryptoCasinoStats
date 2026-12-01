@@ -27,6 +27,7 @@ export const SITEMAPS: Record<string, () => Entry[]> = {
     ...OPS.filter((o) => !isRootCasino(o.slug)).map((o) => ({ path: `/casinos/${o.slug}/`, lastmod: dataDate() })),
     { path: "/crypto-casino-kyc/" },
     { path: "/crypto-casino-withdrawal-times/" },
+    { path: "/crypto-casino-depositors/", lastmod: dataDate() },
     { path: "/coins/", lastmod: dataDate() },
     ...COINS.map((c) => ({ path: coinPath(c.ticker), lastmod: dataDate() })),
     { path: "/compare/", lastmod: dataDate() },

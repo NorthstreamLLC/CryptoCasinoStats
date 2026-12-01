@@ -21,6 +21,7 @@ export function GET() {
     ...COINS.map((c) => ({ t: `${c.name} (${c.ticker}) casinos`, g: "Coin", u: coinPath(c.ticker), d: "Casinos that list it", k: c.ticker })),
     { t: "KYC guide", g: "Guide", u: "/crypto-casino-kyc/", d: "When casinos ask for ID", k: "verification id no kyc" },
     { t: "Withdrawal times", g: "Guide", u: "/crypto-casino-withdrawal-times/", d: "What each casino states", k: "payout fast instant withdraw" },
+    { t: "Depositors and average deposit", g: "Guide", u: "/crypto-casino-depositors/", d: "Who deposits, how often, how much", k: "players users average" },
     { t: "Slot stats", g: "Guide", u: "/top-slots/", d: "RTP readings by casino", k: "rtp slots" },
     { t: "All casinos", g: "Guide", u: "/casinos/", d: "Deposits, hot wallets, terms", k: "leaderboard ranking" },
     { t: "Methodology", g: "Guide", u: "/methodology/", d: "Where every figure comes from", k: "sources" },

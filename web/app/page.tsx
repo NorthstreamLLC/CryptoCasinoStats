@@ -20,6 +20,7 @@ import { kycCounts } from "@/lib/kyc";
 import { allPairs } from "@/lib/compare-pairs";
 import { allCasinos } from "@/lib/casinos";
 import { payoutView } from "@/lib/payout";
+import { depositorRows, usd } from "@/lib/depositors";
 
 export const metadata = pageMeta(
   "Crypto Casino Stats: deposit volumes, wallets and RTP data",
@@ -41,10 +42,13 @@ export default function Home() {
   const kyc = kycCounts();
   const kycTotal = Object.values(kyc).reduce((a, b) => a + b, 0);
   const payouts = allCasinos().map(payoutView);
+  const deps = depositorRows();
+  const bigAvg = [...deps].filter((r) => r.volNum >= 5e6).sort((a, b) => b.avgDeposit - a.avgDeposit)[0];
   const guides = [
     { href: "/compare/", stat: String(allPairs().length), statLabel: "head-to-head pages", title: "Casino vs casino", body: "Deposits, hot wallet, KYC, withdrawals, terms and RTP on the same slots, for every pairing of the eight biggest partner casinos.", cta: "Compare casinos" },
     { href: "/crypto-casino-kyc/", stat: `${kyc.discretionary + kyc.never} of ${kycTotal}`, statLabel: "only verify if they ask, or say they never do", title: "When casinos ask for ID", body: "Every casino's KYC terms in its own words, grouped from required-to-play to never.", cta: "Read the KYC guide" },
     { href: "/crypto-casino-withdrawal-times/", stat: `${payouts.filter((v) => v.mins === 0).length} of ${payouts.length}`, statLabel: "say crypto withdrawals are instant", title: "Stated withdrawal times", body: "What each casino says about payout speed, grouped by its slowest stated case, with fees and minimums.", cta: "See withdrawal times" },
+    ...(bigAvg ? [{ href: "/crypto-casino-depositors/", stat: usd(bigAvg.avgDeposit), statLabel: `largest average deposit (${bigAvg.name})`, title: "Depositors and deposit size", body: `How many wallets deposit at each of ${deps.length} casinos, how often, and the average deposit, from on-chain data.`, cta: "See depositor stats" }] : []),
   ];
   const lb = leaderboards();
   const casinos = finderCasinos();
@@ -100,7 +104,7 @@ export default function Home() {
       </Section>
 
       <Section eyebrow="Guides" title="Side by side, on one measure" lede="The same question asked of every casino, answered from each one's own pages.">
-        <ul className="grid grid-cols-1 gap-4 md:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
           {guides.map((g) => (
             <li key={g.href} className="min-w-0">
               <Link href={g.href} className="ccs-card ccs-lift flex h-full flex-col p-6">

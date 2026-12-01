@@ -44,7 +44,8 @@ for (const e of JSON.parse(readFileSync(src, "utf8"))) {
     if (s.source !== "FairGambling" || !k) continue;
     const num = parse(s.value);
     if (num == null) continue;
-    (casinos[e.operatorSlug] ??= {})[k] = { value: s.value, num, asOf: s.asOf, sourceUrl: s.sourceUrl };
+    // The note carries depositor counts ("56.7K unique depositors · 672.4K total deposits"); kept so they can be charted later.
+    (casinos[e.operatorSlug] ??= {})[k] = { value: s.value, num, asOf: s.asOf, sourceUrl: s.sourceUrl, ...(s.note ? { note: s.note } : {}) };
   }
 }
 mkdirSync(dir, { recursive: true });

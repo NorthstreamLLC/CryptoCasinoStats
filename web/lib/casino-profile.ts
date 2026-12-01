@@ -6,6 +6,7 @@ import { hasLink } from "./outbound";
 import { partnerCards } from "./partners";
 import { latestChange, historySeries } from "./history";
 import { isCurrent } from "./volume";
+import { depositorsFor } from "./depositors";
 import { allPairs, comparePath } from "./compare-pairs";
 import { getSpecFact } from "./spec-sheet";
 import { volumeTable } from "./volume";
@@ -64,6 +65,7 @@ export function casinoProfile(slug: string) {
     groups,
     licenceSource: licenceFact?.sourceUrl ? { url: licenceFact.sourceUrl, asOf: licenceFact.asOf ?? null } : null,
     change: latestChange(slug),
+    depositors: depositorsFor(slug),
     depSeries: historySeries(slug, "deposits", fgDep && Number.isFinite(fgDep.num) ? { ...fgDep, current: isCurrent(fgDep.asOf) } : null),
     pairs: allPairs()
       .filter((pr) => pr.a === slug || pr.b === slug)

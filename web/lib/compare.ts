@@ -7,6 +7,7 @@ import { getSpecFact } from "./spec-sheet";
 import { readingsFor, getGame, rtpStatus, SOURCE_LABEL } from "./slots";
 import { historySeries, type SeriesPoint } from "./history";
 import { isCurrent } from "./volume";
+import { depositorsFor } from "./depositors";
 import { fmtDate } from "./site";
 import { allPairs, comparePath, type Pair } from "./compare-pairs";
 
@@ -65,6 +66,7 @@ function side(slug: string) {
     kyc: tier ? { label: KYC_TIER_LABEL[tier], why: kycWhy(slug) ?? null } : null,
     withdrawal: payoutText(p.o),
     wagering: wagerView(p.o).label,
+    depositors: depositorsFor(slug),
     depSeries: historySeries(slug, "deposits", dep ? { ...dep, current: dep.current } : null),
   };
 }

@@ -7,6 +7,7 @@ import { allPairs, comparePath } from "@/lib/compare-pairs";
 import { compareData, type Cited, type Side } from "@/lib/compare";
 import { getCasino } from "@/lib/casinos";
 import { fmtRtp } from "@/lib/slots";
+import { usd } from "@/lib/depositors";
 import { fmtDate, pageMeta, SITE_URL } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -70,6 +71,12 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
 
   const rows: { k: string; a: React.ReactNode; b: React.ReactNode; note?: string }[] = [
     { k: "30-day on-chain deposits", a: <Fig f={A.deposits} rank={A.rank} />, b: <Fig f={B.deposits} rank={B.rank} />, note: "FairGambling's wallet attribution. Money in, not profit or amount wagered." },
+    {
+      k: "Depositors, 30 days",
+      a: A.depositors ? <span className="ccs-num text-sm text-text-primary">{A.depositors.unique}<span className="block text-xs font-normal text-text-muted">{A.depositors.count} deposits, avg {usd(A.depositors.avgDeposit)}</span></span> : <span className="text-sm text-text-dim">Not tracked</span>,
+      b: B.depositors ? <span className="ccs-num text-sm text-text-primary">{B.depositors.unique}<span className="block text-xs font-normal text-text-muted">{B.depositors.count} deposits, avg {usd(B.depositors.avgDeposit)}</span></span> : <span className="text-sm text-text-dim">Not tracked</span>,
+      note: "Distinct depositing wallets (FairGambling). The average is our division of its totals.",
+    },
     { k: "Hot-wallet balance", a: <Fig f={A.wallet} rank={A.walletRank} />, b: <Fig f={B.wallet} rank={B.walletRank} />, note: "The float kept for withdrawals, not total reserves." },
     {
       k: "KYC group",

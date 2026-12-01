@@ -3,6 +3,7 @@ import { fmtDate } from "@/lib/site";
 import { pct } from "@/lib/history";
 import type { CasinoProfileData } from "@/lib/casino-profile";
 import { HistoryChart } from "@/components/HistoryChart";
+import { usd } from "@/lib/depositors";
 
 /** Where the casino sits in the deposit ranking, then every cited figure with its source. */
 export function OnChain({ p }: { p: CasinoProfileData }) {
@@ -61,6 +62,20 @@ export function OnChain({ p }: { p: CasinoProfileData }) {
               </a>
             </div>
           ))}
+          {p.depositors && (
+            <div className="ccs-card p-5">
+              <div className="flex items-baseline justify-between gap-3">
+                <span className="text-sm text-text-muted">Depositors, 30 days</span>
+                <span className="ccs-num text-2xl font-semibold text-text-primary">{p.depositors.unique}</span>
+              </div>
+              <p className="mt-1 text-xs text-text-muted">
+                {p.depositors.count} deposits · average <span className="ccs-num">{usd(p.depositors.avgDeposit)}</span> · {p.depositors.depositsEach.toFixed(1)} per depositor
+              </p>
+              <Link href="/crypto-casino-depositors/" className="mt-3 inline-flex text-xs text-accent hover:underline">
+                Compare depositors across casinos →
+              </Link>
+            </div>
+          )}
           <p className="text-xs leading-relaxed text-text-dim">
             Third-party wallet attribution, not our measurement. Deposits are money in, not profit or amount wagered; a hot wallet is not total reserves.{" "}
             <Link href="/methodology/" className="text-accent underline decoration-accent/50 underline-offset-2">How to read these</Link>
