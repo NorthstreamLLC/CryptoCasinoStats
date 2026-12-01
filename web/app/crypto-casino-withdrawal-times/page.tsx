@@ -57,7 +57,7 @@ export function generateMetadata() {
   const instant = all.filter((r) => r.mins === 0).length;
   return pageMeta(
     "Crypto Casino Withdrawal Times: What Each Casino States",
-    `How fast do crypto casinos pay out? The stated withdrawal time of ${n} casinos (${instant} say instant), grouped by their slowest stated case, with fees, minimums and each casino's own source.`,
+    `How fast do crypto casinos pay out? The stated withdrawal times of ${n} casinos (${instant} say instant), with fees, minimums and each casino's own source.`,
     "/crypto-casino-withdrawal-times/",
   );
 }

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pair: str
   const d = compareData(p);
   const [a, b] = names(p.a, p.b);
   const dep = d.A.deposits?.current && d.B.deposits?.current ? ` 30-day deposits ${d.A.deposits.value} vs ${d.B.deposits.value} (FairGambling).` : "";
-  return pageMeta(`${a} vs ${b}: Deposits, KYC, Withdrawals & RTP Compared`, `${a} vs ${b} side by side:${dep} KYC policy, stated withdrawal times, bonus terms and slot RTP readings, each with its source.`, comparePath(p), { image: null });
+  return pageMeta(`${a} vs ${b}: Deposits, KYC, Withdrawals & RTP Compared`, `${a} vs ${b}:${dep} Plus KYC, stated withdrawal times, bonus terms and slot RTP, each sourced.`, comparePath(p), { image: null });
 }
 
 const Src = ({ c }: { c: { sourceUrl: string | null; asOf: string | null } }) =>

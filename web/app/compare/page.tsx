@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Crypto Casino Comparisons: Head to Head",
-  "Stake vs Roobet, Rainbet vs Shuffle and every other pairing of the biggest crypto casinos: on-chain deposits, KYC, withdrawals, bonus terms and slot RTP, each figure sourced.",
+  "Stake vs Roobet, Rainbet vs Shuffle and every pairing of the biggest crypto casinos: on-chain deposits, KYC, withdrawals, terms and slot RTP, all sourced.",
   "/compare/",
 );
 

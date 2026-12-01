@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ author: s
   const e = bySlug(slug);
   if (!e) return {};
   const [, a] = e;
-  return pageMeta(`${a.name}, Author at Crypto Casino Stats`, `Articles by ${a.name} on Crypto Casino Stats.`, `/author/${slug}/`);
+  return pageMeta(`${a.name}, Author at Crypto Casino Stats`, `Articles by ${a.name} on Crypto Casino Stats: crypto casino deposit data, hot wallets and slot RTP, explained with sources.`, `/author/${slug}/`);
 }
 
 export default async function AuthorPage({ params }: { params: Promise<{ author: string }> }) {

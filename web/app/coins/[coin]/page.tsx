@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ coin: str
   const n = casinosFor(c.ticker).length;
   return pageMeta(
     `${c.name} (${c.ticker}) Casinos: ${n} That Accept ${c.ticker}`,
-    `${n} crypto casinos whose own pages list ${c.name} (${c.ticker}), ranked by 30-day on-chain deposits, with KYC policy and stated withdrawal time. Plus how ${c.ticker} transfers confirm, from the network's own docs.`,
+    `${n} crypto casinos whose own pages list ${c.name} (${c.ticker}), ranked by on-chain deposits, with KYC and stated withdrawal times, plus how ${c.ticker} transfers confirm.`,
     coinPath(c.ticker),
   );
 }

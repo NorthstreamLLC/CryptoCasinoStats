@@ -10,7 +10,7 @@ const total = () => Object.values(kycCounts()).reduce((a, b) => a + b, 0);
 
 export const metadata = pageMeta(
   "Crypto Casino KYC: What Each Casino's Terms Say",
-  `When do crypto casinos ask for ID? ${total()} casinos grouped by what their own terms say about KYC: never, only if asked, at a published trigger, or required. Each with the casino's wording and source.`,
+  `When do crypto casinos ask for ID? ${total()} casinos grouped by what their own KYC terms say, from required to never, each with the casino's wording and source.`,
   "/crypto-casino-kyc/",
 );
 

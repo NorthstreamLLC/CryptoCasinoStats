@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Crypto Casinos by Coin: BTC, ETH, USDT, SOL and More",
-  "Which crypto casinos list Bitcoin, Ethereum, Tether, Solana, Litecoin, Dogecoin, XRP and Tron on their own pages, with deposits, KYC and withdrawal times, plus how each network confirms transfers.",
+  "Which crypto casinos list BTC, ETH, USDT, SOL, LTC, DOGE, XRP and TRX on their own pages, with deposits, KYC and withdrawal times, plus how each network confirms.",
   "/coins/",
 );
 
