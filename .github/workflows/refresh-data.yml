@@ -22,6 +22,9 @@ on:
   schedule:
     # Every day 06:17 UTC; the snapshot step keeps reports weekly.
     - cron: "17 6 * * *"
+    # A second daily run: GitHub drops scheduled runs at busy times, and a
+    # run with nothing new to commit is a no-op.
+    - cron: "43 17 * * *"
   workflow_dispatch:
 
 permissions:

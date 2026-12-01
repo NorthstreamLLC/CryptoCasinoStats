@@ -16,6 +16,10 @@ import { WeekBand } from "@/components/home/WeekBand";
 import { latestReport } from "@/lib/history";
 import { rtpStatus } from "@/lib/slots";
 import { SITE_URL } from "@/lib/site";
+import { kycCounts } from "@/lib/kyc";
+import { allPairs } from "@/lib/compare-pairs";
+import { allCasinos } from "@/lib/casinos";
+import { payoutView } from "@/lib/payout";
 
 export const metadata = pageMeta(
   "Crypto Casino Stats: deposit volumes, wallets and RTP data",
@@ -34,6 +38,14 @@ const FAQ: [string, string][] = [
 
 export default function Home() {
   const s = heroStats();
+  const kyc = kycCounts();
+  const kycTotal = Object.values(kyc).reduce((a, b) => a + b, 0);
+  const payouts = allCasinos().map(payoutView);
+  const guides = [
+    { href: "/compare/", stat: String(allPairs().length), statLabel: "head-to-head pages", title: "Casino vs casino", body: "Deposits, hot wallet, KYC, withdrawals, terms and RTP on the same slots, for every pairing of the eight biggest partner casinos.", cta: "Compare casinos" },
+    { href: "/crypto-casino-kyc/", stat: `${kyc.discretionary + kyc.never} of ${kycTotal}`, statLabel: "only verify if they ask, or say they never do", title: "When casinos ask for ID", body: "Every casino's KYC terms in its own words, grouped from required-to-play to never.", cta: "Read the KYC guide" },
+    { href: "/crypto-casino-withdrawal-times/", stat: `${payouts.filter((v) => v.mins === 0).length} of ${payouts.length}`, statLabel: "say crypto withdrawals are instant", title: "Stated withdrawal times", body: "What each casino says about payout speed, grouped by its slowest stated case, with fees and minimums.", cta: "See withdrawal times" },
+  ];
   const lb = leaderboards();
   const casinos = finderCasinos();
   const facts = sourcedFactCount();
@@ -87,7 +99,23 @@ export default function Home() {
         <Featured items={featured()} />
       </Section>
 
-      <Section eyebrow="How we source" title="Every number, checkable." lede="We only publish what someone else can verify, and we say when we last looked.">
+      <Section eyebrow="Guides" title="Side by side, on one measure" lede="The same question asked of every casino, answered from each one's own pages.">
+        <ul className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {guides.map((g) => (
+            <li key={g.href} className="min-w-0">
+              <Link href={g.href} className="ccs-card ccs-lift flex h-full flex-col p-6">
+                <span className="ccs-num text-4xl font-semibold text-text-primary">{g.stat}</span>
+                <span className="mt-1 text-sm text-text-muted">{g.statLabel}</span>
+                <span className="mt-5 text-lg font-semibold text-text-primary">{g.title}</span>
+                <span className="mt-2 text-sm leading-relaxed text-text-secondary">{g.body}</span>
+                <span className="mt-auto pt-5 text-sm font-semibold text-accent">{g.cta} →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section eyebrow="How we source" title="Every number, checkable." lede="We only publish what someone else can verify, and we say when we last looked." className="bg-section">
         <TrustSteps facts={facts} casinos={s.casinosTracked} />
       </Section>
 
@@ -95,12 +123,11 @@ export default function Home() {
         eyebrow="Analysis"
         title="Reading the numbers"
         action={<Link href="/category/uncategorized/" className="ccs-btn-ghost">All analysis</Link>}
-        className="bg-section"
       >
         <Articles posts={articles()} />
       </Section>
 
-      <Section eyebrow="Questions" title="Stat tracking, explained">
+      <Section eyebrow="Questions" title="Stat tracking, explained" className="bg-section">
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
           {FAQ.map(([q, a], i) => (
             <details key={q} open={i < 2} className="ccs-card group min-w-0 p-5 [&_summary::-webkit-details-marker]:hidden">

@@ -19,6 +19,11 @@ export function Glance({ p }: { p: CasinoProfileData }) {
           <div className="ccs-eyebrow">{i.k}</div>
           <div className={`mt-2 text-lg font-semibold leading-snug ${i.tone === "good" ? "text-accent-bright" : "text-text-primary"}`}>{i.v}</div>
           {i.note && <p className="mt-2 text-sm text-text-muted">{i.note}</p>}
+          {i.k === "Stated withdrawal time" && (
+            <Link href="/crypto-casino-withdrawal-times/" className="mt-2 inline-block text-xs text-accent hover:underline">
+              Every casino&apos;s stated time →
+            </Link>
+          )}
           {i.k === "KYC" && (
             <Link href="/crypto-casino-kyc/" className="mt-2 inline-block text-xs text-accent hover:underline">
               How {p.glance.kyc ? "this compares" : "casinos compare"} on KYC →

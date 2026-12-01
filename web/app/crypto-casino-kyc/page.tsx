@@ -103,7 +103,8 @@ export default function KycPage() {
         <div className="flex flex-col gap-3 rounded-2xl border border-border bg-section p-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-text-secondary">The groups are our reading of each casino&apos;s own pages; the wording and link are theirs. Spotted a change?</p>
           <div className="flex gap-4 text-sm font-semibold">
-            <Link href="/methodology/" className="text-accent hover:underline">Methodology →</Link>
+            <Link href="/crypto-casino-withdrawal-times/" className="text-accent hover:underline">Withdrawal times →</Link>
+            <Link href="/methodology/" className="text-text-secondary hover:text-text-primary">Methodology →</Link>
             <Link href="/casinos/" className="text-text-secondary hover:text-text-primary">All casinos</Link>
           </div>
         </div>
