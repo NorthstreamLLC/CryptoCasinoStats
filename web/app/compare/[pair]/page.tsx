@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pair: str
   const d = compareData(p);
   const [a, b] = names(p.a, p.b);
   const dep = d.A.deposits?.current && d.B.deposits?.current ? ` 30-day deposits ${d.A.deposits.value} vs ${d.B.deposits.value} (FairGambling).` : "";
-  return pageMeta(`${a} vs ${b}: Deposits, KYC, Withdrawals & RTP Compared`, `${a} vs ${b} side by side:${dep} KYC policy, stated withdrawal times, bonus terms and slot RTP readings, each with its source.`, comparePath(p));
+  return pageMeta(`${a} vs ${b}: Deposits, KYC, Withdrawals & RTP Compared`, `${a} vs ${b} side by side:${dep} KYC policy, stated withdrawal times, bonus terms and slot RTP readings, each with its source.`, comparePath(p), { image: null });
 }
 
 const Src = ({ c }: { c: { sourceUrl: string | null; asOf: string | null } }) =>
@@ -75,7 +75,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
       k: "KYC group",
       a: A.kyc ? <span className="text-sm text-text-primary">{A.kyc.label}{A.kyc.why && <span className="mt-1 block text-xs text-text-muted">{A.kyc.why}</span>}</span> : <span className="text-sm text-text-dim">Not classified</span>,
       b: B.kyc ? <span className="text-sm text-text-primary">{B.kyc.label}{B.kyc.why && <span className="mt-1 block text-xs text-text-muted">{B.kyc.why}</span>}</span> : <span className="text-sm text-text-dim">Not classified</span>,
-      note: "Our grouping of each casino's own KYC terms.",
+      note: "Our grouping of each casino's own KYC terms; see the KYC guide.",
     },
     { k: "Withdrawal time", a: <span className="text-sm text-text-primary">{A.withdrawal}</span>, b: <span className="text-sm text-text-primary">{B.withdrawal}</span>, note: "What each casino says, not timed by us." },
     { k: "Bonus wagering", a: <span className="text-sm text-text-primary">{A.wagering}</span>, b: <span className="text-sm text-text-primary">{B.wagering}</span> },

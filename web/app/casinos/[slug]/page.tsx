@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const slug = (await params).slug;
   const o = getCasino(slug);
   if (!o) return {};
-  return pageMeta(`${o.name} Casino Stats`, describe(slug), `/casinos/${slug}/`);
+  return pageMeta(`${o.name} Casino Stats`, describe(slug), `/casinos/${slug}/`, { image: null });
 }
 
 export default async function CasinoPage({ params }: { params: Promise<{ slug: string }> }) {

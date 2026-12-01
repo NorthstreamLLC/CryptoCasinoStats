@@ -12,6 +12,7 @@ export function Footer() {
           <Link href="/casinos/" className="hover:text-text-primary">Casino Stats</Link>
           <Link href="/top-slots/" className="hover:text-text-primary">Slot Stats</Link>
           <Link href="/compare/" className="hover:text-text-primary">Head-to-head comparisons</Link>
+          <Link href="/crypto-casino-kyc/" className="hover:text-text-primary">KYC guide</Link>
           <Link href="/reports/" className="hover:text-text-primary">Weekly reports</Link>
           <Link href="/category/uncategorized/" className="hover:text-text-primary">Analysis</Link>
           <Link href="/methodology/" className="hover:text-text-primary">Methodology and sources</Link>

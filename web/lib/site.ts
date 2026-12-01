@@ -9,10 +9,11 @@ export function pageMeta(
   title: string,
   description: string,
   path: string,
-  opts: { image?: string; noindex?: boolean; type?: "website" | "article"; published?: string; modified?: string } = {}
+  opts: { image?: string | null; noindex?: boolean; type?: "website" | "article"; published?: string; modified?: string } = {}
 ): Metadata {
   const url = `${SITE_URL}${path}`;
-  const images = [{ url: opts.image ?? "/wp-content/uploads/2025/07/22.png" }];
+  // image: null leaves the image to the route's own opengraph-image file.
+  const images = opts.image === null ? undefined : [{ url: opts.image ?? "/wp-content/uploads/2025/07/22.png" }];
   return {
     title: title.length > 40 || title.includes(SITE_NAME) ? { absolute: title } : title,
     description,
@@ -24,11 +25,11 @@ export function pageMeta(
       url,
       siteName: SITE_NAME,
       type: opts.type ?? "website",
-      images,
+      ...(images ? { images } : {}),
       ...(opts.published ? { publishedTime: opts.published } : {}),
       ...(opts.modified ? { modifiedTime: opts.modified } : {}),
     },
-    twitter: { card: "summary_large_image", title, description, images },
+    twitter: { card: "summary_large_image", title, description, ...(images ? { images } : {}) },
   };
 }
 

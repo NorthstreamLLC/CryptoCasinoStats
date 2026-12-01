@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { CasinoProfileData } from "@/lib/casino-profile";
 
 /** Key terms as a scannable grid. Each value comes from the casino's own pages (sources in the Terms section). */
@@ -18,6 +19,11 @@ export function Glance({ p }: { p: CasinoProfileData }) {
           <div className="ccs-eyebrow">{i.k}</div>
           <div className={`mt-2 text-lg font-semibold leading-snug ${i.tone === "good" ? "text-accent-bright" : "text-text-primary"}`}>{i.v}</div>
           {i.note && <p className="mt-2 text-sm text-text-muted">{i.note}</p>}
+          {i.k === "KYC" && (
+            <Link href="/crypto-casino-kyc/" className="mt-2 inline-block text-xs text-accent hover:underline">
+              How {p.glance.kyc ? "this compares" : "casinos compare"} on KYC →
+            </Link>
+          )}
         </div>
       ))}
     </div>
