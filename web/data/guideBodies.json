@@ -777,5 +777,116 @@
         "url": "https://status.exchange.coinbase.com/incidents/bvd9zgsqx870"
       }
     ]
+  },
+  "ukgc-financial-risk-assessments-december-2026": {
+    "published": "2026-12-02",
+    "contentType": "news",
+    "key": [
+      "Helen Rhodes spoke on December 1, 2026.",
+      "Stage 1 implementation dates are still to be confirmed."
+    ],
+    "body": [
+      "Great Britain’s Gambling Commission expects to confirm the first-stage implementation timetable for financial risk assessments by the end of 2026, according to its published December 1 speech by Helen Rhodes.",
+      "## What comes next",
+      "The full consultation response is expected in the coming weeks. Rhodes said the initial rollout would focus on the largest operators: for most customers aged 25 and over, the initial trigger would exceed £5,000 in net deposits over a rolling 24 hours; the corresponding threshold for younger customers would be £2,500.",
+      "## Implementation remains ahead",
+      "The speech describes preparation for staged implementation, rather than announcing that those requirements have commenced. Operators should distinguish the forthcoming timetable from existing financial vulnerability checks. The Commission identifies the publication as a drafted speech that may differ slightly from delivery."
+    ],
+    "sources": [
+      {
+        "label": "Gambling Commission: Helen Rhodes, Westminster Media Forum speech",
+        "url": "https://www.gamblingcommission.gov.uk/news/article/westminster-media-forum-helen-rhodes-speech"
+      }
+    ],
+    "next": [
+      {
+        "href": "/crypto-casinos",
+        "label": "Crypto casino reviews",
+        "hint": "Read individual operator facts and restrictions."
+      }
+    ]
+  },
+  "what-is-stake-engine": {
+    "published": "2026-12-03",
+    "key": [
+      "Engine is a game platform that sits between independent creators and casinos. Creators build a game, Engine reviews and hosts it, and Stake launches every approved game unless the creator leaves Stake out.",
+      "Engine's own FAQ says anyone, from any country, can make games, with no checks to create them. A publisher name on an Engine game is a name a creator picked, not evidence of a licensed studio.",
+      "Engine's rules require every game mode's RTP to sit between 96.0% and 96.7%. Stake's game pages list some Engine games higher, at 97.70%, and neither explains why.",
+      "Engine's insights report $4.9 billion in turnover and 10,013 games played across its network from 3 November to 2 December 2026."
+    ],
+    "body": [
+      "Stake's casino has a category called Engine. The games in it come from Engine, a platform that its own documentation describes as a separate product from Stake: it sits between the people who make games and the casinos that offer them. Stake is the largest operator on it, and the default one, but Engine says it runs its own casino the same as any other operator on the network. Everything below comes from Engine's own site and documentation, read on 3 December 2026, and from Stake's game pages.",
+      "## How a game gets onto Stake",
+      "A creator signs in, names a publisher and uploads two things: the math, which lists every possible outcome of the game ahead of time with its probability and payout, and the front end that plays those outcomes back in the browser. Because every outcome exists before launch, Engine says its reviewers can check the math exactly.",
+      "Three reviewers, picked at random, each score a submitted game, and a total of 6 out of 9 or more gets it published. A game that falls short is locked for three days before it can be resubmitted. Reviewers judge art, animation, originality, gameplay depth, bonus features, interface, sound and polish.",
+      "Once approved, a game is handed to Stake, which sets it up on every Stake site and releases it in the next of three daily batches, usually within a day of approval, according to Engine's documentation. Games are also considered for Stake.us, Stake's social casino, if they meet its language rules.",
+      "## The rules a game has to follow",
+      "Engine games must be stateless: every bet stands alone, so there are no jackpots, gamble features, continuations or early cash-outs. Games must be original, and a game already released elsewhere is refused. A game can have up to 20 modes, and Engine's FAQ says every mode's RTP must be between 96.0% and 96.7%. Once a game is live its math is locked; only a confirmed bug fix can change it.",
+      "Stake's own game pages don't always match that range. On 3 December, Stake listed **97.70%** for several Valkyrie games, including Waylanders Forge, the Engine game with the most turnover over the past 30 days, and 97.00% for Twist Gaming's Fish. Of the 50 Engine games whose Stake pages we read, 32 showed 96.70% and 10 showed 96.00% or 96.01%. Neither Engine nor Stake explains the higher figures, so check the RTP in the game's info panel where you play.",
+      "## Who the publishers are",
+      "This is the part that matters most if you are looking at an unfamiliar studio name. Engine's FAQ says anyone, from any country, can make games on it, that there are no checks to create games, and that tax details are needed only to get paid. A creator can run more than one publisher, each with its own name and logo. Engine's home page puts it plainly: launching a game used to require a large, trusted studio or an industry network, and it no longer does.",
+      "So the publisher name beside an Engine game is the name its creator chose. Some are established teams; others may be one person. Engine reviews and hosts the game and runs the server that settles every bet, but a publisher name alone tells you nothing about who is behind it or whether they hold a licence.",
+      "## Fairness",
+      "Engine says Provably Fair is live across all of its stateless games: every possible result and its probability is published in advance, a cryptographic function combines your seed with the server's to pick one, and once the server seed is revealed you can check that your result matches. Its verification tool can also replay a range of bets and report the running RTP.",
+      "## How the money is split",
+      "On Stake, a creator earns 10% of the game's gross gaming revenue, or a guaranteed 7.5% of expected revenue, if the game launches only on Stake. A creator can instead offer a game to the wider Engine network, which pays 5% on Stake and 5% on each other operator that launches it. Engine's operator site says a casino on the network keeps 93% of the revenue, with 5% to the creator and 2% to Engine. Other operators choose which Engine games they take; only Stake guarantees a launch.",
+      "## How big it is",
+      "Engine's insights page reports, for 3 November to 2 December 2026, $4.9 billion in turnover, 2.1 billion bets, 745,900 unique players, 10,013 games played and 2,530 publishers. A player there means one account on one operator. Its single biggest game over the past 30 days was Waylanders Forge by Valkyrie, at about $1.6 billion in turnover. These are Engine's own figures; we can't check them independently."
+    ],
+    "sources": [
+      {
+        "label": "Engine documentation: FAQ (who can make games, review scores, RTP range, locked math), read 3 December 2026",
+        "url": "https://stake-engine.com/docs/faq"
+      },
+      {
+        "label": "Engine documentation: approval guidelines (stateless games, originality, modes, Stake.us)",
+        "url": "https://stake-engine.com/docs/approval-guidelines"
+      },
+      {
+        "label": "Engine documentation: how Engine works (Engine is not Stake), Stake releases, other operators and distribution",
+        "url": "https://stake-engine.com/docs/operators"
+      },
+      {
+        "label": "Engine documentation: distribution and revenue share",
+        "url": "https://stake-engine.com/docs/distribution"
+      },
+      {
+        "label": "Engine documentation: releasing on Stake",
+        "url": "https://stake-engine.com/docs/operators/stake"
+      },
+      {
+        "label": "Engine: home page and Provably Fair page",
+        "url": "https://stake-engine.com/fair"
+      },
+      {
+        "label": "Engine Integration: operator revenue split",
+        "url": "https://integration.stake-engine.com/"
+      },
+      {
+        "label": "Engine insights, 3 November to 2 December 2026",
+        "url": "https://stake-engine.com/insights"
+      },
+      {
+        "label": "Stake: Waylanders Forge game page (RTP 97.70%, provider Valkyrie), read 3 December 2026",
+        "url": "https://stake.com/casino/games/valkyrie-waylanders-forge"
+      }
+    ],
+    "next": [
+      {
+        "href": "/slots/stake-engine",
+        "label": "Stake Engine slots",
+        "hint": "The top 100 Engine games by 30-day turnover, with the RTP Stake lists for each."
+      },
+      {
+        "href": "/casinos/stake",
+        "label": "Stake review",
+        "hint": "Rakeback, withdrawals and licence, each from Stake's own pages."
+      },
+      {
+        "href": "/guides/how-casino-rtp-versions-work",
+        "label": "How RTP versions work",
+        "hint": "Why the same game can pay back less at one casino than another."
+      }
+    ]
   }
 }

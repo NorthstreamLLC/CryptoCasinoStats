@@ -1,5 +1,25 @@
 [
   {
+    "slug": "what-is-stake-engine",
+    "title": "What is Stake Engine? How its slots are made, reviewed and paid for",
+    "mono": "SE",
+    "tint": "#FF7EB6",
+    "standfirst": "Engine lets anyone, from any country, build a slot and launch it on Stake once three reviewers pass it. Here is how it works, what its rules say about RTP, and why the publisher name beside an Engine game tells you less than it seems.",
+    "category": "Slots",
+    "readMins": 6,
+    "updated": "2026-12-03"
+  },
+  {
+    "slug": "ukgc-financial-risk-assessments-december-2026",
+    "title": "Gambling Commission says financial risk assessment timetable is due by year-end",
+    "mono": "GB",
+    "tint": "#6FB7FF",
+    "standfirst": "The regulator outlined the next steps for Great Britain’s planned rollout.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-02"
+  },
+  {
     "slug": "coinbase-honey-usd-limit-only-november-2026",
     "title": "Coinbase announces limit-only trading for HONEY-USD",
     "mono": "CB",
