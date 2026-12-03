@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -7,9 +7,19 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 
-const poppins = Poppins({ variable: "--font-poppins", subsets: ["latin"], weight: ["400", "500", "600", "700"] });
-const display = Space_Grotesk({ variable: "--font-display", subsets: ["latin"], weight: ["500", "600", "700"] });
-const mono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin"], weight: ["400", "500", "600"] });
+// Self-hosted (app/fonts/README.md), so builds never need to reach Google Fonts.
+const poppins = localFont({
+  variable: "--font-poppins",
+  src: [
+    { path: "./fonts/poppins-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/poppins-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/poppins-latin-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/poppins-latin-700-normal.woff2", weight: "700", style: "normal" },
+  ],
+  fallback: ["system-ui", "Arial", "sans-serif"],
+});
+const display = localFont({ variable: "--font-display", src: "./fonts/space-grotesk-latin-wght-normal.woff2", weight: "300 700", fallback: ["system-ui", "Arial", "sans-serif"] });
+const mono = localFont({ variable: "--font-jetbrains-mono", src: "./fonts/jetbrains-mono-latin-wght-normal.woff2", weight: "100 800", fallback: ["ui-monospace", "Menlo", "monospace"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
