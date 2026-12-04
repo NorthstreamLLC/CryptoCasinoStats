@@ -1029,7 +1029,7 @@
     "payoutLabel": "7m 12s",
     "licence": "Anjouan",
     "kyc": "none",
-    "bonus": "120% first USDT deposit up to $1,000",
+    "bonus": "No casino offer: Bluff no longer runs a casino",
     "wager": 40,
     "conf": 2,
     "absorbsFee": false,
@@ -1039,9 +1039,13 @@
     "hasCustomReview": false,
     "payoutStated": "Seconds–minutes",
     "cashoutCap": "Max convertible $1,200",
-    "bonusShort": "Drops & Wins, VIP matching and sports boosts",
+    "bonusShort": "No longer runs a casino",
     "wagerBasis": "deposit + bonus",
-    "noDepositBonus": true
+    "noDepositBonus": true,
+    "closed": {
+      "date": "2026-12-03",
+      "note": "Bluff no longer runs a casino or sportsbook on bluff.com: the site now offers collectible packs, markets and head-to-head games, and its casino, sports, promotions, VIP and help pages return \"page not found\" (checked 3 December 2026). This page is kept as a record of what it offered until then."
+    }
   },
   {
     "slug": "1win",
