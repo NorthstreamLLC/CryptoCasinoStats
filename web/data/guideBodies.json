@@ -909,5 +909,89 @@
         "url": "https://status.exchange.coinbase.com/incidents/kqbt0tt600z5"
       }
     ]
+  },
+  "curacao-register-4-december-2026": {
+    "published": "2026-12-05",
+    "contentType": "news",
+    "key": [
+      "The total is 670 rows but 669 unique numbers: OGL/2024/599/0274 appears twice with conflicting statuses.",
+      "The addition is Juicy Gaming B.V., numbered CGA/2025/1503/1350; its row gives December 4, 2026 and June 4, 2027 as issue and expiry dates, with no status text.",
+      "GIT Operations N.V., Winholding B.V., DG Innovations B.V. and Switch It N.V. now have assessment-in-progress status text where the previous edition left those cells blank.",
+      "The authority cautions that its overviews do not guarantee current validity.",
+      "Blank cells are not evidence of active status, and unresolved brand-to-entity matches do not establish licence absence."
+    ],
+    "body": [
+      "Curaçao’s online gaming register dated December 4, 2026 contains one more licence number than its November 20 edition. The addition is Juicy Gaming B.V., numbered CGA/2025/1503/1350; its row gives December 4, 2026 and June 4, 2027 as issue and expiry dates, with no status text.",
+      "## Four status cells change",
+      "GIT Operations N.V., Winholding B.V., DG Innovations B.V. and Switch It N.V. now have assessment-in-progress status text where the previous edition left those cells blank. Miranda Path B.V.’s issue and expiry dates also advance. These are comparisons between dated registers, not independently established dates of regulatory decisions.",
+      "## Counts and a duplicate",
+      "Grouped row counts are 299 assessment in progress, 203 indefinite, 56 expired including administrative appeal, four assessment in re-evaluation, 63 revoked including a source spelling error, and 45 blank. The total is 670 rows but 669 unique numbers: OGL/2024/599/0274 appears twice with conflicting statuses.",
+      "The authority cautions that its overviews do not guarantee current validity. Blank cells are not evidence of active status, and unresolved brand-to-entity matches do not establish licence absence."
+    ],
+    "sources": [
+      {
+        "label": "CGA: online gaming register, December 4",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261204_20261204_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA: online gaming register, November 20",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261120_20261120_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA: register explanatory notice",
+        "url": "https://www.cga.cw/en/133i348441001"
+      }
+    ]
+  },
+  "kraken-creditcoin-migration-december-2026": {
+    "published": "2026-12-05",
+    "contentType": "news",
+    "key": [
+      "CTC deposits and withdrawals are paused while the exchange prepares to move balances from Ethereum to Creditcoin mainnet.",
+      "The exchange schedules the balance migration for December 7–11, at a one-for-one ratio.",
+      "Funding is expected to resume after completion; the December 11 target is not confirmation that service has resumed.",
+      "Kraken says it will handle customer balances automatically, but saved deposit and withdrawal addresses will not migrate.",
+      "This is an exchange-specific funding and network transition. It does not establish that other exchanges or wallets follow the same timetable."
+    ],
+    "body": [
+      "Kraken marked its Creditcoin migration as in progress on December 4, 2026 at 15:00 UTC. CTC deposits and withdrawals are paused while the exchange prepares to move balances from Ethereum to Creditcoin mainnet.",
+      "## Balances move automatically",
+      "The exchange schedules the balance migration for December 7–11, at a one-for-one ratio. It says the CTC ticker and ledger balances stay unchanged and trading continues. Funding is expected to resume after completion; the December 11 target is not confirmation that service has resumed.",
+      "## Saved addresses do not migrate",
+      "Kraken says it will handle customer balances automatically, but saved deposit and withdrawal addresses will not migrate. After completion, future transfers must use Creditcoin mainnet addresses. Its notice warns that Ethereum CTC deposits made after the migration will be lost.",
+      "This is an exchange-specific funding and network transition. It does not establish that other exchanges or wallets follow the same timetable."
+    ],
+    "sources": [
+      {
+        "label": "Kraken: migration support notice",
+        "url": "https://support.kraken.com/articles/creditcoin-ctc-migration"
+      },
+      {
+        "label": "Kraken: CTC migration status",
+        "url": "https://status.kraken.com/incidents/hg33cfqrtk9s"
+      }
+    ]
+  },
+  "playn-go-tipsport-slovakia-december-2026": {
+    "published": "2026-12-05",
+    "contentType": "news",
+    "key": [
+      "Play’n GO announced on December 3, 2026 that its games are available in Slovakia through Tipsport.",
+      "The company describes this as its first entry into the market, beginning with ten titles.",
+      "The release does not identify the ten titles or provide title-specific RTP configurations, demo links or maximum-win statistics.",
+      "The supplier announcement also does not, by itself, establish the scope of any operator or supplier licence."
+    ],
+    "body": [
+      "Play’n GO announced on December 3, 2026 that its games are available in Slovakia through Tipsport. The company describes this as its first entry into the market, beginning with ten titles.",
+      "## A market entry, not a new studio",
+      "The announcement builds on the supplier’s existing relationship with the neighbouring Czech market. Play’n GO says that experience informed its selection of games for Slovakia.",
+      "The release does not identify the ten titles or provide title-specific RTP configurations, demo links or maximum-win statistics. Those details remain unconfirmed. The supplier announcement also does not, by itself, establish the scope of any operator or supplier licence."
+    ],
+    "sources": [
+      {
+        "label": "Play’n GO: Slovakia announcement",
+        "url": "https://www.playngo.com/post/play-n-go-expands-european-footprint-with-entry-into-slovakia"
+      }
+    ]
   }
 }

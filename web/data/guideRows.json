@@ -1,5 +1,35 @@
 [
   {
+    "slug": "playn-go-tipsport-slovakia-december-2026",
+    "title": "Play’n GO enters Slovakia through Tipsport",
+    "mono": "PG",
+    "tint": "#6FB7FF",
+    "standfirst": "The supplier says its initial Slovakian rollout includes ten titles.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "kraken-creditcoin-migration-december-2026",
+    "title": "Kraken pauses CTC funding for Creditcoin mainnet migration",
+    "mono": "CT",
+    "tint": "#6FB7FF",
+    "standfirst": "Trading remains open while the exchange prepares to move balances from Ethereum.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-05"
+  },
+  {
+    "slug": "curacao-register-4-december-2026",
+    "title": "Curaçao register adds one licence number in December 4 update",
+    "mono": "CW",
+    "tint": "#6FB7FF",
+    "standfirst": "The new file contains 670 rows and 669 unique licence numbers.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "coinbase-five-assets-trading-suspension-january-2027",
     "title": "Coinbase schedules five-asset trading suspension for January 4",
     "mono": "CB",

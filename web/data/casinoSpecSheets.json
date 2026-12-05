@@ -4251,10 +4251,17 @@
           },
           {
             "label": "Reload bonuses",
-            "value": "Three recurring wager-based bonuses on a fixed schedule. Daily Bonus from Bronze I, claimable at 00:00 UTC based on the previous UTC day's wagering, must be claimed within 24 hours. Weekly Bonus from Silver I, claimable every Monday at 00:00 UTC based on the previous Monday-Sunday UTC week, claimable until 23:59 UTC the following Sunday. Monthly Bonus from Gold I, claimable on the 1st of each month at 00:00 UTC based on the previous calendar month, claimable until 23:59 UTC on the last day of the current month. No wagering in a period means no bonus for that period.",
+            "value": "Daily Bonus from Bronze I, claimable at 00:00 UTC based on the previous UTC day's wagering, must be claimed within 24 hours.",
             "sourcing": "editorial",
             "sourceUrl": "https://help.dicey.com/en/articles/13729989-understanding-the-rewards-program",
             "asOf": "2026-09-17"
+          },
+          {
+            "label": "Weekly and monthly bonuses",
+            "value": "Weekly Bonus from Silver I: claimable on Mondays for the previous Monday–Sunday (UTC) and until the following Sunday. Monthly Bonus from Gold I: claimable on the 1st for the previous calendar month and until the last day of the current month. No wagering in the period means no bonus; rank and XP don't decay, but that doesn't remove the activity requirement. Dicey doesn't state exact cutoff times, amounts or formulas, and game contribution weighting applies.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.dicey.com/en/articles/13729989-understanding-the-dicey-rewards-program",
+            "asOf": "2026-12-05"
           },
           {
             "label": "Weekly raffle",
@@ -6133,6 +6140,13 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.gamdom.com/en/articles/10290516-gamdom-rewards",
             "asOf": "2026-10-29"
+          },
+          {
+            "label": "Reload claiming",
+            "value": "A reload's timer starts when you activate it, and Gamdom's help page says unactivated reloads don't expire (which doesn't mean every promo code that unlocks one stays valid). Once active, it must be claimed daily at the original claim time; seven days is the page's example, not a fixed length. Missed reloads can't be claimed later, and delays adding up to more than 24 hours lose one reload and reset the timer. Code eligibility, amounts, wagering and regions depend on the offer.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.gamdom.com/en/articles/13235543-how-to-claim-promo-codes-and-reloads",
+            "asOf": "2026-12-05"
           }
         ]
       },
@@ -6520,10 +6534,10 @@
         "facts": [
           {
             "label": "Standing offer",
-            "value": "The Rewards Slider: you set the balance between rakeback (a share of every wager, win or lose) and lossback (a share of net losses, which only pays if you finish the period down). Weekly and monthly have separate settings and a change applies from the next cycle. The instant, daily, weekly and monthly rakeback programmes carry 0x reward wagering, but every deposit must still be wagered once before it can be withdrawn, and bets placed with bonus funds earn neither rakeback nor XP",
+            "value": "The Rewards Slider: you set the balance between rakeback (a share of every wager, win or lose) and lossback (a share of net losses, which only pays if you finish the period down). Weekly and monthly have separate settings and a change applies from the next cycle. The instant, weekly and monthly rakeback programmes carry 0x reward wagering, but every deposit must still be wagered once before it can be withdrawn, and bets placed with bonus funds earn neither rakeback nor XP",
             "sourcing": "editorial",
             "sourceUrl": "https://help.housebets.com/en/articles/822162-do-bonuses-have-wagering-requirements-or-an-expiry",
-            "asOf": "2026-09-17"
+            "asOf": "2026-12-05"
           },
           {
             "label": "Wagering",
@@ -6541,35 +6555,35 @@
           },
           {
             "label": "Rakeback",
-            "value": "Two rakeback programmes run continuously. Instant rakeback accrues on every real-money casino bet from Bronze 1 and shows on the Rewards page as a claimable amount. Daily rakeback covers one UTC day and is generated the next day at 15:00 UTC. Casino play only: sports bets earn no rakeback, though they earn XP and count on the leaderboards. Claimed rewards go to your cash balance with 0x reward wagering, and Housebets doesn't publish the payout rates",
+            "value": "Instant rakeback accrues on every real-money casino and sports bet from Bronze 1 (sports bets count since 2 October 2026; earlier sports bets earned none) and shows on the Rewards page as a claimable amount. Claimed rewards go to your cash balance with 0x reward wagering, and Housebets doesn't publish the payout rates",
             "sourcing": "editorial",
             "sourceUrl": "https://help.housebets.com/en/articles/822158-find-and-claim-instant-rakeback",
-            "asOf": "2026-09-17"
+            "asOf": "2026-12-05"
           },
           {
             "label": "Reload bonuses",
-            "value": "A weekly reload generated every Thursday at 15:00 UTC, available from Silver 1 (10,000 XP), and a monthly bonus generated on the 1st at 15:00 UTC for the previous month, available from Gold 1 (100,000 XP) from the August 2026 period onward. Both draw on eligible casino activity and your weekly or monthly rakeback allocation; sports play doesn't accrue either. VIP reloads are separate individual offers from the VIP team and can carry their own wagering",
+            "value": "A Weekly Bonus generated every Thursday at 15:00 UTC and a Monthly Bonus generated at 00:00 UTC on the 1st for the previous calendar month, both available at every level, subject to eligible play. Both draw on eligible casino and sports play (sports bets count since 2 October 2026) and on your weekly or monthly rakeback/lossback setting. VIP reloads are separate individual offers from the VIP team, each with its own claim instructions",
             "sourcing": "editorial",
             "sourceUrl": "https://help.housebets.com/en/articles/819711-when-do-i-get-my-rewards",
-            "asOf": "2026-09-17"
+            "asOf": "2026-12-05"
           },
           {
             "label": "Leaderboards",
-            "value": "Weekly and monthly leaderboards that rank players by XP earned in the period rather than by amount wagered, with XP weighted by each game's house edge. Casino and sports bets both count. Weekly prizes are generated every Thursday at 15:00 UTC and monthly prizes on the 1st at 15:00 UTC, and each board shows its own prize pool and paying positions",
+            "value": "Weekly and monthly leaderboards that rank players by XP earned in the period rather than by amount wagered, with XP weighted by each game's house edge. Casino and sports bets both count. Weekly prizes are generated every Thursday at 15:00 UTC and monthly prizes at 00:00 UTC on the 1st, and each board shows its own prize pool and paying positions",
             "sourcing": "editorial",
             "sourceUrl": "https://help.housebets.com/en/articles/819716-how-do-weekly-and-monthly-leaderboards-work",
-            "asOf": "2026-09-17"
+            "asOf": "2026-12-05"
           },
           {
             "label": "VIP levels",
-            "value": "An XP ladder through Bronze, Silver, Gold and Platinum, where a $1 wager at a 1% house edge earns 1 XP (wager x edge / 1%). Silver 1 is 10,000 XP and Gold 1 is 100,000 XP. Rakeback starts at Bronze 1, the weekly reload at Silver 1 and the monthly bonus at Gold 1, with level-up rewards along the way and a VIP manager at Platinum. A VIP status transfer from another casino needs a single real-money deposit of at least $1,000 made in the last 30 days",
+            "value": "Rakeback on every real-money casino bet from Bronze 1, level-up rewards as you climb the VIP levels, and a weekly reload and monthly bonus at every level. A VIP transfer from another casino starts in the chat inside your account: Housebets checks the account's recent activity and, if it qualifies, its VIP team can offer 30-day VIP Challenges (wagering targets with a reward on completion). A VIP invitation is emailed automatically on reaching Platinum 3",
             "sourcing": "editorial",
             "sourceUrl": "https://help.housebets.com/en/articles/819736-can-housebets-match-my-vip-status-from-another-casino",
-            "asOf": "2026-09-17"
+            "asOf": "2026-12-05"
           },
           {
             "label": "Perks by level",
-            "value": "43 levels in nine families from Bronze (200 XP) to Castle 3 (500 million XP), where $1 wagered at a 1% house edge earns 1 XP. Instant and daily rakeback and level-up cash start at Bronze 1, the configurable weekly bonus at Silver 1 (10,000 XP) and the monthly bonus at Gold 1 (100,000 XP). A dedicated VIP host is available from Platinum 3 (1 million XP) and standard from Pearl. Level-up bonuses add up to $8.80 across Bronze, $49 across Silver, $250 across Gold, $1,200 across Platinum, $3,500 across Pearl, $15,000 across Onyx, $35,000 across Diamond and $60,000 each across Palladium and Castle.",
+            "value": "43 levels in nine families from Bronze (200 XP) to Castle 3 (500 million XP), where $1 wagered at a 1% house edge earns 1 XP. Instant and daily rakeback and level-up cash start at Bronze 1. A dedicated VIP host is available from Platinum 3 (1 million XP) and standard from Pearl. Level-up bonuses add up to $8.80 across Bronze, $49 across Silver, $250 across Gold, $1,200 across Platinum, $3,500 across Pearl, $15,000 across Onyx, $35,000 across Diamond and $60,000 each across Palladium and Castle.",
             "sourcing": "editorial",
             "sourceUrl": "https://www.housebets.com/rewards",
             "asOf": "2026-09-19"
