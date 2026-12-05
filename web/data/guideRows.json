@@ -1,5 +1,15 @@
 [
   {
+    "slug": "coinbase-five-assets-trading-suspension-january-2027",
+    "title": "Coinbase schedules five-asset trading suspension for January 4",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "The exchange has moved the affected order books to limit-only mode ahead of the planned suspension.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "what-is-stake-engine",
     "title": "What is Stake Engine? How its slots are made, reviewed and paid for",
     "mono": "SE",

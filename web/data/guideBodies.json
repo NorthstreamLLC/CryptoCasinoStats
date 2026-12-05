@@ -874,7 +874,7 @@
     "next": [
       {
         "href": "/slots/stake-engine",
-        "label": "Stake Engine slots",
+        "label": "Engine Slots",
         "hint": "The top 100 Engine games by 30-day turnover, with the RTP Stake lists for each."
       },
       {
@@ -886,6 +886,27 @@
         "href": "/guides/how-casino-rtp-versions-work",
         "label": "How RTP versions work",
         "hint": "Why the same game can pay back less at one casino than another."
+      }
+    ]
+  },
+  "coinbase-five-assets-trading-suspension-january-2027": {
+    "published": "2026-12-04",
+    "contentType": "news",
+    "key": [
+      "Coinbase posted the notice on December 3, 2026.",
+      "The suspension is scheduled for around 2 p.m. ET on January 4, 2027."
+    ],
+    "body": [
+      "Coinbase plans to suspend trading in Axis Robotics (AXIS), AirSwap (AST), Noice (NOICE), Shadow (SHDW) and Hivemapper (HONEY) on January 4, 2027, at approximately 2 p.m. Eastern Time. Its December 3 notice attributes the decision to a review against listing standards.",
+      "## Order books are already restricted",
+      "The company says the affected order books are in limit-only mode: customers can place and cancel limit orders, and matching can still occur. That restriction is distinct from the future trading suspension.",
+      "## Where the suspension applies",
+      "The announcement covers Coinbase Simple and Advanced Trade, Coinbase Exchange and Coinbase Prime. It does not specify deposit or withdrawal restrictions, so the trading notice should not be read as a statement about those services."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase Exchange: upcoming trading suspension",
+        "url": "https://status.exchange.coinbase.com/incidents/kqbt0tt600z5"
       }
     ]
   }
