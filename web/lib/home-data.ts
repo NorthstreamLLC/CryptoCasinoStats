@@ -1,6 +1,6 @@
 import { volumeTable, latestRun, isCurrent } from "./volume";
 import { ageDays } from "./site";
-import { RTP_REVIEW_DAYS } from "./slots";
+import { rtpStatus } from "./slots";
 import { allCasinos, casinoPath, atAGlance, OPS } from "./casinos";
 import { allReadings, getGame } from "./slots";
 import { hasLink } from "./outbound";
@@ -74,7 +74,7 @@ export function heroStats() {
     deposits: { value: fmtBig(dep.rows.reduce((a, b) => a + b.num, 0)), casinos: dep.rows.length, stale: dep.other.filter((r) => r.source === "FairGambling").length },
     wallets: { value: fmtBig(wal.rows.reduce((a, b) => a + b.num, 0)), casinos: wal.rows.length, stale: wal.other.filter((r) => r.source === "FairGambling").length },
     fgCovered: dep.rows.length + dep.other.filter((r) => r.source === "FairGambling").length,
-    readings: { value: String(readings.length), casinos: new Set(readings.map((r) => r.operatorSlug)).size, to: lastRead, ageDays: ageDays(lastRead), overdue: ageDays(lastRead) > RTP_REVIEW_DAYS },
+    readings: { value: String(readings.length), casinos: new Set(readings.map((r) => r.operatorSlug)).size, to: lastRead, ageDays: ageDays(lastRead), overdue: rtpStatus().overdue },
     casinosTracked: OPS.length,
     updated: [ref, lastRead].sort().at(-1)!,
   };

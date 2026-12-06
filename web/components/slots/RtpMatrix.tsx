@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { fmtDate } from "@/lib/site";
 import { RtpStatusBadge } from "@/components/RtpStatusBadge";
 import type { rtpMatrix } from "@/lib/slot-page";
 
@@ -18,7 +19,7 @@ export function RtpMatrix({ m }: { m: M }) {
         </p>
         <div className="flex items-center gap-4 text-xs text-text-dim">
           <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-accent/70" /> Matches studio</span>
-          <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-warning" /> Lower</span>
+          <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-warning" /> Historical or differs</span>
           <RtpStatusBadge />
         </div>
       </div>
@@ -44,7 +45,7 @@ export function RtpMatrix({ m }: { m: M }) {
                 {r.cells.map((c, i) => (
                   <td key={i} className="px-1.5 py-1.5">
                     {c ? (
-                      <span className={`ccs-num block rounded-md px-2 py-1.5 text-center font-semibold ${c.state === "lower" ? "bg-warning/20 text-warning" : "bg-accent-wash-strong text-accent-bright"}`}>{c.rtp.toFixed(2)}%</span>
+                      <span className={`ccs-num block rounded-md px-2 py-1.5 text-center font-semibold ${c.historical || c.state !== "match" ? "bg-warning/20 text-warning" : "bg-accent-wash-strong text-accent-bright"}`}>{c.rtp.toFixed(2)}%<span className="mt-1 block text-[10px] font-normal">{fmtDate(c.date)} · {c.historical ? "Historical" : "Recorded"}</span><span className="block text-[10px] font-normal">{c.state === "unknown" ? "Studio RTP unknown" : c.state === "match" ? "Matched studio" : `${c.state} than studio`}</span></span>
                     ) : (
                       <span className="block text-center text-text-dim">—</span>
                     )}

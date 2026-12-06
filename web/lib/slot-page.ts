@@ -1,3 +1,4 @@
+import { rtpFreshness, rtpComparison } from "./rtp-freshness";
 import { getGame, allReadings, fmtRtp, fmtX, CATALOGUE_AS_OF } from "./slots";
 import { artProxyPath } from "./art-proxy";
 import watchOps from "@/data/watchOps.json";
@@ -46,7 +47,7 @@ export function rtpMatrix() {
         provider: g?.rtp ?? null,
         cells: casinos.map((c) => {
           const r = rs.find((x) => x.slotSlug === s && x.operatorSlug === c.slug);
-          return r ? { rtp: r.rtp, state: g?.rtp != null && r.rtp < g.rtp - 0.1 ? "lower" : "match" } : null;
+          return r ? { rtp: r.rtp, date: r.checkedAt, historical: rtpFreshness([r]).overdue, state: rtpComparison(r.rtp, g?.rtp ?? null) } : null;
         }),
       };
     })
@@ -54,7 +55,7 @@ export function rtpMatrix() {
   const lastRead = rs.map((r) => r.checkedAt).sort().at(-1) ?? "";
   const matching = rs.filter((r) => {
     const g = getGame(r.slotSlug);
-    return g?.rtp == null || r.rtp >= g.rtp - 0.1;
+    return rtpComparison(r.rtp, g?.rtp ?? null) === "match";
   }).length;
   return { casinos, rows, lastRead, total: rs.length, matching };
 }

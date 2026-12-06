@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { rtpFreshness, rtpComparison } from '../lib/rtp-freshness.ts';
+const now = Date.parse('2026-12-05T12:00:00Z');
+const status = (...dates) => rtpFreshness(dates.map(checkedAt => ({checkedAt})), now);
+assert.equal(status('2026-09-18', '2026-12-05').historical, 1);
+assert.equal(status('2026-09-18', '2026-12-05').overdue, true);
+assert.equal(status('2026-12-05').overdue, false);
+assert.equal(status('2026-11-04').overdue, false);
+assert.equal(status('2026-11-03').overdue, true);
+for (const date of ['invalid', '2026-02-30', '2027-01-01']) assert.equal(status(date).overdue, true);
+assert.equal(status().total, 0);
+assert.equal(rtpComparison(96.53, null), 'unknown');
+assert.equal(rtpComparison(96.53, 96.53), 'match');
+assert.equal(rtpComparison(96.53, 96.54), 'lower');
+assert.equal(rtpComparison(96.54, 96.53), 'higher');
+console.log('13 RTP freshness and comparison assertions passed');

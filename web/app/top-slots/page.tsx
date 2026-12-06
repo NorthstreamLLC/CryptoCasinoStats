@@ -119,8 +119,8 @@ export default function TopSlotsPage() {
       <Section id="lists" eyebrow="Slots across crypto casinos" title="Picks, payers and volatility">
         <SlotLists
           lists={[
-            { title: "Top Community Slot Picks", note: "The games players come back to.", rows: COMMUNITY.map((s) => slotCard(s)) },
-            { title: "Top Paying Slots This Month", note: "The biggest maximum wins among recent releases.", rows: PAYING.map((s) => slotCard(s)) },
+            { title: "Selected Slot Guides", note: "Editorial selections from the game catalogue; not a player popularity ranking.", rows: COMMUNITY.map((s) => slotCard(s)) },
+            { title: "Advertised Maximum Wins", note: "Advertised payout caps for these selected games; not measured payouts or a monthly ranking.", rows: PAYING.map((s) => slotCard(s)) },
             { title: "Top Volatile Games", note: "Volatility as the studio describes it.", rows: VOLATILE.map(([s, v]) => ({ ...slotCard(s), tag: v })) },
           ]}
         />

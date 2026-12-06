@@ -17,7 +17,7 @@ export function RtpPanel({ slots, overdue = false }: { slots: RtpSlot[]; overdue
   const lo = 94;
   const hi = 97;
   const pos = (v: number) => `${Math.min(100, Math.max(0, ((v - lo) / (hi - lo)) * 100))}%`;
-  const allMatch = s.provider != null && s.readings.every((r) => Math.abs(r.rtp - s.provider!) < 0.05);
+  const allMatch = s.provider != null && s.readings.every((r) => Math.round(r.rtp * 100) === Math.round(s.provider! * 100));
   const date = s.readings.map((r) => r.date).sort().at(-1)!;
 
   return (
@@ -27,7 +27,7 @@ export function RtpPanel({ slots, overdue = false }: { slots: RtpSlot[]; overdue
         <h2 className="ccs-display mt-3 text-3xl sm:text-[2.6rem] sm:leading-[1.08]">The same slot can pay back less somewhere else.</h2>
         <p className="mt-4 text-text-secondary">
           Studios release games in several RTP versions and each casino picks one. We read the RTP each casino shows for its own copy, so you can see
-          which version you are actually playing.
+          what was recorded at the time. These observations do not confirm the version available today; check the current in-game paytable.
         </p>
         <Link href="/top-slots/#rtp-by-casino" className="ccs-btn-primary mt-6 inline-flex">See RTP by casino →</Link>
       </div>
@@ -68,11 +68,11 @@ export function RtpPanel({ slots, overdue = false }: { slots: RtpSlot[]; overdue
         <table>
           <caption>RTP of {s.name} by casino, read {fmt(date)}</caption>
           <thead>
-            <tr><th>Casino</th><th>RTP</th></tr>
+            <tr><th>Casino</th><th>RTP</th><th>Read on</th></tr>
           </thead>
           <tbody>
             {s.readings.map((r) => (
-              <tr key={r.slug}><td>{r.casino}</td><td>{r.rtp.toFixed(2)}%</td></tr>
+              <tr key={r.slug}><td>{r.casino}</td><td>{r.rtp.toFixed(2)}%</td><td>{fmt(r.date)}</td></tr>
             ))}
           </tbody>
         </table>
@@ -80,7 +80,7 @@ export function RtpPanel({ slots, overdue = false }: { slots: RtpSlot[]; overdue
 
         <p className="mt-6 rounded-lg bg-page px-4 py-3 text-sm text-text-secondary">
           {allMatch
-            ? `All ${s.readings.length} casinos showed the studio's ${s.provider!.toFixed(2)}% version when we read them on ${fmt(date)}.`
+            ? `All ${s.readings.length} casinos showed the studio's ${s.provider!.toFixed(2)}% version in our stored observations (latest reading: ${fmt(date)}).`
             : `Readings differ from the studio's figure at some casinos (read ${fmt(date)}).`}
           {overdue && <span className="mt-1 block text-xs font-semibold text-warning">Historical: these readings are past their monthly re-check, and a casino may have changed version since.</span>}
         </p>
