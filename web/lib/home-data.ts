@@ -1,5 +1,6 @@
 import { volumeTable, latestRun, isCurrent } from "./volume";
 import { ageDays } from "./site";
+import { rtpFreshness } from "./rtp-freshness";
 import { rtpStatus } from "./slots";
 import { allCasinos, casinoPath, atAGlance, OPS } from "./casinos";
 import { allReadings, getGame } from "./slots";
@@ -131,7 +132,7 @@ export interface RtpSlot {
   slug: string;
   name: string;
   provider: number | null;
-  readings: { casino: string; slug: string; rtp: number; date: string }[];
+  readings: { casino: string; slug: string; rtp: number; date: string; historical: boolean }[];
 }
 
 export function rtpSlots(): RtpSlot[] {
@@ -143,7 +144,7 @@ export function rtpSlots(): RtpSlot[] {
       slug: s,
       name: getGame(s)?.name ?? s,
       provider: getGame(s)?.rtp ?? null,
-      readings: rs.filter((r) => r.slotSlug === s).map((r) => ({ casino: names[r.operatorSlug] ?? r.operatorSlug, slug: r.operatorSlug, rtp: r.rtp, date: r.checkedAt })),
+      readings: rs.filter((r) => r.slotSlug === s).map((r) => ({ casino: names[r.operatorSlug] ?? r.operatorSlug, slug: r.operatorSlug, rtp: r.rtp, date: r.checkedAt, historical: rtpFreshness([r]).overdue })),
     }))
     .sort((a, b) => b.readings.length - a.readings.length);
 }

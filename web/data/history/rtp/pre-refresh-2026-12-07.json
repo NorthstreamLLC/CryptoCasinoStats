@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sweet-bonanza-1000:stake:2026-09-18",
+    "slotSlug": "sweet-bonanza-1000",
+    "operatorSlug": "stake",
+    "rtp": 96.53,
+    "publishedRtp": 96.53,
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
+    "source": "operator_game_page",
+    "notes": "RTP tag on Stake game page (Description tab): 96.53%"
+  },
+  {
+    "id": "wanted-dead-or-a-wild:stake:2026-09-18",
+    "slotSlug": "wanted-dead-or-a-wild",
+    "operatorSlug": "stake",
+    "rtp": 96.38,
+    "publishedRtp": 96.38,
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
+    "source": "operator_game_page",
+    "notes": "RTP tag on Stake game page (Description tab): 96.38%"
+  },
+  {
+    "id": "wanted-dead-or-a-wild:gamdom:2026-09-18",
+    "slotSlug": "wanted-dead-or-a-wild",
+    "operatorSlug": "gamdom",
+    "rtp": 96.38,
+    "publishedRtp": 96.38,
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
+    "source": "operator_game_page",
+    "notes": "RTP shown on Gamdom game page: 96.38%"
+  },
+  {
+    "id": "sweet-bonanza-1000:gamdom:2026-09-18",
+    "slotSlug": "sweet-bonanza-1000",
+    "operatorSlug": "gamdom",
+    "rtp": 96.53,
+    "publishedRtp": 96.53,
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
+    "source": "operator_game_page",
+    "notes": "RTP shown on Gamdom game page: 96.53%"
+  },
+  {
+    "id": "wanted-dead-or-a-wild:shuffle:2026-09-18",
+    "slotSlug": "wanted-dead-or-a-wild",
+    "operatorSlug": "shuffle",
+    "rtp": 96.38,
+    "publishedRtp": 96.38,
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
+    "source": "operator_game_page",
+    "notes": "Shuffle game page: edge 3.62% (96.38% RTP)"
+  },
+  {
+    "id": "sweet-bonanza-1000:shuffle:2026-09-18",
+    "slotSlug": "sweet-bonanza-1000",
+    "operatorSlug": "shuffle",
+    "rtp": 96.53,
+    "publishedRtp": 96.53,
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
+    "source": "operator_game_page",
+    "notes": "Shuffle game page: edge 3.47% (96.53% RTP)"
+  }
+]

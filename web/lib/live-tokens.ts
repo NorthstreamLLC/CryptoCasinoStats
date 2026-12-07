@@ -48,7 +48,7 @@ function values() {
     "rtp.state": () => (rtp.overdue ? "historical " : ""),
     "rtp.note": () =>
       rtp.overdue
-        ? "Those readings are deliberately labelled historical because the monthly re-check is overdue."
+        ? "Older observations remain historical where their monthly re-check is overdue. Each reading retains its own date."
         : `Those readings are within the monthly re-check window; the next check is due by ${esc(longDate(rtp.due))}.`,
   };
   return fn;

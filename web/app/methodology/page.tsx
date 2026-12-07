@@ -18,7 +18,7 @@ export default function Page() {
   const SOURCES = [
     ["30-day deposit volume", "FairGambling, Tanzanite", "Third-party wallet attribution", "FairGambling daily, automatically; Tanzanite by hand"],
     ["Hot-wallet balance", "FairGambling", "Third-party wallet attribution", "Daily, automatically"],
-    ["RTP at a casino", "The casino's game page or in-game paytable", "Read by our team", rtp.overdue ? `Monthly, by hand; current set read ${fmtDate(rtp.last)}, overdue` : `Monthly, by hand; next by ${fmtDate(rtp.due)}`],
+    ["RTP at a casino", "The casino's game page or in-game paytable", "Read by our team", rtp.overdue ? `Monthly review; ${rtp.historical}/${rtp.total} overdue; latest observation ${fmtDate(rtp.last)}` : `Monthly, by hand; next by ${fmtDate(rtp.due)}`],
     ["Slot RTP, volatility, max win", "Studio data via slotessentials.com", "Studio-published", "With each catalogue export"],
     ["KYC, limits, fees, licence", "The casino's own terms and help pages", "Read by our team", "Re-checked periodically; each fact shows its date"],
     ["Withdrawal times", "The casino's own terms and help pages", "The casino's claim, not timed by us", "With the casino facts"],
@@ -115,9 +115,9 @@ export default function Page() {
               <p>
                 Studios often release a slot in several RTP versions, and each casino chooses which one to run. A casino RTP reading is the RTP that casino
                 shows for its own copy of the game, read by our team on the casino&apos;s game page or in the in-game paytable, with the date. Readings are
-                re-checked monthly. The current set was read on {fmtDate(lastRead)}
-                {rtp.overdue ? <>, so it is <strong>overdue</strong>: until it is re-read every reading is labelled historical, because a casino can switch to a different RTP version at any time.</> : <>; the next check is due by {fmtDate(rtp.due)}.</>}{" "}
-                See them all on <Link href="/top-slots/#rtp-by-casino">RTP by casino</Link>.
+                due for re-checking monthly. The latest observation was read on {fmtDate(lastRead)}
+                {rtp.overdue ? <>; <strong>{rtp.historical} of {rtp.total} observations are overdue</strong> and remain historical. Each observation keeps its own date; refreshing one does not refresh the others.</> : <>; the next check is due by {fmtDate(rtp.due)}.</>}{" "}
+                Public game-page figures are advertised claims, not authenticated paytable checks. A region or optional game mode may use a different configuration. See them all on <Link href="/top-slots/#rtp-by-casino">RTP by casino</Link>.
               </p>
               <p>
                 We do not publish an RTP above 100%. RTP is a game&apos;s long-run theoretical return: almost always below 100%, and exactly 100% only

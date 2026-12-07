@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SOURCE_LABEL } from "@/lib/slots";
 import { fmtDate } from "@/lib/site";
 import { RtpStatusBadge } from "@/components/RtpStatusBadge";
 import type { rtpMatrix } from "@/lib/slot-page";
@@ -23,6 +24,7 @@ export function RtpMatrix({ m }: { m: M }) {
           <RtpStatusBadge />
         </div>
       </div>
+      <p className="px-5 py-3 text-xs text-text-dim">Casino-page figures are advertised RTP observations, not confirmation of the current in-game configuration. Check the paytable for your region and game mode.</p>
       <div className="overflow-x-auto">
         <table className="w-full min-w-[760px] border-collapse text-sm">
           <caption className="sr-only">RTP each casino showed for its own copy of each slot, against the studio&apos;s published RTP</caption>
@@ -45,7 +47,7 @@ export function RtpMatrix({ m }: { m: M }) {
                 {r.cells.map((c, i) => (
                   <td key={i} className="px-1.5 py-1.5">
                     {c ? (
-                      <span className={`ccs-num block rounded-md px-2 py-1.5 text-center font-semibold ${c.historical || c.state !== "match" ? "bg-warning/20 text-warning" : "bg-accent-wash-strong text-accent-bright"}`}>{c.rtp.toFixed(2)}%<span className="mt-1 block text-[10px] font-normal">{fmtDate(c.date)} · {c.historical ? "Historical" : "Recorded"}</span><span className="block text-[10px] font-normal">{c.state === "unknown" ? "Studio RTP unknown" : c.state === "match" ? "Matched studio" : `${c.state} than studio`}</span></span>
+                      <span className={`ccs-num block rounded-md px-2 py-1.5 text-center font-semibold ${c.historical || c.state !== "match" ? "bg-warning/20 text-warning" : "bg-accent-wash-strong text-accent-bright"}`}>{c.rtp.toFixed(2)}%<span className="mt-1 block text-[10px] font-normal">{fmtDate(c.date)} · {c.historical ? "Historical" : "Recorded"}</span><span className="block text-[10px] font-normal">{c.state === "unknown" ? "Studio RTP unknown" : c.state === "match" ? "Matched studio" : `${c.state} than studio`}</span>{c.sourceUrl && <a href={c.sourceUrl} className="mt-1 block text-[10px] underline" rel="nofollow">{SOURCE_LABEL[c.source]}</a>}</span>
                     ) : (
                       <span className="block text-center text-text-dim">—</span>
                     )}

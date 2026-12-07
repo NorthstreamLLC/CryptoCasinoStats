@@ -343,6 +343,7 @@ export interface RtpReading {
   checkedAt: string; // ISO date
   checkedBy: string;
   source: "in_client_paytable" | "operator_game_page" | "operator_support" | "reader_report";
+  sourceUrl?: string; // Public source claim, not an authenticated paytable check
   screenshotUrl?: string;
   notes?: string;
 }

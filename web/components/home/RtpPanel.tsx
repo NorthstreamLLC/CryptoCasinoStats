@@ -72,7 +72,7 @@ export function RtpPanel({ slots, overdue = false }: { slots: RtpSlot[]; overdue
           </thead>
           <tbody>
             {s.readings.map((r) => (
-              <tr key={r.slug}><td>{r.casino}</td><td>{r.rtp.toFixed(2)}%</td><td>{fmt(r.date)}</td></tr>
+              <tr key={r.slug}><td>{r.casino}</td><td>{r.rtp.toFixed(2)}%</td><td>{fmt(r.date)}{r.historical ? " (historical)" : ""}</td></tr>
             ))}
           </tbody>
         </table>
@@ -82,7 +82,7 @@ export function RtpPanel({ slots, overdue = false }: { slots: RtpSlot[]; overdue
           {allMatch
             ? `All ${s.readings.length} casinos showed the studio's ${s.provider!.toFixed(2)}% version in our stored observations (latest reading: ${fmt(date)}).`
             : `Readings differ from the studio's figure at some casinos (read ${fmt(date)}).`}
-          {overdue && <span className="mt-1 block text-xs font-semibold text-warning">Historical: these readings are past their monthly re-check, and a casino may have changed version since.</span>}
+          {overdue && <span className="mt-1 block text-xs font-semibold text-warning">Some readings are past their monthly re-check. See the dated casino table before relying on an observation.</span>}
         </p>
       </div>
     </div>

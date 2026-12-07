@@ -47,7 +47,7 @@ export function rtpMatrix() {
         provider: g?.rtp ?? null,
         cells: casinos.map((c) => {
           const r = rs.find((x) => x.slotSlug === s && x.operatorSlug === c.slug);
-          return r ? { rtp: r.rtp, date: r.checkedAt, historical: rtpFreshness([r]).overdue, state: rtpComparison(r.rtp, g?.rtp ?? null) } : null;
+          return r ? { rtp: r.rtp, date: r.checkedAt, sourceUrl: r.sourceUrl, source: r.source, historical: rtpFreshness([r]).overdue, state: rtpComparison(r.rtp, g?.rtp ?? null) } : null;
         }),
       };
     })
