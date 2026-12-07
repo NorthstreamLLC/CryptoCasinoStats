@@ -176,16 +176,15 @@
     "notes": "RTP tag on Stake game page (Description tab): 96.50%"
   },
   {
-    "id": "sweet-bonanza-1000:stake:2026-12-07",
+    "id": "sweet-bonanza-1000:stake:2026-09-18",
     "slotSlug": "sweet-bonanza-1000",
     "operatorSlug": "stake",
     "rtp": 96.53,
     "publishedRtp": 96.53,
-    "checkedAt": "2026-12-07",
-    "checkedBy": "CryptoCasinoStats public-page audit",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "notes": "Public casino game page retrieved by HTTP on 2026-12-07 lists 96.53% RTP for this exact title. Advertised page figure only; no authenticated game or in-game paytable was inspected. Mode-specific and regional configurations are not verified.",
-    "sourceUrl": "https://stake.com/casino/games/pragmatic-play-sweet-bonanza-1000"
+    "notes": "RTP tag on Stake game page (Description tab): 96.53%"
   },
   {
     "id": "sugar-rush-1000:stake:2026-09-18",
@@ -199,16 +198,15 @@
     "notes": "RTP tag on Stake game page (Description tab): 96.53%"
   },
   {
-    "id": "wanted-dead-or-a-wild:stake:2026-12-07",
+    "id": "wanted-dead-or-a-wild:stake:2026-09-18",
     "slotSlug": "wanted-dead-or-a-wild",
     "operatorSlug": "stake",
     "rtp": 96.38,
     "publishedRtp": 96.38,
-    "checkedAt": "2026-12-07",
-    "checkedBy": "CryptoCasinoStats public-page audit",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "notes": "Public casino game page retrieved by HTTP on 2026-12-07 lists 96.38% RTP for this exact title. Advertised page figure only; no authenticated game or in-game paytable was inspected. Mode-specific and regional configurations are not verified.",
-    "sourceUrl": "https://stake.com/casino/games/hacksaw-wanted-dead-or-a-wild"
+    "notes": "RTP tag on Stake game page (Description tab): 96.38%"
   },
   {
     "id": "le-bandit:stake:2026-09-18",
@@ -354,16 +352,15 @@
     "notes": "Rainbet game page, labelled Max RTP: 96.08%"
   },
   {
-    "id": "wanted-dead-or-a-wild:gamdom:2026-12-07",
+    "id": "wanted-dead-or-a-wild:gamdom:2026-09-18",
     "slotSlug": "wanted-dead-or-a-wild",
     "operatorSlug": "gamdom",
     "rtp": 96.38,
     "publishedRtp": 96.38,
-    "checkedAt": "2026-12-07",
-    "checkedBy": "CryptoCasinoStats public-page audit",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "notes": "Public casino game page retrieved by HTTP on 2026-12-07 lists 96.38% RTP for this exact title. Advertised page figure only; no authenticated game or in-game paytable was inspected. Mode-specific and regional configurations are not verified.",
-    "sourceUrl": "https://gamdom.com/casino/wanted-hacksaw-gaming"
+    "notes": "RTP shown on Gamdom game page: 96.38%"
   },
   {
     "id": "stormforged:gamdom:2026-09-18",
@@ -421,16 +418,15 @@
     "notes": "RTP shown on Gamdom game page: 96.00%"
   },
   {
-    "id": "sweet-bonanza-1000:gamdom:2026-12-07",
+    "id": "sweet-bonanza-1000:gamdom:2026-09-18",
     "slotSlug": "sweet-bonanza-1000",
     "operatorSlug": "gamdom",
     "rtp": 96.53,
     "publishedRtp": 96.53,
-    "checkedAt": "2026-12-07",
-    "checkedBy": "CryptoCasinoStats public-page audit",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "notes": "Public casino game page retrieved by HTTP on 2026-12-07 lists 96.53% RTP for this exact title. Advertised page figure only; no authenticated game or in-game paytable was inspected. Mode-specific and regional configurations are not verified.",
-    "sourceUrl": "https://gamdom.com/casino/sweet-bonanza-1000-pragmatic-play"
+    "notes": "RTP shown on Gamdom game page: 96.53%"
   },
   {
     "id": "sugar-rush-1000:gamdom:2026-09-18",
@@ -455,16 +451,15 @@
     "notes": "Shuffle game page: edge 4.00% (96.00% RTP)"
   },
   {
-    "id": "wanted-dead-or-a-wild:shuffle:2026-12-07",
+    "id": "wanted-dead-or-a-wild:shuffle:2026-09-18",
     "slotSlug": "wanted-dead-or-a-wild",
     "operatorSlug": "shuffle",
     "rtp": 96.38,
     "publishedRtp": 96.38,
-    "checkedAt": "2026-12-07",
-    "checkedBy": "CryptoCasinoStats public-page audit",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "notes": "Public casino game page retrieved by HTTP on 2026-12-07 lists 96.38% RTP for this exact title. Advertised page figure only; no authenticated game or in-game paytable was inspected. Mode-specific and regional configurations are not verified.",
-    "sourceUrl": "https://shuffle.com/games/hacksaw-wanted-dead-or-a-wild"
+    "notes": "Shuffle game page: edge 3.62% (96.38% RTP)"
   },
   {
     "id": "le-bandit:shuffle:2026-09-18",
@@ -489,16 +484,15 @@
     "notes": "In-game paytable: 96.41%; Shuffle game page edge 3.59%"
   },
   {
-    "id": "sweet-bonanza-1000:shuffle:2026-12-07",
+    "id": "sweet-bonanza-1000:shuffle:2026-09-18",
     "slotSlug": "sweet-bonanza-1000",
     "operatorSlug": "shuffle",
     "rtp": 96.53,
     "publishedRtp": 96.53,
-    "checkedAt": "2026-12-07",
-    "checkedBy": "CryptoCasinoStats public-page audit",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "notes": "Public casino game page retrieved by HTTP on 2026-12-07 lists 96.53% RTP for this exact title. Advertised page figure only; no authenticated game or in-game paytable was inspected. Mode-specific and regional configurations are not verified.",
-    "sourceUrl": "https://shuffle.com/games/pragmaticexternal-sweet-bonanza-1000"
+    "notes": "Shuffle game page: edge 3.47% (96.53% RTP)"
   },
   {
     "id": "sugar-rush-1000:shuffle:2026-09-18",
