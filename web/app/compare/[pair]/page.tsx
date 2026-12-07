@@ -183,7 +183,7 @@ export default async function ComparePage({ params }: { params: Promise<{ pair: 
           id="rtp"
           eyebrow="Slot RTP"
           title={`The same ${d.shared.length} slots, read at both`}
-          lede={`A studio publishes a default RTP; a casino can run a lower version of the same game. These are the figures each casino showed for its own copy.${d.rtp.overdue ? ` Readings last taken ${fmtDate(d.rtp.last)}: historical, re-check overdue.` : ""}`}
+          lede={`A studio publishes a default RTP; a casino can run a lower version of the same game. These are the figures each casino showed for its own copy.${d.rtpNote ? ` ${d.rtpNote}.` : ""}`}
           tint={!hasChart}
         >
           <div className="ccs-card min-w-0 overflow-x-auto">

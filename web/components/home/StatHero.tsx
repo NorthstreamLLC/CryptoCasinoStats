@@ -10,7 +10,7 @@ export function StatHero({ s }: { s: Stats }) {
   const cards = [
     { value: s.deposits.value, label: "30-day on-chain deposits", foot: `${s.deposits.casinos} of ${s.fgCovered} casinos FairGambling covers, each its trailing 30 days as read on ${fmtDate(s.run)}.${excluded(s.deposits.stale)}`, href: "/casinos/#volume" },
     { value: s.wallets.value, label: "Held in casino hot wallets", foot: `${s.wallets.casinos} casinos, balances read on ${fmtDate(s.run)} (FairGambling).${excluded(s.wallets.stale)}`, href: "/casinos/#volume" },
-    { value: s.readings.value, label: s.readings.overdue ? "Casino RTP readings (historical)" : "Casino RTP readings", foot: `${s.readings.casinos} casinos, last read ${fmtDate(s.readings.to)}${s.readings.overdue ? ". Monthly re-check overdue" : ""}`, href: "/top-slots/#rtp-by-casino" },
+    { value: s.readings.value, label: s.readings.historical === Number(s.readings.value) ? "Casino RTP readings (historical)" : "Casino RTP readings", foot: !s.readings.overdue ? `${s.readings.casinos} casinos, last read ${fmtDate(s.readings.to)}` : s.readings.historical === Number(s.readings.value) ? `${s.readings.casinos} casinos, last read ${fmtDate(s.readings.to)}. Monthly re-check overdue` : `${s.readings.casinos} casinos. ${Number(s.readings.value) - s.readings.historical} read ${fmtDate(s.readings.to)}; ${s.readings.historical} historical, re-check overdue`, href: "/top-slots/#rtp-by-casino" },
   ];
   return (
     <section className="ccs-hero relative overflow-hidden border-b border-border">

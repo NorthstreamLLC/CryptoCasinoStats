@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CountUp } from "@/components/home/CountUp";
 import { CasinoMark } from "@/components/CasinoMark";
-import { rtpStatus } from "@/lib/slots";
+import { rtpFreshness } from "@/lib/rtp-freshness";
 import { fmtDate } from "@/lib/site";
 import type { CasinoProfileData } from "@/lib/casino-profile";
 
@@ -11,10 +11,12 @@ export function ProfileHero({ p, logo, tagline }: { p: CasinoProfileData; logo?:
   const dep = p.deposits.find((d) => d.source === "FairGambling") ?? p.deposits[0];
   const wal = p.wallet[0];
   const lastRead = p.readings.map((r) => r.checkedAt).sort().at(-1);
+  const rf = rtpFreshness(p.readings);
+  const allOld = rf.overdue && rf.historical === rf.total;
   const stats = [
     dep && { value: dep.value, label: "30-day on-chain deposits", foot: p.rank ? `#${p.rank.pos} of ${p.rank.of} tracked · ${dep.source}, ${fmtDate(dep.asOf)}` : `${dep.source}, ${fmtDate(dep.asOf)}`, href: "#on-chain" },
     wal && { value: wal.value, label: "Hot-wallet balance", foot: `${p.walletRank ? `#${p.walletRank.pos} of ${p.walletRank.of} · ` : ""}${wal.source}, ${fmtDate(wal.asOf)}`, href: "#on-chain" },
-    p.readings.length > 0 && { value: String(p.readings.length), label: rtpStatus().overdue ? "Slot RTPs read (historical)" : "Slot RTPs read here", foot: `On ${o.name}'s own pages, ${fmtDate(lastRead!)}${rtpStatus().overdue ? "; re-check overdue" : ""}`, href: "#slots" },
+    p.readings.length > 0 && { value: String(p.readings.length), label: allOld ? "Slot RTPs read (historical)" : "Slot RTPs read here", foot: `On ${o.name}'s own pages, latest ${fmtDate(lastRead!)}${allOld ? "; re-check overdue" : rf.overdue ? `; ${rf.historical} of ${rf.total} historical` : ""}`, href: "#slots" },
     { value: p.glance.withdrawal.label, label: "Stated withdrawal time", foot: p.glance.withdrawal.caption === "stated" ? `${o.name}'s own claim, not timed by us` : p.glance.withdrawal.caption, href: "#terms" },
   ].filter(Boolean).slice(0, 3) as { value: string; label: string; foot: string; href: string }[];
   const updated = [dep?.asOf, wal?.asOf, lastRead].filter(Boolean).sort().at(-1);

@@ -4,7 +4,8 @@ import { kycTierOf, kycWhy, KYC_TIER_LABEL } from "./kyc";
 import { payoutText } from "./payout";
 import { wagerView } from "./wager";
 import { getSpecFact } from "./spec-sheet";
-import { readingsFor, getGame, rtpStatus, SOURCE_LABEL } from "./slots";
+import { readingsFor, getGame, SOURCE_LABEL } from "./slots";
+import { rtpFreshness } from "./rtp-freshness";
 import { historySeries, type SeriesPoint } from "./history";
 import { isCurrent } from "./volume";
 import { depositorsFor } from "./depositors";
@@ -102,7 +103,9 @@ export function compareData(pair: Pair) {
       };
     })
     .sort((x, y) => x.name.localeCompare(y.name));
-  const rtp = rtpStatus();
+  // Status of these readings only: a mixed set says so rather than calling every row historical.
+  const rtp = rtpFreshness(shared.flatMap((s) => [{ checkedAt: s.a.date }, { checkedAt: s.b.date }]));
+  const rtpNote = !rtp.overdue ? "" : rtp.historical === rtp.total ? "These readings are historical and due a re-check" : `${rtp.historical} of these ${rtp.total} readings are historical and due a re-check; each shows its date`;
 
   // Sentences that restate the figures. Each names its source and date.
   const lines: string[] = [];
@@ -132,7 +135,7 @@ export function compareData(pair: Pair) {
     const bHi = shared.filter((s) => s.b.rtp > s.a.rtp).length;
     const eq = shared.length - aHi - bHi;
     const parts = [aHi && `${A.name} showed the higher RTP on ${aHi}`, bHi && `${B.name} on ${bHi}`, eq && `they matched on ${eq}`].filter(Boolean).join(", ");
-    lines.push(`We read the RTP of ${shared.length} of the same slots at both: ${parts}${rtp.overdue ? ". These readings are historical and due a re-check" : ""}.`);
+    lines.push(`We read the RTP of ${shared.length} of the same slots at both: ${parts}${rtpNote ? `. ${rtpNote}` : ""}.`);
   }
 
   const asOf = [A.deposits?.asOf, B.deposits?.asOf].filter((x): x is string => !!x).sort().at(-1) ?? null;
@@ -144,6 +147,7 @@ export function compareData(pair: Pair) {
     facts,
     shared,
     rtp,
+    rtpNote,
     lines,
     asOf,
     path: comparePath(pair),

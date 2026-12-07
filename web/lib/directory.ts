@@ -4,7 +4,8 @@ import { hasLink } from "./outbound";
 import { kycTierOf, type KycTier } from "./kyc";
 import { payoutView, payoutText } from "./payout";
 import { wagerView } from "./wager";
-import { readingsFor, rtpStatus } from "./slots";
+import { readingsFor } from "./slots";
+import { rtpFreshness } from "./rtp-freshness";
 import coinsBy from "@/data/coinsBy.json";
 import type { DirRow } from "@/components/casinos/Directory";
 
@@ -58,7 +59,7 @@ export function headToHead(slugs: string[]) {
     return {
       ...r,
       coins: ((coinsBy as Record<string, string[]>)[s] ?? []).slice(0, 6).join(" · "),
-      rtp: rd.length ? `${rd.length} slots, ${lo!.toFixed(2)}–${hi!.toFixed(2)}% (read ${new Date(`${rd.map((x) => x.checkedAt).sort().at(-1)}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}${rtpStatus().overdue ? ", historical" : ""})` : "—",
+      rtp: rd.length ? `${rd.length} slots, ${lo!.toFixed(2)}–${hi!.toFixed(2)}% (read ${new Date(`${rd.map((x) => x.checkedAt).sort().at(-1)}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}${(() => { const f = rtpFreshness(rd); return !f.overdue ? "" : f.historical === f.total ? ", historical" : `, ${f.historical} historical`; })()})` : "—",
       rtpDate: rd.map((x) => x.checkedAt).sort().at(-1) ?? null,
     };
   });

@@ -45,7 +45,8 @@ function values() {
     "rtp.count": () => String(readings.length),
     "rtp.casinos": () => count(new Set(readings.map((r) => r.operatorSlug)).size),
     "rtp.last": () => longDate(rtp.last),
-    "rtp.state": () => (rtp.overdue ? "historical " : ""),
+    // "historical" only when every reading is; a mixed set is described by rtp.note.
+    "rtp.state": () => (rtp.overdue && rtp.historical === rtp.total ? "historical " : ""),
     "rtp.note": () =>
       rtp.overdue
         ? "Older observations remain historical where their monthly re-check is overdue. Each reading retains its own date."
