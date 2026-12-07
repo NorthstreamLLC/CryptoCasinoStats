@@ -3,6 +3,7 @@ import logos from "@/data/logos.json";
 
 const MAP = (logos as { logos: Record<string, string> }).logos;
 const LIGHT = new Set((logos as { lightBacking?: string[] }).lightBacking ?? []);
+const THUMBS = (logos as { thumbs?: Record<string, string> }).thumbs ?? {};
 export const casinoLogo = (slug: string): string | null => MAP[slug] ?? null;
 
 /**
@@ -11,7 +12,8 @@ export const casinoLogo = (slug: string): string | null => MAP[slug] ?? null;
  * components too.
  */
 export function CasinoMark({ slug, name, mono, size = 40, className = "" }: { slug: string; name: string; mono?: string; size?: number; className?: string }) {
-  const src = casinoLogo(slug);
+  // The small WebP copy when one exists (scripts/logo-thumbs.mjs); the original otherwise.
+  const src = THUMBS[slug] ?? casinoLogo(slug);
   const box = { width: size, height: size };
   if (src) {
     // Dark marks on a transparent background get a light tile so they show on the dark page.

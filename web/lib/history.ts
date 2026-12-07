@@ -167,3 +167,18 @@ export function historySeries(slug: string, k: "deposits" | "wallet", latest?: {
   if (latest?.current && Number.isFinite(latest.num)) pts.set(latest.asOf, { date: latest.asOf, num: latest.num, value: latest.value, sourceUrl: latest.sourceUrl });
   return [...pts.values()].sort((a, b) => a.date.localeCompare(b.date));
 }
+
+/**
+ * Ranks from the most recent weekly snapshot at least six days before `ref`,
+ * counting only figures that were current in that snapshot, for "up 2 since
+ * 30 Nov" markers next to today's ranking.
+ */
+export function priorRanks(k: "deposits" | "wallet", ref: string): { since: string; ranks: Map<string, number> } | null {
+  const snap = [...snapshots()].reverse().find((s) => days(s.date, ref) >= 6);
+  if (!snap) return null;
+  const ranked = Object.entries(snap.casinos)
+    .map(([slug, c]) => [slug, c[k]] as const)
+    .filter(([, f]) => currentIn(f, snap.date))
+    .sort((a, b) => b[1]!.num - a[1]!.num);
+  return { since: snap.date, ranks: new Map(ranked.map(([slug], i) => [slug, i + 1])) };
+}

@@ -18,9 +18,12 @@ export default function Page() {
   const SOURCES = [
     ["30-day deposit volume", "FairGambling, Tanzanite", "Third-party wallet attribution", "FairGambling daily, automatically; Tanzanite by hand"],
     ["Hot-wallet balance", "FairGambling", "Third-party wallet attribution", "Daily, automatically"],
+    ["Depositors and deposit counts", "FairGambling", "Third-party wallet attribution; averages are our division of its totals", "Daily, automatically"],
+    ["Rank change (▲▼)", "Our weekly snapshots of FairGambling figures", "Compares today's rank with the rank a week earlier, among figures current at each date", "Daily, against the latest weekly snapshot"],
     ["RTP at a casino", "The casino's game page or in-game paytable", "Read by our team", rtp.overdue ? `Monthly review; ${rtp.historical}/${rtp.total} overdue; latest observation ${fmtDate(rtp.last)}` : `Monthly, by hand; next by ${fmtDate(rtp.due)}`],
     ["Slot RTP, volatility, max win", "Studio data via slotessentials.com", "Studio-published", "With each catalogue export"],
-    ["KYC, limits, fees, licence", "The casino's own terms and help pages", "Read by our team", "Re-checked periodically; each fact shows its date"],
+    ["KYC, limits, fees, licence, coins accepted", "The casino's own terms and help pages", "Read by our team", "Re-checked periodically; each fact shows its date"],
+    ["Network facts (block time, finality, fees)", "Each network's own documentation", "Quoted with a link", "When the coin guides are reviewed"],
     ["Withdrawal times", "The casino's own terms and help pages", "The casino's claim, not timed by us", "With the casino facts"],
   ];
   return (

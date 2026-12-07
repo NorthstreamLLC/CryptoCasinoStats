@@ -1,4 +1,5 @@
 import { volumeTable, latestRun, isCurrent } from "./volume";
+import { priorRanks } from "./history";
 import { ageDays } from "./site";
 import { rtpFreshness } from "./rtp-freshness";
 import { rtpStatus } from "./slots";
@@ -27,6 +28,8 @@ export interface BoardRow {
   source: string;
   sourceUrl: string;
   asOf: string;
+  /** Places moved since the prior weekly snapshot (positive = up); absent when not ranked in both. */
+  move?: number;
 }
 
 export interface OtherRow extends BoardRow {
@@ -38,7 +41,7 @@ export interface OtherRow extends BoardRow {
  * (comparable, ranked), and everything else (older FairGambling figures, or a
  * casino only another tracker covers), listed apart with the reason.
  */
-function board(metric: "deposits" | "wallet"): { rows: BoardRow[]; other: OtherRow[] } {
+function board(metric: "deposits" | "wallet"): { rows: BoardRow[]; other: OtherRow[]; since: string | null } {
   const ref = latestRun();
   const rows: BoardRow[] = [];
   const other: OtherRow[] = [];
@@ -53,8 +56,13 @@ function board(metric: "deposits" | "wallet"): { rows: BoardRow[]; other: OtherR
     else other.push({ ...row, reason: fg ? "Not re-read this week" : `${f.source} only` });
   }
   rows.sort((a, b) => b.num - a.num);
+  const prior = priorRanks(metric, ref);
+  rows.forEach((row, i) => {
+    const was = prior?.ranks.get(row.slug);
+    if (was) row.move = was - (i + 1);
+  });
   other.sort((a, b) => b.asOf.localeCompare(a.asOf) || b.num - a.num);
-  return { rows, other };
+  return { rows, other, since: prior?.since ?? null };
 }
 
 const fmtBig = (n: number) => (n >= 1e9 ? `$${(n / 1e9).toFixed(2)}B` : `$${Math.round(n / 1e6)}M`);
@@ -84,7 +92,7 @@ export function heroStats() {
 export function leaderboards(limit = 10) {
   const d = board("deposits");
   const w = board("wallet");
-  return { asOf: latestRun(), deposits: d.rows.slice(0, limit), wallet: w.rows.slice(0, limit), depositsOther: d.other, walletOther: w.other };
+  return { asOf: latestRun(), since: d.since, deposits: d.rows.slice(0, limit), wallet: w.rows.slice(0, limit), depositsOther: d.other, walletOther: w.other };
 }
 
 export interface FinderCasino {

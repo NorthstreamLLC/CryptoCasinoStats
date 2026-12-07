@@ -76,7 +76,7 @@ export default function CasinosPage() {
       </Section>
 
       <Section id="volume" eyebrow="On-chain deposit volume" title="All tracked casinos, ranked" lede="Third-party attribution of 30-day deposits and hot-wallet balances, as each tracker published them." action={<Link href="/methodology/" className="ccs-btn-ghost">How to read these</Link>}>
-        <Leaderboard deposits={lb.deposits} wallet={lb.wallet} depositsOther={lb.depositsOther} walletOther={lb.walletOther} asOf={lb.asOf} showOther />
+        <Leaderboard deposits={lb.deposits} wallet={lb.wallet} depositsOther={lb.depositsOther} walletOther={lb.walletOther} asOf={lb.asOf} since={lb.since} showOther />
       </Section>
 
       <section className="bg-section py-16 sm:py-24">

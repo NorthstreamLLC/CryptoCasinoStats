@@ -84,7 +84,7 @@ export default function Home() {
         lede="Ranked by 30-day on-chain deposits. Switch to hot-wallet balance to see what each casino keeps on hand."
         action={<Link href="/casinos/#volume" className="ccs-btn-ghost">All {s.deposits.casinos} casinos</Link>}
       >
-        <Leaderboard deposits={lb.deposits} wallet={lb.wallet} depositsOther={lb.depositsOther} walletOther={lb.walletOther} asOf={lb.asOf} />
+        <Leaderboard deposits={lb.deposits} wallet={lb.wallet} depositsOther={lb.depositsOther} walletOther={lb.walletOther} asOf={lb.asOf} since={lb.since} />
       </Section>
 
       {week && <WeekBand r={week} />}

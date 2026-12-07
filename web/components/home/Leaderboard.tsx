@@ -12,7 +12,7 @@ const fmtDate = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString
  * The toggle swaps the metric; each row links to the casino's stats page and
  * carries its own source and date.
  */
-export function Leaderboard({ deposits, wallet, depositsOther = [], walletOther = [], asOf, showOther = false }: { deposits: BoardRow[]; wallet: BoardRow[]; depositsOther?: OtherRow[]; walletOther?: OtherRow[]; asOf?: string; showOther?: boolean }) {
+export function Leaderboard({ deposits, wallet, depositsOther = [], walletOther = [], asOf, since, showOther = false }: { deposits: BoardRow[]; wallet: BoardRow[]; depositsOther?: OtherRow[]; walletOther?: OtherRow[]; asOf?: string; since?: string | null; showOther?: boolean }) {
   const [metric, setMetric] = useState<"deposits" | "wallet">("deposits");
   const rows = metric === "deposits" ? deposits : wallet;
   const other = metric === "deposits" ? depositsOther : walletOther;
@@ -38,7 +38,7 @@ export function Leaderboard({ deposits, wallet, depositsOther = [], walletOther 
             </button>
           ))}
         </div>
-        <p className="text-xs text-text-dim">{rows.length > 10 ? `All ${rows.length}` : `Top ${rows.length}`} · FairGambling, every figure read {asOf ? fmtDate(asOf) : "this week"}{other.length ? ` · ${other.length} not ranked` : ""}</p>
+        <p className="text-xs text-text-dim">{rows.length > 10 ? `All ${rows.length}` : `Top ${rows.length}`} · FairGambling, every figure read {asOf ? fmtDate(asOf) : "this week"}{other.length ? ` · ${other.length} not ranked` : ""}{since && rows.some((r) => r.move) ? ` · ▲▼ rank change since ${fmtDate(since)}` : ""}</p>
       </div>
       <ol key={metric} className="divide-y divide-row-divider">
         {rows.map((r, i) => (
@@ -46,7 +46,16 @@ export function Leaderboard({ deposits, wallet, depositsOther = [], walletOther 
             <Link href={r.path} className="grid grid-cols-[2rem_2.5rem_1fr_auto] items-center gap-x-3 gap-y-2 px-4 py-3.5 transition hover:bg-row-hover focus-visible:bg-row-hover sm:grid-cols-[2.5rem_2.75rem_10rem_1fr_7rem] sm:px-6">
               <span className="ccs-num text-sm text-text-dim">{String(i + 1).padStart(2, "0")}</span>
               <CasinoMark slug={r.slug} name={r.name} mono={r.mono} size={40} />
-              <span className="min-w-0 truncate font-semibold text-text-primary">{r.name}</span>
+              <span className="flex min-w-0 items-center gap-2">
+                <span className="truncate font-semibold text-text-primary">{r.name}</span>
+                {since && r.move ? (
+                  <span className={`ccs-num shrink-0 text-xs font-semibold ${r.move > 0 ? "text-accent-bright" : "text-warning"}`} title={`${r.move > 0 ? "Up" : "Down"} ${Math.abs(r.move)} since ${fmtDate(since)}`}>
+                    <span aria-hidden>{r.move > 0 ? "▲" : "▼"}</span>
+                    {Math.abs(r.move)}
+                    <span className="sr-only"> {r.move > 0 ? "places up" : "places down"} since {fmtDate(since)}</span>
+                  </span>
+                ) : null}
+              </span>
               <span className="ccs-num text-right font-semibold text-text-primary sm:order-last">{r.value}</span>
               <span className="col-span-4 h-2.5 overflow-hidden rounded-full bg-page sm:col-span-1">
                 <span className="ccs-bar block h-full rounded-full" style={{ width: `${Math.max(2, (r.num / max) * 100)}%`, animationDelay: `${i * 40}ms` }} />
