@@ -16,6 +16,8 @@ interface Fig {
   num: number;
   asOf: string;
   sourceUrl: string;
+  /** FairGambling's note; for deposits, "45.9% market share · 947.9K unique depositors · 3.92M total deposits". Kept from 1 Dec 2026. */
+  note?: string;
 }
 interface Snapshot {
   date: string;
@@ -47,6 +49,9 @@ export interface Move {
   last: Fig | null;
   change: number | null; // fraction, e.g. 0.138; only between like-for-like figures
   fresh: boolean; // read in this run's window
+  /** Rank among this snapshot's current figures, and among the previous snapshot's; null when not ranked there. */
+  rank: number | null;
+  prevRank: number | null;
 }
 
 export interface Report {
@@ -74,7 +79,7 @@ const currentIn = (f: Fig | undefined, snapDate: string): f is Fig => !!f && day
 
 function moves(cur: Snapshot, prevs: Snapshot[], k: "deposits" | "wallet"): Move[] {
   const prevSnap = prevs.at(-1);
-  return Object.entries(cur.casinos)
+  const out: Move[] = Object.entries(cur.casinos)
     .filter(([, c]) => c[k])
     .map(([slug, c]) => {
       const now = c[k]!;
@@ -89,9 +94,25 @@ function moves(cur: Snapshot, prevs: Snapshot[], k: "deposits" | "wallet"): Move
           break;
         }
       }
-      return { slug, name: nameOf(slug), path: casinoPath(slug), now, prev, last, change: prev && prev.num > 0 ? now.num / prev.num - 1 : null, fresh };
+      return { slug, name: nameOf(slug), path: casinoPath(slug), now, prev, last, change: prev && prev.num > 0 ? now.num / prev.num - 1 : null, fresh, rank: null as number | null, prevRank: null as number | null };
     })
     .sort((a, b) => b.now.num - a.now.num);
+  // Ranks only among figures current in their own snapshot, so a casino that
+  // wasn't re-read neither holds a place nor pushes others down.
+  const prevOrder = prevSnap
+    ? Object.entries(prevSnap.casinos)
+        .filter(([, c]) => currentIn(c[k], prevSnap.date))
+        .sort((a, b) => b[1][k]!.num - a[1][k]!.num)
+        .map(([slug]) => slug)
+    : [];
+  let n = 0;
+  for (const m of out) {
+    if (!m.fresh) continue;
+    m.rank = ++n;
+    const p = prevOrder.indexOf(m.slug);
+    m.prevRank = p >= 0 ? p + 1 : null;
+  }
+  return out;
 }
 
 export function report(date: string): Report | null {

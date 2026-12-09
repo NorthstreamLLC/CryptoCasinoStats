@@ -3,6 +3,7 @@ import { Block } from "@/components/profile/Block";
 import { DepositorTable } from "@/components/DepositorTable";
 import { depositorRows, usd } from "@/lib/depositors";
 import { fmtDate, pageMeta, SITE_URL } from "@/lib/site";
+import { datasetLd } from "@/lib/dataset-ld";
 
 /** Casinos large enough for an average to mean something. */
 const SIZED = 5e6;
@@ -38,7 +39,18 @@ export default function DepositorsPage() {
     often && { k: "Most deposits per depositor", v: often.depositsEach.toFixed(1), s: `${often.name}, in 30 days` },
   ].filter(Boolean) as { k: string; v: string; s: string }[];
 
-  const ld = { "@context": "https://schema.org", "@type": "WebPage", url: `${SITE_URL}/crypto-casino-depositors/`, name: "Crypto casino depositors and average deposit size", isPartOf: { "@id": `${SITE_URL}/#website` } };
+  const ld = [
+    { "@context": "https://schema.org", "@type": "WebPage", url: `${SITE_URL}/crypto-casino-depositors/`, name: "Crypto casino depositors and average deposit size", isPartOf: { "@id": `${SITE_URL}/#website` } },
+    datasetLd({
+      name: "Crypto casino depositors, deposit counts and average deposit size",
+      description: `Unique depositing wallets and number of deposits over 30 days for ${rows.length} crypto casinos as published by FairGambling, read daily, with average deposit and deposits per depositor calculated from those totals.`,
+      path: "/crypto-casino-depositors/",
+      dateModified: asOf ?? "",
+      keywords: ["crypto casino", "depositors", "average deposit", "on-chain"],
+      measured: ["Unique depositors (30 days)", "Number of deposits (30 days)", "30-day deposit volume (USD)", "Average deposit (USD)", "Deposits per depositor"],
+      basedOn: ["https://www.fairgambling.com/"],
+    }),
+  ];
 
   return (
     <>

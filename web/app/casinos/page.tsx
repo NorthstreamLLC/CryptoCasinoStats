@@ -1,3 +1,4 @@
+import { datasetLd } from "@/lib/dataset-ld";
 import Image from "next/image";
 import Link from "next/link";
 import { pageMeta, fmtDate, SITE_URL } from "@/lib/site";
@@ -51,9 +52,18 @@ export default function CasinosPage() {
     numberOfItems: rows.length,
     itemListElement: rows.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.name, url: `${SITE_URL}${r.path}` })),
   };
+  const data = datasetLd({
+    name: "Crypto casino on-chain deposits and hot-wallet balances",
+    description: `30-day on-chain deposit volume and hot-wallet balances for ${s.fgCovered} crypto casinos as attributed by FairGambling, read daily, with each casino's KYC policy, stated withdrawal time and bonus wagering taken from its own published terms. Every figure carries its source link and the date it was read.`,
+    path: "/casinos/",
+    dateModified: s.run,
+    keywords: ["crypto casino", "on-chain deposits", "hot wallet", "casino KYC", "withdrawal time"],
+    measured: ["30-day deposit volume (USD)", "Hot-wallet balance (USD)", "KYC policy", "Stated withdrawal time", "Bonus wagering"],
+    basedOn: ["https://www.fairgambling.com/"],
+  });
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([ld, data]) }} />
       <PageHero
         eyebrow={`${rows.length} casinos · data as of ${fmtDate(s.updated)}`}
         title="Top Crypto Casinos"
