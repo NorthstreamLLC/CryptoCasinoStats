@@ -947,28 +947,26 @@
     "published": "2026-12-05",
     "contentType": "news",
     "key": [
-      "CTC deposits and withdrawals are paused while the exchange prepares to move balances from Ethereum to Creditcoin mainnet.",
-      "The exchange schedules the balance migration for December 7–11, at a one-for-one ratio.",
-      "Funding is expected to resume after completion; the December 11 target is not confirmation that service has resumed.",
-      "Kraken says it will handle customer balances automatically, but saved deposit and withdrawal addresses will not migrate.",
-      "This is an exchange-specific funding and network transition. It does not establish that other exchanges or wallets follow the same timetable."
+      "Kraken posted the delay on December 9, 2026 at 13:19 UTC.",
+      "Ethereum CTC deposits and withdrawals operate normally, according to Kraken.",
+      "Trading and balances are unaffected; a replacement migration date is pending."
     ],
     "body": [
-      "Kraken marked its Creditcoin migration as in progress on December 4, 2026 at 15:00 UTC. CTC deposits and withdrawals are paused while the exchange prepares to move balances from Ethereum to Creditcoin mainnet.",
-      "## Balances move automatically",
-      "The exchange schedules the balance migration for December 7–11, at a one-for-one ratio. It says the CTC ticker and ledger balances stay unchanged and trading continues. Funding is expected to resume after completion; the December 11 target is not confirmation that service has resumed.",
-      "## Saved addresses do not migrate",
-      "Kraken says it will handle customer balances automatically, but saved deposit and withdrawal addresses will not migrate. After completion, future transfers must use Creditcoin mainnet addresses. Its notice warns that Ethereum CTC deposits made after the migration will be lost.",
-      "This is an exchange-specific funding and network transition. It does not establish that other exchanges or wallets follow the same timetable."
+      "Kraken has delayed its planned move of Creditcoin balances from Ethereum to Creditcoin mainnet. Its December 9, 2026 status update says the Creditcoin team requested the postponement.",
+      "## Ethereum funding remains available",
+      "Kraken says Ethereum CTC deposits and withdrawals are operating normally, while trading and customer balances are unaffected. It directs customers to continue using Ethereum CTC addresses and not Creditcoin mainnet addresses for now.",
+      "## A replacement date is pending",
+      "The migration previously scheduled for December 7–11 will not proceed as planned. Kraken says it will notify customers when a new date is confirmed.",
+      "The incident is labelled completed on the status page, but the accompanying notice describes a postponement, not a completed token migration. The older December 1 support article still describes the original timetable; the later dated status notice supersedes those operational instructions."
     ],
     "sources": [
       {
-        "label": "Kraken: migration support notice",
-        "url": "https://support.kraken.com/articles/creditcoin-ctc-migration"
+        "label": "Kraken status: December 9 migration postponement",
+        "url": "https://status.kraken.com/incidents/hg33cfqrtk9s"
       },
       {
-        "label": "Kraken: CTC migration status",
-        "url": "https://status.kraken.com/incidents/hg33cfqrtk9s"
+        "label": "Kraken support: earlier migration plan, last updated December 1",
+        "url": "https://support.kraken.com/articles/creditcoin-ctc-migration"
       }
     ]
   },
