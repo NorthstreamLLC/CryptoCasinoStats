@@ -11,7 +11,7 @@
  *
  * CSV columns (header row required, any order, extra columns ignored):
  *   slot_slug, operator_slug, rtp, published_rtp, checked_at,
- *   checked_by, source, screenshot_url (optional), notes (optional)
+ *   checked_by, source, source_url (optional), notes (optional)
  *
  * See data/rtp-readings-template.csv for a starting point.
  *
@@ -28,11 +28,10 @@
  *     hand-edit) should add to it.
  *  3. Adds any newly-seen operator to data/watchOps.json, so the RTP
  *     Watch matrix picks up a column for it automatically.
- *  4. Adds any newly-seen operator to data/fieldTestedOperators.json —
- *     reading a paytable inside an operator's client requires the same
- *     funded account casino/wallet/exchange reviews need, so a real
- *     RTP check is evidence for that broader claim too (see
- *     lib/field-tested.ts).
+ *  4. Adds an operator to data/fieldTestedOperators.json only when the
+ *     evidence came from an in-client paytable. A public operator page
+ *     is a checkable RTP source, but it is not evidence that we used a
+ *     funded account (see lib/field-tested.ts).
  */
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -41,7 +40,7 @@ import path from "node:path";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, "..", "data");
 
-const SOURCE_ENUM = ["in_client_paytable", "operator_support", "reader_report"];
+const SOURCE_ENUM = ["in_client_paytable", "operator_game_page", "operator_support", "reader_report"];
 
 function readJson(name) {
   return JSON.parse(readFileSync(path.join(DATA_DIR, name), "utf8"));
@@ -139,7 +138,9 @@ function main() {
     const checkedAt = get("checked_at");
     const checkedBy = get("checked_by");
     const source = get("source");
-    const screenshotUrl = get("screenshot_url") || undefined;
+    // Accept the old screenshot_url column for backwards compatibility, but
+    // store every checkable reference under the field used by the site.
+    const sourceUrl = get("source_url") || get("screenshot_url") || undefined;
     const notes = get("notes") || undefined;
 
     if (!slotSlug && !operatorSlug) return; // blank line
@@ -158,6 +159,7 @@ function main() {
     if (Number.isNaN(new Date(checkedAt).getTime())) errors.push(`Line ${lineNo}: checked_at "${checkedAt}" is not a valid date (use YYYY-MM-DD)`);
     if (!checkedBy) errors.push(`Line ${lineNo}: checked_by is required`);
     if (!SOURCE_ENUM.includes(source)) errors.push(`Line ${lineNo}: source "${source}" must be one of ${SOURCE_ENUM.join(", ")}`);
+    if (sourceUrl && !/^https?:\/\//i.test(sourceUrl)) errors.push(`Line ${lineNo}: source_url "${sourceUrl}" must be a full http(s) URL`);
 
     parsed.push({
       id: `${slotSlug}-${operatorSlug}`,
@@ -168,7 +170,7 @@ function main() {
       checkedAt,
       checkedBy,
       source,
-      screenshotUrl,
+      sourceUrl,
       notes,
     });
   });
@@ -202,7 +204,7 @@ function main() {
 
   const newFieldTested = [];
   for (const row of parsed) {
-    if (!fieldTestedSlugs.has(row.operatorSlug)) {
+    if (row.source === "in_client_paytable" && !fieldTestedSlugs.has(row.operatorSlug)) {
       fieldTestedSlugs.add(row.operatorSlug);
       newFieldTested.push(row.operatorSlug);
     }

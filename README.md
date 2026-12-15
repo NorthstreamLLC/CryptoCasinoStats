@@ -20,6 +20,12 @@ This site's own content: `data/ccs/casinoPages.json` (Stake, Roobet, Razed page 
 - `npm run import:onchain -- file.csv`, `npm run import:rtp -- file.csv`
 - `../scripts/ship.sh --check` runs the type check and full build; without `--check` it pushes to main (only after the owner has approved).
 
+### RTP reading imports
+
+Start with `web/data/rtp-readings-template.csv`. Each reading must identify the slot and operator, the observed and published RTP, who checked it, the date, and one of these source types: `in_client_paytable`, `operator_game_page`, `operator_support`, or `reader_report`. Include a full `source_url` whenever the evidence is on a public page.
+
+Public operator-page readings may be refreshed only when the current page visibly states the figure. In-client readings require a fresh paytable check from an account with access; do not advance their dates from an old screenshot or from a third-party summary. The importer validates the entire CSV before replacing any existing slot/operator pair.
+
 ## Live figures in articles
 Article HTML in `web/data/ccs/posts.json` can include tokens that are filled from the current data at build time (the daily data commit rebuilds the site, so they never go stale). Defined in `web/lib/live-tokens.ts`:
 
