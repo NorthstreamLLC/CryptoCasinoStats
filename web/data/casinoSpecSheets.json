@@ -9688,6 +9688,13 @@
             "sourcing": "editorial",
             "sourceUrl": "https://help.shuffle.com/en/articles/16879186-how-to-deposit-and-withdraw-in-canadian-dollars",
             "asOf": "2026-09-18"
+          },
+          {
+            "label": "Turkish lira bank transfers",
+            "value": "Turkish lira (TRY) deposits and withdrawals by bank transfer (Havale/EFT) run from 1,000 TRY to 100,000 TRY per transaction, with no Shuffle fee; your bank may charge one. Shuffle states up to 5 minutes for deposits and 30 minutes for withdrawals, and a standard EFT outside working hours may arrive the next business day. Withdrawals need Level 2 verification, valid photo ID and a bank account in your own name. The no-fee statement covers this bank route only, not crypto withdrawals, and Shuffle's page does not say which countries can use it.",
+            "sourcing": "editorial",
+            "sourceUrl": "https://help.shuffle.com/en/articles/18849401-how-to-deposit-and-withdraw-try-with-bank-transfer-havale",
+            "asOf": "2026-12-13"
           }
         ]
       },

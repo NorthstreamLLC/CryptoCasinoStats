@@ -991,5 +991,48 @@
         "url": "https://www.playngo.com/post/play-n-go-expands-european-footprint-with-entry-into-slovakia"
       }
     ]
+  },
+  "curacao-register-11-december-2026": {
+    "published": "2026-12-12",
+    "contentType": "news",
+    "key": [
+      "CGA lists two licence revocations effective December 11, 2026, at the operators’ request.",
+      "The December 10 register listed both licences as assessment in progress.",
+      "Grouped revoked rows rise from 63 to 65; this is a row count, not a count of unique licences."
+    ],
+    "body": [
+      "The Curaçao Gaming Authority’s online gaming register dated December 11, 2026 records the revocation of two B2C licences at the operators’ request. The affected legal entities are Pinbit N.V. and Intelligent Innovations N.V.",
+      "## The two affected licences",
+      "Pinbit N.V. is listed under OGL/2024/601/0623 and Intelligent Innovations N.V. under OGL/2024/767/0360. Both entries carry the same status: “Revoked as of December 11, 2026, at the request of the operator”.",
+      "In the December 10 register, both licence entries were listed as assessment in progress. The later document identifies the revocation date and the operators’ requests; it does not state a misconduct finding or explain the commercial reasons behind those requests.",
+      "## What changed in the totals",
+      "Comparing every page of the two registers identifies these two changed licence records. The December 11 document contains 670 rows and 669 distinct licence numbers. No licence number was added or removed in this comparison.",
+      "Grouping the source’s status wording yields 297 assessment-in-progress rows, 207 indefinite rows, 56 expired rows, 65 revoked rows and 45 rows without a status. The expired grouping includes one administrative-appeal entry. The revoked grouping includes one existing source spelling error. Blank statuses have not been treated as active licences.",
+      "One licence number, OGL/2024/599/0274, still appears in two rows with different statuses. The totals therefore describe register rows and should not be presented as counts of unique licences in each category.",
+      "## What the entries establish",
+      "These are changes to the named legal entities’ licence entries. This comparison does not establish which consumer brands or websites are affected, nor does it establish a closure, withdrawal restriction or change to customer balances. Those claims would require additional evidence.",
+      "The CGA cautions that its register overview does not guarantee the current validity of every licence. Readers should retain the document date when referring to these entries."
+    ],
+    "sources": [
+      {
+        "label": "CGA online gaming register, December 11, 2026",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261211_20261211_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA online gaming register, December 10, 2026",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261210_20261210_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA register index and validity caveat",
+        "url": "https://www.cga.cw/en/133i348441001"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curaçao licence tracker",
+        "hint": "Dated source records and qualifications."
+      }
+    ]
   }
 }
