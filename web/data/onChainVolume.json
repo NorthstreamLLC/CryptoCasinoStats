@@ -13,7 +13,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$34.9M",
+        "value": "$34.7M",
         "note": "TRX, ETH, BSC, SOL, TON, POLYGON, LTC, BTC, XRP, DOGE, STELLAR",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/1win"
@@ -42,8 +42,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$3.2M",
-        "note": "ETH, TRX, SOL, BSC, LTC, POLYGON, BTC, AVAX, CARDANO, DOGE, XRP, BCH, STELLAR",
+        "value": "$3.1M",
+        "note": "ETH, SOL, TRX, BSC, LTC, POLYGON, BTC, AVAX, CARDANO, DOGE, BCH, XRP, STELLAR",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/500casino"
       },
@@ -71,7 +71,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$578.8K",
+        "value": "$572.0K",
         "note": "ETH, SOL, LTC, BTC, BSC, XRP",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/acebet"
@@ -100,7 +100,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$17.8M",
+        "value": "$18.1M",
         "note": "SOL, BSC, ETH, TRX, BASE, POLYGON, ARBITRUM, XRP",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/bcgame"
@@ -171,8 +171,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$12.9M",
-        "note": "ETH, SOL, AVAX, BSC, POLYGON, TRX, BTC, BASE, CARDANO, TON, LTC, STELLAR, DOGE, DASH, BCH",
+        "value": "$13.9M",
+        "note": "ETH, SOL, TRX, AVAX, BSC, POLYGON, BTC, BASE, CARDANO, TON, LTC, STELLAR, DOGE, DASH, BCH",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/cloudbet"
       },
@@ -258,7 +258,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$544.3K",
+        "value": "$520.1K",
         "note": "ETH, SOL, TRX, LTC, BTC, DOGE",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/degen"
@@ -308,7 +308,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$7.1M",
+        "value": "$7.0M",
         "note": "ETH, SOL, TRX, BTC",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/dicey"
@@ -337,8 +337,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$15.8M",
-        "note": "ETH, SOL, TRX, BSC, POLYGON, XRP, TON, AVAX, HEDERA",
+        "value": "$16.3M",
+        "note": "ETH, SOL, TRX, BSC, POLYGON, TON, XRP, AVAX, HEDERA",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/duel"
       },
@@ -395,7 +395,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$61.5K",
+        "value": "$59.9K",
         "note": "ETH, TRX, SOL, BSC",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/dustbit"
@@ -416,7 +416,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$4.5K",
+        "value": "$3.9K",
         "note": "TRX, POLYGON, BTC, BSC, DOGE, ETH",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/flush"
@@ -445,8 +445,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$654.0K",
-        "note": "SOL, ETH, TRX, BSC, POLYGON, XRP, TON",
+        "value": "$662.5K",
+        "note": "SOL, TRX, ETH, BSC, POLYGON, XRP, TON",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/gamba"
       },
@@ -474,8 +474,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$3.1M",
-        "note": "ETH, SOL, TRX, BSC, XRP, BASE",
+        "value": "$3.7M",
+        "note": "ETH, BASE, SOL, TRX, BSC, XRP",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/gamdom"
       },
@@ -503,7 +503,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$340.4K",
+        "value": "$355.3K",
         "note": "BSC, SOL, ETH, TRX, XRP, BTC, LTC",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/goated"
@@ -532,8 +532,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$388.7K",
-        "note": "TRX, ETH, BSC, POLYGON, SOL",
+        "value": "$313.2K",
+        "note": "ETH, TRX, BSC, POLYGON, SOL",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/housebets"
       },
@@ -619,7 +619,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$985.7K",
+        "value": "$969.7K",
         "note": "BSC, ETH, TRX, SOL, TON, POLYGON",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/qzino"
@@ -648,8 +648,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$62.4M",
-        "note": "ETH, SOL, BSC, TRX, BASE, LTC, POLYGON, BTC, ARBITRUM, DOGE, CARDANO, TON",
+        "value": "$62.2M",
+        "note": "ETH, SOL, BSC, TRX, BASE, LTC, BTC, POLYGON, ARBITRUM, DOGE, CARDANO, TON",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/rainbet"
       },
@@ -748,8 +748,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$182.8K",
-        "note": "ETH, SOL, LTC, BTC, XRP",
+        "value": "$137.5K",
+        "note": "ETH, LTC, SOL, BTC, XRP",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/shock"
       },
@@ -777,8 +777,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$23.6M",
-        "note": "SOL, ETH, BSC, TRX, POLYGON, BASE, BTC, XRP, TON, LTC, ARBITRUM, AVAX, DOGE",
+        "value": "$23.7M",
+        "note": "SOL, ETH, TRX, BSC, POLYGON, BASE, BTC, XRP, TON, LTC, ARBITRUM, AVAX, DOGE",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/shuffle"
       },
@@ -806,7 +806,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$3.7M",
+        "value": "$3.8M",
         "note": "SOL, TRX, XRP, BSC, POLYGON, ETH, ARBITRUM, HYPE, BASE, AVAX, TON, DOGE, OPTIMISM",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/solcasino"
@@ -861,7 +861,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$83.5M",
+        "value": "$87.4M",
         "note": "TRX, ETH, SOL, BSC, POLYGON, XRP",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/stake"
@@ -890,7 +890,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$1.3M",
+        "value": "$1.4M",
         "note": "BSC, SOL, ETH, POLYGON, BASE, TRX, BTC, ARBITRUM, XRP, DOGE, BCH",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/thrill"
@@ -919,7 +919,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$820.0K",
+        "value": "$784.8K",
         "note": "ETH, SOL, TRX, BTC, BSC, POLYGON, BASE, ARBITRUM, LTC, DASH, DOGE, AVAX, MONAD",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/toshibet"
@@ -961,7 +961,7 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$141.9K",
+        "value": "$144.5K",
         "note": "BSC, SOL, TRX, ETH",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/whaleio"
@@ -991,7 +991,7 @@
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
         "value": "$1.5M",
-        "note": "ETH, SOL, BSC, BASE, LTC, POLYGON, TRX, XRP, TON, ARBITRUM, BTC, DOGE",
+        "note": "ETH, SOL, BSC, BASE, POLYGON, TRX, XRP, TON, LTC, ARBITRUM, BTC, DOGE",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/winna"
       },
@@ -1020,7 +1020,7 @@
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
         "value": "$2.1M",
-        "note": "ETH, TRX, SOL, POLYGON, BSC, ARBITRUM, BASE, XRP, BTC, DOGE, LTC",
+        "note": "ETH, SOL, TRX, POLYGON, BSC, ARBITRUM, BASE, XRP, BTC, DOGE, LTC",
         "asOf": "2026-12-16",
         "sourceUrl": "https://www.fairgambling.com/yeet"
       },

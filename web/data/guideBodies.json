@@ -1264,5 +1264,97 @@
         "hint": "Where to keep the crypto you deposit and withdraw."
       }
     ]
+  },
+  "australia-acma-duel-blocking-request-december-2026": {
+    "published": "2026-12-15",
+    "contentType": "news",
+    "key": [
+      "On Dec 10, Australia’s ACMA named Duel in a website blocking notice.",
+      "ACMA said it asked internet providers to block access. Its statement gives no network-by-network implementation dates."
+    ],
+    "body": [
+      "Australia’s communications regulator named Duel in a December 10 notice about requests to internet service providers to block gambling websites.",
+      "The Australian Communications and Media Authority said its investigations found the services covered by the notice breached the Interactive Gambling Act 2001. It listed Duel alongside one other service.",
+      "## What the notice establishes",
+      "The action concerns access through Australian internet providers. The regulator describes a request to providers and lists the services among its latest blocks. It gives no provider-by-provider implementation timetable.",
+      "The announcement identifies Duel by name. It does not specify a domain for that entry or announce a decision about an overseas gambling licence. The date of the notice therefore tells readers when ACMA disclosed the action, without establishing when access changed on any individual network."
+    ],
+    "sources": [
+      {
+        "label": "ACMA website blocking announcement",
+        "url": "https://www.acma.gov.au/articles/2026-12/latest-illegal-online-gambling-websites-blocked"
+      }
+    ],
+    "next": [
+      {
+        "href": "/casinos/duel",
+        "label": "Duel review",
+        "hint": "View the related guide."
+      }
+    ]
+  },
+  "binance-margin-pnut-adx-dcr-mbl-sc-december-2026": {
+    "published": "2026-12-15",
+    "contentType": "news",
+    "key": [
+      "Binance’s Dec 15 notices schedule PNUT margin removal for Dec 16 and ADX, DCR, MBL and SC for Dec 18.",
+      "The Dec 18 Binance deadline also covers affected Flexible Loans and VIP Loans collateral. The announcements do not establish a spot delisting."
+    ],
+    "body": [
+      "Binance published two notices on December 15 setting out a staggered removal of five assets from margin trading. The first deadline concerns borrowing, a day before the first removal.",
+      "## PNUT borrowing closes first",
+      "Binance scheduled a halt to new borrowing for Peanut the Squirrel (PNUT) on Cross Margin and affected Isolated Margin pairs at 14:00 UTC on December 15. It set the removal of PNUT pairs from Cross, Isolated and Portfolio Margin for December 16 at 10:00 UTC.",
+      "At that point Binance says it will close affected isolated positions, automatically settle them through Convert and cancel pending orders. Cross and Portfolio Margin accounts have separate rules for offsetting liabilities against collateral.",
+      "## Four more assets and two lending products",
+      "For heyAura (ADX), Decred (DCR), MovieBloc (MBL) and Siacoin (SC), the borrowing suspension on Cross and Isolated Margin is scheduled for December 16 at 10:00 UTC. Binance set the margin removals for December 18 at the same hour.",
+      "The second notice also covers loans. At the December 18 deadline, Binance says it will close Flexible Loans positions where those assets are borrowed or used as collateral. For VIP Loans, the notice identifies their use as collateral.",
+      "These deadlines concern specific margin and lending products. Neither announcement establishes a general spot delisting or a suspension of wallet withdrawals. Product availability varies by region."
+    ],
+    "sources": [
+      {
+        "label": "Binance PNUT margin schedule",
+        "url": "https://www.binance.com/en/support/announcement/detail/2f39c62edfab485c8b9127b7ea4d14a9"
+      },
+      {
+        "label": "Binance margin and loan schedule for four assets",
+        "url": "https://www.binance.com/en/support/announcement/detail/6c4e4c32a51e47b58d939aa3a2f94908"
+      }
+    ],
+    "next": [
+      {
+        "href": "/exchanges",
+        "label": "Exchange comparisons",
+        "hint": "View the related guide."
+      }
+    ]
+  },
+  "trust-wallet-prediction-market-access-december-2026": {
+    "published": "2026-12-15",
+    "contentType": "news",
+    "key": [
+      "Trust Wallet set a Dec 14 cutoff for Prediction Market in its latest app.",
+      "Trust Wallet says users retain ownership of their positions and funds. Its Dec 14 notice directs affected users to customer service."
+    ],
+    "body": [
+      "Trust Wallet set a December 14 cutoff for its Prediction Market feature. In a notice published that day, the company said the feature would become unavailable in the latest version of its app at 18:00 UTC.",
+      "The deadline applied to the in-app feature. Trust Wallet says users retain ownership of their positions and funds, and that the company cannot move those assets on their behalf.",
+      "## What happens to open positions?",
+      "The notice originally directed users to check for unclaimed earnings, open positions and remaining balances before the cutoff. Those instructions described the steps available while the feature was still accessible.",
+      "For anyone who still has positions or funds after the deadline, Trust Wallet points to the customer service link in its announcement. It says support can explain how to access them.",
+      "The company also warns that it will never ask for a secret recovery phrase or send app files through social media or direct messages. The announcement gives no date for the feature to return."
+    ],
+    "sources": [
+      {
+        "label": "Trust Wallet notice on Prediction Market access",
+        "url": "https://trustwallet.com/blog/company/changes-to-prediction-market-on-trust-wallet"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/bankroll-separation",
+        "label": "Hot wallet or exchange wallet?",
+        "hint": "Where to keep the crypto you deposit and withdraw."
+      }
+    ]
   }
 }
