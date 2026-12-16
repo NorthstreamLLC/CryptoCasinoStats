@@ -1453,5 +1453,34 @@
         "hint": "Where to keep the crypto you deposit and withdraw."
       }
     ]
+  },
+  "atlas-casino-bacoor-villar-city-opening": {
+    "published": "2026-12-16",
+    "contentType": "news",
+    "key": [
+      "PAGCOR reported on December 12 that Atlas Casino held its grand opening on December 10 in Bacoor, Cavite.",
+      "The casino has six table games alongside 168 electronic machines. PAGCOR lists two additional VIP tables available on request."
+    ],
+    "body": [
+      "Atlas Casino held its grand opening on December 10 at Brittany Hotel in Villar City, Bacoor, in the Philippine province of Cavite. The Philippine Amusement and Gaming Corporation described the opening in a December 12 announcement.",
+      "The regulator identified Vertex Entertainment and Resorts Corporation, part of the Villar Group, as the operator. The second-floor casino occupies 1,595 square metres.",
+      "## Electronic machines dominate the floor",
+      "PAGCOR counted 168 electronic gaming machines and six table games. Two further VIP tables can operate on request, so the number of tables in use can vary.",
+      "PAGCOR chairman Alejandro Tengco described the project as a sign of investor confidence in physical casinos despite competition from online games. He also pointed to potential benefits for nearby businesses and tourism.",
+      "Those comments reflect his expectations. The announcement gives no visitor totals, operating revenue or measured employment impact for the new venue."
+    ],
+    "sources": [
+      {
+        "label": "PAGCOR report on the Bacoor opening",
+        "url": "https://www.pagcor.ph/headlines/new-bacoor-casino-is-a-vote-of-nvestor-confidence-pagcor-says.html"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides",
+        "label": "More guides",
+        "hint": "Explore related coverage."
+      }
+    ]
   }
 }
