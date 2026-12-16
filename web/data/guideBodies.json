@@ -1034,5 +1034,235 @@
         "hint": "Dated source records and qualifications."
       }
     ]
+  },
+  "christmas-slots-2026": {
+    "published": "2026-12-15",
+    "key": [
+      "Twelve Christmas-themed slots from nine studios were released between 12 November and 8 December 2026, by the dates in our slot catalogue.",
+      "Published RTPs run from 95.77% (3 Merry Penguins Hold & Win) to 96.57% (Mad Santa Triple Christmas). A casino can run a lower version than the one the studio advertises.",
+      "The biggest listed max win is 50,000x on Play'n GO's Christmas Gold Heist; the smallest is 1,000x on NetEnt's Divine Fortune Gold Christmas.",
+      "Seven of the twelve have a free demo on their page here, so you can see how a game plays before you stake anything."
+    ],
+    "body": [
+      "Studios release a wave of Christmas games every year, mostly reskins of series that already sell. This year's crop is listed below in release order, with the figures each studio publishes: the RTP (the share of stakes a game is built to pay back over a very long run), volatility, and the max win, the largest payout the game allows as a multiple of your bet. A max win is a ceiling, not something you should expect to see. Every game here has its own page on this site with the full figures and, where the studio offers one, a free demo.",
+      "## November releases",
+      "**Christmas Gold Heist** (Play'n GO, 12 November) is the one with the highest ceiling: a 50,000x max win at 96.2% RTP and medium volatility, on five reels and three rows with 20 lines. There's a free demo.",
+      "**Wrappin' Christmas Gold** (Play'n GO, 12 November) came out the same day and sits at the other end: a 1,525x max win, 96% RTP and high volatility, also on 5x3 with 20 lines. Free demo available.",
+      "**Big Bass Christmas Blast 1000** (Pragmatic Play, 16 November) is the latest in the Big Bass fishing series: 96.5% RTP, high volatility and a 20,000x max win on 5x3 with 10 lines. Three, four or five scatters award 10, 15 or 20 free spins, and every fourth fisherman collected adds ten more. Pragmatic sells the free spins for 100x your bet, or a stronger version for 410x. Free demo available.",
+      "**Xmas Guardians Megaways** (Pragmatic Play, 26 November) is the widest game here, with up to 117,649 ways on a 7x6 grid. It lists 96.53% RTP, high volatility and a 10,000x max win. Free demo available.",
+      "## December releases",
+      "**3 Merry Penguins Hold & Win** (AvatarUX, 1 December) has the lowest published RTP of the twelve, 95.77%, with high volatility and a 10,000x max win on 5x3.",
+      "**Divine Fortune Gold Christmas** (NetEnt, 1 December) has the smallest ceiling, 1,000x, at 96.17% RTP and medium volatility on 5x3 with 9 lines. Free demo available.",
+      "**Monopoly Wild Christmas** (Big Time Gaming, 2 December) runs 4,096 ways on a 6x4 grid at 96.22% RTP, high volatility, with a 28,190x max win.",
+      "**Sweet Bonanza Xmas 2500** (Pragmatic Play, 3 December) lists 96.52% RTP and high volatility on a 6x5 grid where symbols pay anywhere and tumble. Four or more scatters give ten free spins, and multipliers of up to 2,500x build up through a tumble sequence before they're applied. Pragmatic's page advertises a 25,000x max win without saying what bet it is measured against, so we list it as not established. Free demo available.",
+      "**Santa's Rage** (Red Tiger, 3 December) lists 96.11% RTP, high volatility and a 20,000x max win on 6x5. Free demo available.",
+      "**Jingle Finger** (Shady Lady, 4 December) lists 96.51% RTP, high volatility and a 20,000x max win with 20,736 ways on a 6x6 grid.",
+      "**Le Santa Hold & Win** (Hacksaw Gaming, 8 December) is published in four RTP versions, 96%, 94%, 92% and 86%, and Hacksaw doesn't say which casino runs which. Its page advertises a 2,500x max win, again without the basis, so we don't treat it as established.",
+      "**Mad Santa Triple Christmas** (BGaming, 8 December) has the highest published RTP here, 96.57%, with medium volatility and a 5,000x max win on 5x3 with 20 lines.",
+      "## What the numbers mean in practice",
+      "The gap between the highest and lowest RTP on this list is 0.8 points: over a very long run, 96.57% returns $96.57 for every $100 staked and 95.77% returns $95.77. That difference is smaller than the one a casino can make by choosing a lower RTP version of the same game, which is why the version a casino runs matters more than the headline figure. Hacksaw's Le Santa, with versions down to 86%, shows how wide that range can be.",
+      "Volatility tells you how the return arrives. The high-volatility games here pay less often and lean on rarer big hits; the medium ones (Christmas Gold Heist, Divine Fortune Gold Christmas, Mad Santa Triple Christmas) pay smaller amounts more often. Neither changes the RTP, and no Christmas theme changes the maths: a free demo is the cheapest way to find out whether you like how a game plays."
+    ],
+    "sources": [
+      {
+        "label": "Pragmatic Play: Big Bass Christmas Blast 1000 product page",
+        "url": "https://www.pragmaticplay.com/en/games/big-bass-christmas-blast-1000/?cur=USD&gamelang=en"
+      },
+      {
+        "label": "Pragmatic Play: Sweet Bonanza Xmas 2500 product page",
+        "url": "https://www.pragmaticplay.com/en/games/sweet-bonanza-xmas-2500/"
+      },
+      {
+        "label": "Hacksaw Gaming: Le Santa Hold & Win product page",
+        "url": "https://www.hacksawgaming.com/games/le-santa-hold%26win"
+      }
+    ],
+    "next": [
+      {
+        "href": "/slots/new",
+        "label": "New slots",
+        "hint": "This week's releases and what's coming, with the studios' own dates."
+      },
+      {
+        "href": "/slots/free-demos",
+        "label": "Free demos",
+        "hint": "Play any of these in the studio's own demo before you stake anything."
+      },
+      {
+        "href": "/guides/how-casino-rtp-versions-work",
+        "label": "How RTP versions work",
+        "hint": "Why the same slot can pay back less at one casino than another."
+      }
+    ]
+  },
+  "stake-engine-top-100-week-to-15-december-2026": {
+    "published": "2026-12-15",
+    "key": [
+      "Between our reads on 8 and 15 December, 16 games entered Engine's top 100 by 30-day turnover and 16 left it. Hexappeal came in on 13 December and was gone two days later.",
+      "Drac's Stacks (Massive Studios) climbed from 64th to 5th, and Hels Domain (Valkyrie) from 80th to 19th. Waylanders Forge kept first place, with about $1.68 billion of turnover in 30 days.",
+      "Thirteen of the 16 newcomers list a 96.7% RTP on Engine, the top of the 96.0% to 96.7% range Engine's rules allow. Eight of them list a 50,000x max win.",
+      "Three Christmas games are in the list: Xmas Xpand (43rd), Santa Vs Kramp (68th) and Da Elfs (99th)."
+    ],
+    "body": [
+      "Engine is the platform behind the Engine category on Stake: independent creators build games, Engine reviews them, and Stake launches the ones that pass. Engine publishes a live ranking of its games by turnover over the past 30 days, and we read it every morning for our Engine Slots list. This is the first weekly round-up of what changed, comparing our read on 8 December with the one on 15 December. Turnover is the total staked on a game, not what it won or lost.",
+      "## Who came in",
+      "Sixteen games are in this week's list that weren't there a week ago. Most are new: 14 were released between 21 November and 10 December. The highest newcomer is **Magic Stacks** (Massive Studios), in 31st, released in April and new to the list this week. **Xmas Xpand** (Paperclip Gaming), released on 10 December, entered on the 13th and sits 43rd three days later. **Bonsai Banzai**, a May 2025 game from Massive Studios, also joined, in 59th.",
+      "The rest sit between 64th and 100th: Candy Rain 1K and Santa Vs Kramp (both Due slots), Underworld 2 (Titan Gaming), Gummy Zap (Spinify), Dr Cheddar (Donut Gaming), Super Team (Meta Gaming), Rainbow Rivers (Evoslot), The Regent and XXXL (both Terminal Games), Guns n Dragons and Viking Dash (both One Tick Gaming), Da Elfs (Butter) and Wild Jester 2 (Infinity Labs).",
+      "Thirteen of the 16 list a 96.7% RTP on Engine, the top of the 96.0% to 96.7% range its rules require; Magic Stacks lists 96.63%, Bonsai Banzai 96.5% and Underworld 2 96.01%. Eight list a 50,000x max win. These are Engine's figures. We haven't yet read Stake's own game pages for the newcomers, and on several older Engine games Stake lists a different RTP from Engine.",
+      "## Who climbed, and who fell",
+      "**Drac's Stacks** made the biggest jump into the top ten, from 64th to 5th, with about $62 million of 30-day turnover. **Hels Domain** (Valkyrie) went from 80th to 19th, and it is one of the Valkyrie games where Stake's own page lists 97.70% RTP, above the range Engine's rules set. **Coasters** (Butter) rose from 98th to 48th.",
+      "At the other end, **GODDESS OF AETHERIA** (POEZ) was 10th on 8 December and out of the top 100 by the next morning. **Private Jet** (Paperclip Gaming) slipped from 7th to 15th. **Vice Cash** (Colorful Play) fell furthest of the games still in the list, from 49th to 96th.",
+      "The top two didn't move. **Waylanders Forge** (Valkyrie) took about $1.68 billion of turnover in 30 days and **Keno Xtreme** (Degen Lab) about $782 million; the game in third, Odins Vault, took about $127 million.",
+      "## Who makes the list",
+      "Valkyrie has 16 of the 100 games, Paperclip Gaming 13 and Donut Gaming 10. Across Engine as a whole, its insights page reports $5.2 billion of turnover from 15 November to 14 December, 740,100 unique players and 11,852 games played, up from 10,769 games played in the 30 days to 7 December. It counts 2,842 publishers, up from 2,653 a week earlier. These are Engine's own figures; we can't check them independently.",
+      "Where Stake lists an RTP we've read it from Stake's game page: 52 of this week's 100, of which 35 show 96.70% and 5 show 97.70%. Each game in the list has its own page here with Engine's figures, the bet range and the free demo where Engine offers one."
+    ],
+    "sources": [
+      {
+        "label": "Engine insights: games ranked by turnover over the past 30 days (feed read daily, 8 to 15 December 2026)",
+        "url": "https://stake-engine.com/api/insights/games?size=1000&sort=turnover&time=past30Days"
+      },
+      {
+        "label": "Engine insights: platform totals",
+        "url": "https://stake-engine.com/insights"
+      },
+      {
+        "label": "Stake: Waylanders Forge game page (RTP listed by Stake)",
+        "url": "https://stake.com/casino/games/valkyrie-waylanders-forge"
+      }
+    ],
+    "next": [
+      {
+        "href": "/slots/stake-engine",
+        "label": "Engine Slots",
+        "hint": "Today's top 100, with the RTP Stake lists for each game and where else it runs."
+      },
+      {
+        "href": "/guides/what-is-stake-engine",
+        "label": "What is Stake Engine?",
+        "hint": "How its games are made, reviewed and paid for, from Engine's own rules."
+      },
+      {
+        "href": "/casinos/stake",
+        "label": "Stake review",
+        "hint": "Rakeback, withdrawals and licence, each from Stake's own pages."
+      }
+    ]
+  },
+  "crypto-casinos-card-and-bank-deposits": {
+    "published": "2026-12-15",
+    "key": [
+      "Some crypto casinos hold your balance in a normal currency and pay it back the same way; others use your card to buy crypto and from then on you have a crypto balance.",
+      "Local bank routes come with their own limits: Shuffle takes Canadian dollars by Interac from CA$5 to CA$10,000 per transaction, and Turkish lira by bank transfer from 1,000 to 100,000 TRY.",
+      "JackpotBet takes card deposits but, by its own guide, pays withdrawals only in crypto to your own wallet.",
+      "Where a third party such as MoonPay, Banxa or Changelly does the buying, its fees and country list apply, not the casino's."
+    ],
+    "body": [
+      "A crypto casino that accepts a card isn't always doing the same thing. Sometimes your money stays in dollars, euros or kroner and comes back the way it went in. Sometimes the card is only paying a third-party service to buy crypto, and once that's done you're a crypto player: your balance moves with the coin's price, and withdrawals need a wallet. The difference decides how you get your money out, so it's worth knowing before you deposit. Below, each casino is placed by what its own site or help centre says; most of these pages were read between 15 and 18 September 2026, and Shuffle's Turkish lira terms on 13 December.",
+      "## Casinos that hold a cash balance",
+      "**1win** shows a fiat currency picker with at least 62 currencies, including USD, EUR, CAD, AUD, JPY, KRW, BRL, MXN, TRY and NOK. When we checked in NOK, the methods offered were Visa or Mastercard, Apple Pay and Google Pay; the methods change with the currency.",
+      "**BC.Game** runs fiat deposits and withdrawals through payment gateways and shows the account balance in a fiat currency you choose.",
+      "**Bitcasino.io** supports fiat alongside crypto, with CAD among the currencies in its deposit and withdrawal minimums. Fiat withdrawals go back the way you deposited and can take up to three working days.",
+      "**CoinCasino** lists fiat deposits in nine currencies in its cashier: USD, EUR, CAD, AUD, NZD, BRL, JPY, NOK and PLN. Its terms say card deposits go through third-party payment processors.",
+      "## Casinos with local bank routes",
+      "**Shuffle** takes Canadian dollars by Interac e-Transfer, from CA$5 to CA$10,000 per transaction in each direction, with no Shuffle fee and Level 2 verification for withdrawals. It also takes Turkish lira by bank transfer (Havale/EFT), from 1,000 to 100,000 TRY per transaction, again with no Shuffle fee, though your bank may charge one; it states up to 5 minutes for deposits and 30 for withdrawals. The no-fee line covers these bank routes, not crypto withdrawals.",
+      "**Sportsbet.io** takes CAD by Interac from 10 to 10,000 per deposit, credited instantly, and pays CAD out by Interac from 10 to 25,000 per transaction. Turkish lira goes by bank transfer or Papara, from 2,000; TRY withdrawals run up to 1,000,000 per 24 hours by bank transfer and 100,000 by Papara, and need a TRY deposit or your national ID. Balances in different currencies can't be exchanged with each other.",
+      "**Stake** offers local-currency deposits through third-party providers, with guides covering CAD, TRY, VND, ARS, CLP, MXN, INR, SAR, MAD, NZD, CRC and US dollars in Ecuador. It also lets you buy crypto in the wallet through MoonPay, Swapped, Swap Connect or Mesh.",
+      "**Roobet** names Skrill, AstroPay, Interac, Pix, Webpay and UPI as payment partners in its site footer, without terms beside them.",
+      "## Casinos where a card buys crypto",
+      "At these, the card or bank payment ends in crypto, and the balance you play with is crypto. **Degencity** converts card and bank deposits straight into crypto, showing a fiat figure for reference only. **Duel** has a Deposit with Cash screen that buys crypto for your account with Visa, MasterCard, Skrill, Neteller, paysafecard, Rapid Transfer, bank transfer, Google Pay, Apple Pay or Papara. **Razed** has no direct card or cash deposit for EUR, but crypto can be bought with a bank account or card in the cashier. **Toshibet** sends you to MoonPay, Changelly or Banxa, and **Vave** to Changelly.",
+      "**Wager.com** is the strictest. Its help centre says cards buy crypto through Banxa, whose fees Wager doesn't set and which isn't available everywhere. Its anti-money-laundering policy says crypto transactions are only allowed if your first deposit was in crypto, later transactions must use that same cryptocurrency, and Wager doesn't exchange crypto for fiat or back.",
+      "## Card in, crypto out",
+      "**JackpotBet**'s guide says it accepts Visa, Mastercard, Apple Pay and Google Pay for deposits, but pays withdrawals only in crypto, to your own wallet. If you don't have a wallet yet, you'll need one before you can cash out.",
+      "## What to check before you pay",
+      "First, which way the money comes back: a cash balance usually returns to the method you used, while a crypto balance needs a wallet address. Second, whose fees apply: when MoonPay, Banxa or Changelly buys the crypto, their rates and their country list decide the cost and whether it works for you at all, and the casino's no-fee promises don't cover them. Third, the limits: local bank routes have per-transaction and daily caps, and some need identity checks before the first withdrawal. Our casino reviews list each casino's methods, limits and fees with a link to the page they come from."
+    ],
+    "sources": [
+      {
+        "label": "1win: cashier and currency picker, read 15 September 2026",
+        "url": "https://1win.com/"
+      },
+      {
+        "label": "BC.Game help: how to deposit and withdraw fiat currency",
+        "url": "https://help.bc.support/en/articles/7846669-how-to-deposit-and-withdraw-fiat-currency"
+      },
+      {
+        "label": "Bitcasino.io help: minimum deposit",
+        "url": "https://bitcasino.io/help-center/help-your-transactions/what-is-the-minimum-deposit-"
+      },
+      {
+        "label": "CoinCasino: cashier, read 15 September 2026",
+        "url": "https://www.coincasino.com/"
+      },
+      {
+        "label": "Shuffle help: Canadian dollar deposits and withdrawals",
+        "url": "https://help.shuffle.com/en/articles/16879186-how-to-deposit-and-withdraw-in-canadian-dollars"
+      },
+      {
+        "label": "Shuffle help: Turkish lira by bank transfer (Havale), read 13 December 2026",
+        "url": "https://help.shuffle.com/en/articles/18849401-how-to-deposit-and-withdraw-try-with-bank-transfer-havale"
+      },
+      {
+        "label": "Sportsbet.io help centre",
+        "url": "https://sportsbet.io/help-centre"
+      },
+      {
+        "label": "Stake: deposit and withdrawal methods",
+        "url": "https://stake.com/blog/deposit-withdrawal-methods-online-betting"
+      },
+      {
+        "label": "Roobet: site footer, read 17 September 2026",
+        "url": "https://roobet.com/"
+      },
+      {
+        "label": "Degencity help: deposit via bank transfer or card",
+        "url": "https://help.degencity.com/en/articles/13868515-how-to-deposit-via-bank-transfer-or-card"
+      },
+      {
+        "label": "Duel: Deposit with Cash, read 15 September 2026",
+        "url": "https://duel.com/"
+      },
+      {
+        "label": "Razed: cashier, read 15 September 2026",
+        "url": "https://www.razed.com/"
+      },
+      {
+        "label": "Toshibet: cashier, read 16 September 2026",
+        "url": "https://toshi.bet/"
+      },
+      {
+        "label": "Vave: Buy Crypto, read 16 September 2026",
+        "url": "https://vave.com/"
+      },
+      {
+        "label": "Wager.com help centre",
+        "url": "https://help.wager.com/"
+      },
+      {
+        "label": "Wager.com: AML policy",
+        "url": "https://wager.com/policy/aml-policy/"
+      },
+      {
+        "label": "JackpotBet: deposit guide, read 15 September 2026",
+        "url": "https://jackpot.bet/"
+      }
+    ],
+    "next": [
+      {
+        "href": "/crypto-casinos",
+        "label": "All crypto casinos",
+        "hint": "Every casino we cover, with its payment methods, limits and fees from its own pages."
+      },
+      {
+        "href": "/guides/crypto-casino-withdrawals",
+        "label": "Crypto withdrawals, explained",
+        "hint": "Fees, confirmations and the mistakes that cost players money."
+      },
+      {
+        "href": "/guides/bankroll-separation",
+        "label": "Hot wallet or exchange wallet?",
+        "hint": "Where to keep the crypto you deposit and withdraw."
+      }
+    ]
   }
 }

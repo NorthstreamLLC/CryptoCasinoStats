@@ -176,16 +176,15 @@
     "notes": "RTP tag on Stake game page (Description tab): 96.50%"
   },
   {
-    "id": "sweet-bonanza-1000-stake",
+    "id": "sweet-bonanza-1000:stake:2026-09-18",
     "slotSlug": "sweet-bonanza-1000",
     "operatorSlug": "stake",
     "rtp": 96.53,
     "publishedRtp": 96.53,
-    "checkedAt": "2026-12-15",
-    "checkedBy": "Northstream editorial",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "sourceUrl": "https://stake.com/casino/games/pragmatic-play-sweet-bonanza-1000",
-    "notes": "Stake game page shows RTP 96.53% in Game Statistics and the game information table."
+    "notes": "RTP tag on Stake game page (Description tab): 96.53%"
   },
   {
     "id": "sugar-rush-1000:stake:2026-09-18",
@@ -298,16 +297,15 @@
     "notes": "Rainbet game page, labelled Max RTP: 96.50%"
   },
   {
-    "id": "sweet-bonanza-1000-rainbet",
+    "id": "sweet-bonanza-1000:rainbet:2026-09-18",
     "slotSlug": "sweet-bonanza-1000",
     "operatorSlug": "rainbet",
     "rtp": 96.53,
     "publishedRtp": 96.53,
-    "checkedAt": "2026-12-15",
-    "checkedBy": "Northstream editorial",
+    "checkedAt": "2026-09-18",
+    "checkedBy": "CSG",
     "source": "operator_game_page",
-    "sourceUrl": "https://rainbet.com/casino/slots/pragmatic-play-sweet-bonanza-1000?modal=auth&tab=login",
-    "notes": "Rainbet game page shows Max RTP 96.53% and 96.53% in the game data table."
+    "notes": "Rainbet game page, labelled Max RTP: 96.53%"
   },
   {
     "id": "le-bandit:rainbet:2026-09-18",
