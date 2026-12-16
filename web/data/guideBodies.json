@@ -1356,5 +1356,102 @@
         "hint": "Where to keep the crypto you deposit and withdraw."
       }
     ]
+  },
+  "curacao-register-15-december-2026": {
+    "published": "2026-12-16",
+    "contentType": "news",
+    "key": [
+      "The Curaçao Gaming Authority lists Altacore’s revocation as effective December 15 at the operator’s request.",
+      "The register has 670 rows covering 669 numbers. One Boom Line number appears twice with conflicting statuses."
+    ],
+    "body": [
+      "Altacore N.V. requested the revocation of its Curaçao online gaming licence, according to the Curaçao Gaming Authority’s December 15 register. The authority gives December 15 as the effective date for licence OGL/2023/109/0075.",
+      "The December 11 edition had listed the same business-to-consumer licence under assessment. The new entry brings the register to 66 rows in the revoked category, up from 65. The number of assessments fell from 297 to 296.",
+      "## A different number on the same company record",
+      "Row 428 still names Noah Time B.V., company number 161327. The licence number ends in 0658 in the December 15 edition. Four days earlier it ended in 0685. Both entries carry the same indefinite status.",
+      "The authority gives no explanation in the entry. Counting the two numbers as a new licence and a separate exit would obscure the matching company details.",
+      "## Why the totals differ by one",
+      "The latest file contains 670 rows and 669 distinct numbers. Boom Line B.V. appears under OGL/2024/599/0274 twice. Row 338 records an assessment in progress while row 609 records a November 5 revocation at the operator’s request.",
+      "The remaining groups comprise 207 indefinite rows, 56 expired rows including one under administrative appeal, and 45 rows with no status. The revoked count includes one misspelled entry. Both Boom Line rows remain in the totals.",
+      "The register identifies legal entities. It gives no basis for assigning the Altacore entry to a particular website or drawing conclusions about customer balances."
+    ],
+    "sources": [
+      {
+        "label": "Curaçao Gaming Authority online register, 2026-12-15",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261215_20261215_ogl_registry.pdf"
+      },
+      {
+        "label": "Curaçao Gaming Authority online register, 2026-12-11",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261211_20261211_ogl_registry.pdf"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curaçao licence tracker",
+        "hint": "Explore related coverage."
+      }
+    ]
+  },
+  "coinbase-december-19-maintenance-transfers": {
+    "published": "2026-12-16",
+    "contentType": "news",
+    "key": [
+      "Coinbase scheduled maintenance for December 19 at 10 a.m. Eastern. It estimates up to four hours, subject to change.",
+      "Coinbase says existing orders may go unfilled. Incoming crypto and bank transfers could also be delayed."
+    ],
+    "body": [
+      "Coinbase expects customers to retain access to their accounts during maintenance scheduled for December 19. The company says several services inside those accounts may be unavailable or slow.",
+      "The work is due to start around 7 a.m. Pacific, or 10 a.m. Eastern. Coinbase estimates it could take up to four hours and says the duration may change.",
+      "## Incoming and outgoing transfers face different delays",
+      "The November 25 notice lists cash deposits, cash withdrawals, sends and asset recovery among services that could become unavailable. Incoming crypto and bank transfers may take longer to appear. Some transactions already underway may resume processing after maintenance.",
+      "## Open orders may also be affected",
+      "Coinbase says spot trading on Coinbase Advanced may be interrupted. Customers could lose the ability to place, amend or cancel orders, and existing orders may go unfilled.",
+      "The notice also covers staking, unstaking, some wrapped assets and reward payments, including USDC rewards. Coinbase describes possible interruptions. It has not specified that every listed service will stop for the full window."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase scheduled maintenance notice",
+        "url": "https://status.coinbase.com/incidents/djgtrkkpk9mt"
+      }
+    ],
+    "next": [
+      {
+        "href": "/exchanges",
+        "label": "Exchanges",
+        "hint": "Where to buy crypto for casino deposits, with each exchange's fees and limits."
+      }
+    ]
+  },
+  "trust-wallet-collector-crypt-solana-packs": {
+    "published": "2026-12-16",
+    "contentType": "news",
+    "key": [
+      "Trust Wallet announced mobile collectible packs on December 16. Purchases use USDC on Solana.",
+      "The resale offer lasts 72 hours from purchase. The valuation comes from Collector Crypt’s marketplace."
+    ],
+    "body": [
+      "Trust Wallet has added packs of collectible cards and watches to its iOS and Android apps. Its December 16 announcement names Collector Crypt as the provider and lists Pokémon, basketball and watches as the initial collections.",
+      "The physical item stays with Collector Crypt. Trust Wallet says the buyer receives a Solana token representing ownership. That distinction matters for anyone comparing custody of the token with possession of the item.",
+      "## The reveal comes after payment",
+      "The app shows the pool of possible items and the odds for each rarity tier before a purchase. According to Trust Wallet, the item is determined when payment is confirmed. The animation that follows reveals the result.",
+      "Prices in the announcement range from 25 USDC for the entry Pokémon pack to 5,000 USDC for the highest tier in that collection. Payment runs through Solana.",
+      "## What the resale offer covers",
+      "The provider offers a buyback in USDC for 72 hours from purchase. The amount is a share of the value assigned on Collector Crypt’s marketplace. The announcement gives no guarantee that it will cover the original pack price.",
+      "After that window, Trust Wallet says users can retain the token or transfer it to a compatible Solana wallet. The notice does not establish availability in every country."
+    ],
+    "sources": [
+      {
+        "label": "Trust Wallet mobile collectibles announcement",
+        "url": "https://trustwallet.com/blog/product/collectibles-live-on-trust-wallet"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/bankroll-separation",
+        "label": "Hot wallet or exchange wallet?",
+        "hint": "Where to keep the crypto you deposit and withdraw."
+      }
+    ]
   }
 }

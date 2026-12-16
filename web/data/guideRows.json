@@ -1,5 +1,35 @@
 [
   {
+    "slug": "trust-wallet-collector-crypt-solana-packs",
+    "title": "Trust Wallet adds collectible packs with a 72-hour resale window",
+    "mono": "TR",
+    "tint": "#6FB7FF",
+    "standfirst": "Collector Crypt holds the physical items. Buyers receive Solana tokens and a time-limited offer based on the marketplace’s valuation.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-16"
+  },
+  {
+    "slug": "coinbase-december-19-maintenance-transfers",
+    "title": "Coinbase schedules up to four hours of disruption on December 19",
+    "mono": "CO",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase says account access should continue during Saturday’s work, but transfers, orders and some rewards could be delayed.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-16"
+  },
+  {
+    "slug": "curacao-register-15-december-2026",
+    "title": "Curaçao records Altacore revocation and a different number for Noah Time",
+    "mono": "CU",
+    "tint": "#6FB7FF",
+    "standfirst": "The December 15 register moves Altacore out of assessment. A separate number change for Noah Time leaves the total at 669 distinct licence numbers.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-16"
+  },
+  {
     "slug": "trust-wallet-prediction-market-access-december-2026",
     "title": "Trust Wallet removes Prediction Market access from its latest app",
     "mono": "TR",
