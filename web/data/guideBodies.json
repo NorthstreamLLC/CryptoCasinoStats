@@ -1581,5 +1581,90 @@
         "hint": "See related coverage."
       }
     ]
+  },
+  "coinbase-base-transactions-solana-delays-december-18": {
+    "published": "2026-12-18",
+    "contentType": "news",
+    "key": [
+      "Coinbase reported possible errors on Base trades and other transactions on December 18, after closing a separate Solana transfer incident.",
+      "The two notices covered different services and gave no common cause."
+    ],
+    "body": [
+      "Coinbase said at 7:58 a.m. Eastern on December 18 that some customers could see errors when trying to complete decentralised exchange trades on Base, borrow, lend or use Collectibles. The company listed the issue as under investigation in that notice.",
+      "## Solana transfers had a separate timeline",
+      "At 6:04 a.m. Eastern, Coinbase had warned that some users could face delays sending or receiving funds on Solana. It marked that incident resolved at 6:15 a.m. Eastern. The 11 minutes between public updates measure the reporting interval. Coinbase did not specify when the delays began.",
+      "Coinbase said buying, selling and fiat deposits and withdrawals were unaffected by the Solana issue. That assurance applied to the earlier transfer incident. The later notice covered a different set of transactions and did not establish an outage across either blockchain."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase incident report for Base transactions",
+        "url": "https://status.coinbase.com/incidents/wqgxnggqfm38"
+      },
+      {
+        "label": "Coinbase Solana transfer incident timeline",
+        "url": "https://status.coinbase.com/incidents/tj28vdjjnpky"
+      }
+    ]
+  },
+  "playn-go-enters-uae-with-play971": {
+    "published": "2026-12-18",
+    "contentType": "news",
+    "key": [
+      "Play’n GO announced its entry into the United Arab Emirates through a content deal with Play971 on December 18.",
+      "The announcement leaves the launch lineup and individual game dates open."
+    ],
+    "body": [
+      "Play971 is adding casino games from Swedish supplier Play’n GO to its UAE platform. In a December 18 announcement, Play’n GO described the agreement as its entry into the country.",
+      "## What the deal covers",
+      "The supplier will provide a selection of games to eligible Play971 customers. Play971’s commercial director for iGaming, Philippa Bowland, described the deal as an addition to the operator’s existing catalogue.",
+      "The two companies did not identify the first games in the announcement or specify when individual titles would appear. The announcement gives no game-specific return percentages or details of which versions players will see."
+    ],
+    "sources": [
+      {
+        "label": "Play’n GO announces UAE partnership with Play971",
+        "url": "https://www.playngo.com/post/playn-go-enters-the-uae-through-partnership-with-play971"
+      }
+    ]
+  },
+  "trust-wallet-moonpay-transak-in-app-purchases": {
+    "published": "2026-12-18",
+    "contentType": "news",
+    "key": [
+      "Trust Wallet announced on December 16 that users in supported markets can complete purchases and identity checks with MoonPay or Transak inside the wallet.",
+      "The payment providers remain responsible for verification and delivery."
+    ],
+    "body": [
+      "Users who buy crypto through Trust Wallet can now complete some purchases without switching to a provider’s website. The wallet’s December 16 announcement covers eligible transactions through MoonPay and Transak.",
+      "## Who handles the purchase?",
+      "The checkout screen stays inside Trust Wallet, but MoonPay or Transak handles payment, checks the buyer’s identity when required and sends the crypto to the self-custody wallet. Trust Wallet says it neither sells the assets nor takes custody of the customer’s money.",
+      "After the first sign-in, supported purchases can reuse the provider login. Users can track the transaction in the app. The choice of payment method and provider still depends on region, so the same options may not appear for every wallet holder."
+    ],
+    "sources": [
+      {
+        "label": "Trust Wallet purchase announcement",
+        "url": "https://trustwallet.com/blog/product/buy-crypto-without-leaving-trust-wallet"
+      }
+    ]
+  },
+  "austria-online-gambling-concessions-2027-bundesrat": {
+    "published": "2026-12-18",
+    "contentType": "news",
+    "key": [
+      "Austria’s Bundesrat approved an online gambling overhaul on December 16. Parliament sets out separate dates for granting concessions and using them.",
+      "The timetable distinguishes January 1 from October 1, 2027."
+    ],
+    "body": [
+      "Austria’s Federal Council voted on December 16 to back changes to the country’s gambling and telecommunications laws. Under the timetable described by parliament, new online gambling concessions can be granted from January 1, 2027, with validity beginning October 1, 2027.",
+      "## Conditions for a concession",
+      "Parliament says operators previously serving Austria without an Austrian licence must stop that offering by the end of 2026 to qualify for a new concession. Applicants must also clear outstanding tax debts and comply with final judgments in player protection cases.",
+      "## Limits across operators",
+      "The measures include a central exclusion register and mandatory deposit limits across providers. Parliament also describes network and payment blocking powers. The vote itself does not grant any individual operator a concession."
+    ],
+    "sources": [
+      {
+        "label": "Austrian Parliament, correspondence 1256",
+        "url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1256"
+      }
+    ]
   }
 }

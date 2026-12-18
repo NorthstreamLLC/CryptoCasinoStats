@@ -1,5 +1,45 @@
 [
   {
+    "slug": "austria-online-gambling-concessions-2027-bundesrat",
+    "title": "Austria’s Bundesrat backs online gambling reform with two key dates for 2027",
+    "mono": "AT",
+    "tint": "#6FB7FF",
+    "standfirst": "Austria’s Bundesrat approved an online gambling overhaul on December 16. Parliament sets out separate dates for granting concessions and using them.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-18"
+  },
+  {
+    "slug": "trust-wallet-moonpay-transak-in-app-purchases",
+    "title": "Trust Wallet brings MoonPay and Transak verification inside the app",
+    "mono": "TW",
+    "tint": "#6FB7FF",
+    "standfirst": "Trust Wallet announced on December 16 that users in supported markets can complete purchases and identity checks with MoonPay or Transak inside the wallet.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-18"
+  },
+  {
+    "slug": "playn-go-enters-uae-with-play971",
+    "title": "Play’n GO announces UAE entry with Play971",
+    "mono": "AE",
+    "tint": "#6FB7FF",
+    "standfirst": "Play’n GO announced its entry into the United Arab Emirates through a content deal with Play971 on December 18.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-18"
+  },
+  {
+    "slug": "coinbase-base-transactions-solana-delays-december-18",
+    "title": "Coinbase flags Base transaction errors after resolving Solana delays",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase reported possible errors on Base trades and other transactions on December 18, after closing a separate Solana transfer incident.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-18"
+  },
+  {
     "slug": "south-carolina-h3106-gambling-amendment",
     "title": "South Carolina proposal would let lawmakers authorize gambling in designated areas",
     "mono": "SO",
