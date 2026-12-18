@@ -1482,5 +1482,104 @@
         "hint": "Explore related coverage."
       }
     ]
+  },
+  "curacao-register-16-december-2026": {
+    "published": "2026-12-17",
+    "contentType": "news",
+    "key": [
+      "The December 16 CGA file lists One in a Million Curaçao N.V. under CGA/2026/2696/1392.",
+      "Its status field is blank. The regulator lists June 16, 2027 as the expiry date."
+    ],
+    "body": [
+      "One in a Million Curaçao N.V. is the only addition to the Curaçao Gaming Authority’s December 16 online gaming register compared with the December 15 file.",
+      "The new first row identifies the company by registration number 171892 and classifies its licence as business-to-consumer. It gives an issue date of December 16, 2026 and an expiry date of June 16, 2027.",
+      "## What the status column says",
+      "The authority left the status cell empty. That brings the number of blank rows from 45 to 46. An issue date and an expiry date alone do not establish the current standing of a website using a particular brand.",
+      "The other groups held steady across both files. There are 296 rows under assessment, 207 indefinite, 56 expired including one under administrative appeal, and 66 revoked including one entry with a spelling error.",
+      "## Why the register has one more row than licence numbers",
+      "The 20-page file contains 671 entries. Boom Line B.V. still appears twice under OGL/2024/599/0274. One entry lists an assessment in progress and the other records a revocation at the operator’s request. Counting the number once gives 670 distinct identifiers, while preserving both entries for the status totals."
+    ],
+    "sources": [
+      {
+        "label": "Curaçao Gaming Authority online register, 2026-12-16",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261216_20261216_ogl_registry.pdf"
+      },
+      {
+        "label": "Curaçao Gaming Authority online register, 2026-12-15",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261215_20261215_ogl_registry.pdf"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curaçao licence tracker",
+        "hint": "See related coverage."
+      }
+    ]
+  },
+  "california-kalshi-sports-contracts-injunction-motion": {
+    "published": "2026-12-17",
+    "contentType": "news",
+    "key": [
+      "California announced its request for a preliminary injunction against Kalshi on December 15.",
+      "The request targets sports outcomes in California. A court ruling remains unverified."
+    ],
+    "body": [
+      "California Attorney General Rob Bonta has asked a Sacramento County judge to prevent Kalshi from allowing people in California to bet on sporting outcomes through its platform while the state’s case proceeds.",
+      "The attorney general announced the motion on December 15. The supporting memorandum is dated December 11 and identifies the underlying action as filed on December 2 in Sacramento County Superior Court, case 26CV029167.",
+      "## What California wants the court to do",
+      "The state argues that the sports contracts amount to wagering prohibited under California law. Its filing cites the state’s restrictions on bookmaking and its unfair competition statute as grounds for relief.",
+      "The requested order concerns people in California and outcomes of sporting events. The filing does not establish a nationwide restriction on every category of prediction market.",
+      "## Where the case stands",
+      "A preliminary injunction would place restrictions on the defendants before a final decision on the merits. The state’s filing sets out its arguments for that step. The December 15 announcement contains no order granting the motion."
+    ],
+    "sources": [
+      {
+        "label": "California Attorney General announcement",
+        "url": "https://www.oag.ca.gov/news/press-releases/all-illegal-bets-are-attorney-general-bonta-files-preliminary-injunction-against"
+      },
+      {
+        "label": "State memorandum supporting preliminary injunction",
+        "url": "https://oag.ca.gov/system/files/attachments/press-docs/exhibit-1-mayther-murdoch-declpi-pa-memo.pdf"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides",
+        "label": "More guides",
+        "hint": "See related coverage."
+      }
+    ]
+  },
+  "south-carolina-h3106-gambling-amendment": {
+    "published": "2026-12-17",
+    "contentType": "news",
+    "key": [
+      "Rep. Rutherford prefiled H. 3106 on December 10. The House referred it to Ways and Means.",
+      "The proposal would require further legislation. No casino site or opening date is established."
+    ],
+    "body": [
+      "South Carolina Representative Rutherford has prefiled a joint resolution that would allow the General Assembly to authorize specified forms of gambling in designated parts of the state.",
+      "The House record for H. 3106 lists prefiling and referral to the Ways and Means Committee on December 10. Those steps leave the measure at the proposal stage.",
+      "## What lawmakers could authorize",
+      "The amendment would give legislators power to provide for wagering on professional sports, pari-mutuel horse betting and certain casino games. The text includes games involving player skill as well as games of chance using tables or electronic equipment.",
+      "The proposal allows activity at one location or several within a designated area. Legislators would still have to set the rules by law.",
+      "## Where the revenue would go",
+      "The resolution would direct the public revenue received by state and local governments to highway, road and bridge work. It also proposes removing a separate constitutional provision concerning gambling by public officeholders.",
+      "The legislative record documents a proposal. It does not confirm that voters will see the questions on a ballot."
+    ],
+    "sources": [
+      {
+        "label": "South Carolina General Assembly H. 3106",
+        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3106"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides",
+        "label": "More guides",
+        "hint": "See related coverage."
+      }
+    ]
   }
 }

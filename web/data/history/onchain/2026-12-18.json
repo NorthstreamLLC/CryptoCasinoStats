@@ -1,0 +1,550 @@
+{
+ "date": "2026-12-18",
+ "source": "FairGambling",
+ "casinos": {
+  "1win": {
+   "deposits": {
+    "value": "$116.2M",
+    "num": 116200000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/1win",
+    "note": "2.9% market share · 60.2K unique depositors · 395.3K total deposits"
+   },
+   "wallet": {
+    "value": "$35.9M",
+    "num": 35900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/1win",
+    "note": "TRX, ETH, BSC, SOL, TON, POLYGON, LTC, BTC, XRP, STELLAR, DOGE"
+   }
+  },
+  "500-casino": {
+   "deposits": {
+    "value": "$36.5M",
+    "num": 36500000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/500casino",
+    "note": "0.9% market share · 10.8K unique depositors · 79.6K total deposits"
+   },
+   "wallet": {
+    "value": "$3.8M",
+    "num": 3800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/500casino",
+    "note": "TRX, ETH, SOL, BSC, LTC, POLYGON, BTC, AVAX, CARDANO, DOGE, BCH, XRP, STELLAR"
+   }
+  },
+  "acebet": {
+   "deposits": {
+    "value": "$3.1M",
+    "num": 3100000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/acebet",
+    "note": "0.1% market share · 1.9K unique depositors · 5.6K total deposits"
+   },
+   "wallet": {
+    "value": "$544.3K",
+    "num": 544300,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/acebet",
+    "note": "ETH, SOL, LTC, BTC, BSC, XRP"
+   }
+  },
+  "bc-game": {
+   "deposits": {
+    "value": "$185.6M",
+    "num": 185600000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/bcgame",
+    "note": "4.7% market share · 90.7K unique depositors · 300.1K total deposits"
+   },
+   "wallet": {
+    "value": "$16.3M",
+    "num": 16300000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/bcgame",
+    "note": "SOL, BSC, ETH, TRX, POLYGON, BASE, ARBITRUM, XRP"
+   }
+  },
+  "betfury": {
+   "deposits": {
+    "value": "$29.2M",
+    "num": 29200000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/betfury",
+    "note": "0.7% market share · 8.5K unique depositors · 39.5K total deposits"
+   },
+   "wallet": {
+    "value": "$3.8M",
+    "num": 3800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/betfury",
+    "note": "TRX, ETH, BSC, SOL, POLYGON, TON, ARBITRUM, OPTIMISM, AVAX, XRP"
+   }
+  },
+  "cloudbet": {
+   "deposits": {
+    "value": "$41.8M",
+    "num": 41800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/cloudbet",
+    "note": "1.1% market share · 7.2K unique depositors · 15.1K total deposits"
+   },
+   "wallet": {
+    "value": "$13.5M",
+    "num": 13500000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/cloudbet",
+    "note": "SOL, ETH, BSC, TRX, AVAX, POLYGON, BTC, BASE, CARDANO, TON, STELLAR, LTC, DASH, DOGE, BCH"
+   }
+  },
+  "coincasino": {
+   "deposits": {
+    "value": "$4.9M",
+    "num": 4900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/coincasino",
+    "note": "0.1% market share · 2.1K unique depositors · 12.5K total deposits"
+   },
+   "wallet": {
+    "value": "$3.9M",
+    "num": 3900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/coincasino",
+    "note": "ETH, TRX, BSC, SOL, TON"
+   }
+  },
+  "cybet": {
+   "deposits": {
+    "value": "$400.1K",
+    "num": 400100,
+    "asOf": "2026-07-28",
+    "sourceUrl": "https://www.fairgambling.com/cybet",
+    "note": "0.0% market share · 1.6K unique depositors · 3.0K total deposits"
+   },
+   "wallet": {
+    "value": "$47.0K",
+    "num": 47000,
+    "asOf": "2026-07-28",
+    "sourceUrl": "https://www.fairgambling.com/cybet",
+    "note": "SOL, BTC, TRX, XRP, STELLAR, BSC, ETH, POLYGON"
+   }
+  },
+  "degen": {
+   "deposits": {
+    "value": "$5.7M",
+    "num": 5700000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/degen",
+    "note": "0.1% market share · 7.4K unique depositors · 22.9K total deposits"
+   },
+   "wallet": {
+    "value": "$573.1K",
+    "num": 573100,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/degen",
+    "note": "ETH, TRX, SOL, LTC, BTC, DOGE"
+   }
+  },
+  "degencity": {
+   "deposits": {
+    "value": "$555.9K",
+    "num": 555900,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/degencity",
+    "note": "0.0% market share · 464 unique depositors · 1.2K total deposits"
+   },
+   "wallet": {
+    "value": "$7.4K",
+    "num": 7400,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/degencity",
+    "note": "ETH, SOL, BTC, BSC"
+   }
+  },
+  "dicey": {
+   "deposits": {
+    "value": "$14.0M",
+    "num": 14000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/dicey",
+    "note": "0.4% market share · 2.5K unique depositors · 17.9K total deposits"
+   },
+   "wallet": {
+    "value": "$6.8M",
+    "num": 6800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/dicey",
+    "note": "ETH, SOL, TRX, BTC"
+   }
+  },
+  "duel": {
+   "deposits": {
+    "value": "$239.3M",
+    "num": 239300000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/duel",
+    "note": "6.1% market share · 45.1K unique depositors · 223.1K total deposits"
+   },
+   "wallet": {
+    "value": "$17.0M",
+    "num": 17000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/duel",
+    "note": "ETH, TRX, SOL, BSC, POLYGON, XRP, TON, AVAX, HEDERA, BTC"
+   }
+  },
+  "duelbits": {
+   "deposits": {
+    "value": "$17.9M",
+    "num": 17900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/duelbits",
+    "note": "0.5% market share · 9.6K unique depositors · 42.8K total deposits"
+   },
+   "wallet": {
+    "value": "$5.9M",
+    "num": 5900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/duelbits",
+    "note": "ETH, SOL, BSC, TRX, XRP"
+   }
+  },
+  "dustbit": {
+   "deposits": {
+    "value": "$727.4K",
+    "num": 727400,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/dustbit",
+    "note": "0.0% market share · 599 unique depositors · 1.0K total deposits"
+   },
+   "wallet": {
+    "value": "$427.7K",
+    "num": 427700,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/dustbit",
+    "note": "ETH, TRX, SOL, BSC"
+   }
+  },
+  "flush": {
+   "deposits": {
+    "value": "$48.6K",
+    "num": 48600,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/flush",
+    "note": "0.0% market share · 120 unique depositors · 221 total deposits"
+   },
+   "wallet": {
+    "value": "$12.3K",
+    "num": 12300,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/flush",
+    "note": "TRX, POLYGON, BTC, BSC, DOGE, ETH"
+   }
+  },
+  "gamba": {
+   "deposits": {
+    "value": "$9.9M",
+    "num": 9900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/gamba",
+    "note": "0.2% market share · 10.6K unique depositors · 80.0K total deposits"
+   },
+   "wallet": {
+    "value": "$655.4K",
+    "num": 655400,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/gamba",
+    "note": "SOL, ETH, TRX, BSC, POLYGON, TON, XRP"
+   }
+  },
+  "gamdom": {
+   "deposits": {
+    "value": "$157.8M",
+    "num": 157800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/gamdom",
+    "note": "4.0% market share · 32.2K unique depositors · 272.7K total deposits"
+   },
+   "wallet": {
+    "value": "$2.6M",
+    "num": 2600000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/gamdom",
+    "note": "BASE, ETH, SOL, TRX, BSC, XRP"
+   }
+  },
+  "goated": {
+   "deposits": {
+    "value": "$2.0M",
+    "num": 2000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/goated",
+    "note": "0.1% market share · 2.9K unique depositors · 18.4K total deposits"
+   },
+   "wallet": {
+    "value": "$330.0K",
+    "num": 330000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/goated",
+    "note": "BSC, ETH, TRX, SOL, XRP, BTC, LTC"
+   }
+  },
+  "housebets": {
+   "deposits": {
+    "value": "$1.4M",
+    "num": 1400000,
+    "asOf": "2026-09-03",
+    "sourceUrl": "https://www.fairgambling.com/housebets",
+    "note": "0.0% market share · 402 unique depositors · 1.0K total deposits"
+   },
+   "wallet": {
+    "value": "$617.3K",
+    "num": 617300,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/housebets",
+    "note": "ETH, TRX, BSC, POLYGON, SOL"
+   }
+  },
+  "jackpotbet": {
+   "deposits": {
+    "value": "$865",
+    "num": 865,
+    "asOf": "2026-12-08",
+    "sourceUrl": "https://www.fairgambling.com/jackpotbet",
+    "note": "0.0% market share · 17 unique depositors · 25 total deposits"
+   },
+   "wallet": {
+    "value": "$76.9K",
+    "num": 76900,
+    "asOf": "2026-07-28",
+    "sourceUrl": "https://www.fairgambling.com/jackpotbet",
+    "note": "SOL, TRX, ETH, BSC, LTC, XRP"
+   }
+  },
+  "metawin": {
+   "deposits": {
+    "value": "$22.0M",
+    "num": 22000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/metawin",
+    "note": "0.6% market share · 11.2K unique depositors · 74.5K total deposits"
+   },
+   "wallet": {
+    "value": "$4.7M",
+    "num": 4700000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/metawin",
+    "note": "SOL, ETH, TRX, BSC, BTC, LTC"
+   }
+  },
+  "qzino": {
+   "deposits": {
+    "value": "$4.3M",
+    "num": 4300000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/qzino",
+    "note": "0.1% market share · 5.3K unique depositors · 19.8K total deposits"
+   },
+   "wallet": {
+    "value": "$879.7K",
+    "num": 879700,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/qzino",
+    "note": "BSC, ETH, TRX, SOL, TON, POLYGON"
+   }
+  },
+  "rainbet": {
+   "deposits": {
+    "value": "$329.9M",
+    "num": 329900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/rainbet",
+    "note": "8.4% market share · 88.5K unique depositors · 921.5K total deposits"
+   },
+   "wallet": {
+    "value": "$62.9M",
+    "num": 62900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/rainbet",
+    "note": "ETH, SOL, BSC, TRX, BASE, LTC, POLYGON, BTC, ARBITRUM, DOGE, CARDANO, TON"
+   }
+  },
+  "razed": {
+   "deposits": {
+    "value": "$27.5M",
+    "num": 27500000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/razed",
+    "note": "0.7% market share · 12.4K unique depositors · 42.5K total deposits"
+   },
+   "wallet": {
+    "value": "$3.8M",
+    "num": 3800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/razed",
+    "note": "ETH, TRX, SOL, LTC, BSC"
+   }
+  },
+  "roobet": {
+   "deposits": {
+    "value": "$317.2M",
+    "num": 317200000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/roobet",
+    "note": "8.0% market share · 55.4K unique depositors · 677.4K total deposits"
+   },
+   "wallet": {
+    "value": "$31.3M",
+    "num": 31300000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/roobet",
+    "note": "ETH, TRX, SOL, BTC, BSC, XRP, LTC, BASE, ARBITRUM, DOGE"
+   }
+  },
+  "shock": {
+   "deposits": {
+    "value": "$3.7M",
+    "num": 3700000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/shock",
+    "note": "0.1% market share · 1.4K unique depositors · 6.2K total deposits"
+   },
+   "wallet": {
+    "value": "$197.5K",
+    "num": 197500,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/shock",
+    "note": "ETH, LTC, SOL, BTC, XRP"
+   }
+  },
+  "shuffle": {
+   "deposits": {
+    "value": "$248.0M",
+    "num": 248000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/shuffle",
+    "note": "6.3% market share · 72.0K unique depositors · 596.0K total deposits"
+   },
+   "wallet": {
+    "value": "$25.3M",
+    "num": 25300000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/shuffle",
+    "note": "ETH, SOL, TRX, BSC, POLYGON, BASE, BTC, XRP, TON, LTC, ARBITRUM, AVAX, DOGE"
+   }
+  },
+  "solcasino": {
+   "deposits": {
+    "value": "$11.0M",
+    "num": 11000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/solcasino",
+    "note": "0.3% market share · 6.7K unique depositors · 51.9K total deposits"
+   },
+   "wallet": {
+    "value": "$4.2M",
+    "num": 4200000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/solcasino",
+    "note": "SOL, TRX, BSC, ETH, XRP, BASE, POLYGON, ARBITRUM, HYPE, AVAX, TON, DOGE, OPTIMISM"
+   }
+  },
+  "stake": {
+   "deposits": {
+    "value": "$1.84B",
+    "num": 1840000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/stake",
+    "note": "46.5% market share · 974.8K unique depositors · 3.67M total deposits"
+   },
+   "wallet": {
+    "value": "$81.0M",
+    "num": 81000000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/stake",
+    "note": "ETH, SOL, TRX, BSC, POLYGON, XRP"
+   }
+  },
+  "thrill": {
+   "deposits": {
+    "value": "$41.8M",
+    "num": 41800000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/thrill",
+    "note": "1.1% market share · 10.6K unique depositors · 127.7K total deposits"
+   },
+   "wallet": {
+    "value": "$1.9M",
+    "num": 1900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/thrill",
+    "note": "TRX, BSC, ETH, SOL, POLYGON, BASE, BTC, XRP, ARBITRUM, DOGE, BCH"
+   }
+  },
+  "toshibet": {
+   "deposits": {
+    "value": "$6.9M",
+    "num": 6900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/toshibet",
+    "note": "0.2% market share · 3.5K unique depositors · 21.2K total deposits"
+   },
+   "wallet": {
+    "value": "$751.3K",
+    "num": 751300,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/toshibet",
+    "note": "ETH, SOL, TRX, BTC, BSC, POLYGON, BASE, ARBITRUM, LTC, DASH, DOGE, AVAX, MONAD"
+   }
+  },
+  "whale-io": {
+   "deposits": {
+    "value": "$1.9M",
+    "num": 1900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/whaleio",
+    "note": "0.0% market share · 2.4K unique depositors · 10.0K total deposits"
+   },
+   "wallet": {
+    "value": "$121.0K",
+    "num": 121000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/whaleio",
+    "note": "BSC, SOL, TRX, ETH"
+   }
+  },
+  "winna": {
+   "deposits": {
+    "value": "$37.7M",
+    "num": 37700000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/winna",
+    "note": "1.0% market share · 13.7K unique depositors · 132.4K total deposits"
+   },
+   "wallet": {
+    "value": "$2.5M",
+    "num": 2500000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/winna",
+    "note": "SOL, ETH, TRX, BSC, BASE, POLYGON, TON, XRP, ARBITRUM, BTC, LTC, DOGE"
+   }
+  },
+  "yeet": {
+   "deposits": {
+    "value": "$29.9M",
+    "num": 29900000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/yeet",
+    "note": "0.8% market share · 4.3K unique depositors · 29.7K total deposits"
+   },
+   "wallet": {
+    "value": "$2.2M",
+    "num": 2200000,
+    "asOf": "2026-12-18",
+    "sourceUrl": "https://www.fairgambling.com/yeet",
+    "note": "ETH, TRX, SOL, POLYGON, ARBITRUM, BSC, BASE, XRP, BTC, DOGE, LTC"
+   }
+  }
+ }
+}
