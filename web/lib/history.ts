@@ -203,3 +203,28 @@ export function priorRanks(k: "deposits" | "wallet", ref: string): { since: stri
     .sort((a, b) => b[1]!.num - a[1]!.num);
   return { since: snap.date, ranks: new Map(ranked.map(([slug], i) => [slug, i + 1])) };
 }
+
+/**
+ * Total 30-day deposits for one fixed set of casinos across the weekly
+ * snapshots: those whose FairGambling figure was current in every snapshot
+ * since `from`. A fixed set keeps the line like for like; a casino missing
+ * from any week is left out of every week.
+ */
+export function trackedTrend(from = "2026-11-18") {
+  const snaps = snapshots().filter((s) => s.date >= from);
+  if (snaps.length < 2) return null;
+  const slugs = Object.keys(snaps.at(-1)!.casinos).filter((slug) => snaps.every((s) => currentIn(s.casinos[slug]?.deposits, s.date)));
+  const points = snaps.map((s) => {
+    const num = slugs.reduce((a, slug) => a + s.casinos[slug].deposits!.num, 0);
+    const lead = slugs.map((slug) => ({ slug, num: s.casinos[slug].deposits!.num })).sort((a, b) => b.num - a.num)[0];
+    return { date: s.date, num, value: big(num), leader: lead ? { name: nameOf(lead.slug), share: lead.num / num } : null };
+  });
+  return { slugs, points };
+}
+
+/** The prior weekly snapshot's deposit figure for a casino (current in that snapshot), for week-on-week comparisons. */
+export function priorDeposit(slug: string, ref: string): { date: string; fig: Fig } | null {
+  const snap = [...snapshots()].reverse().find((s) => days(s.date, ref) >= 6);
+  const f = snap?.casinos[slug]?.deposits;
+  return snap && currentIn(f, snap.date) ? { date: snap.date, fig: f } : null;
+}

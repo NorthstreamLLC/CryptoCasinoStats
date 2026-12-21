@@ -79,7 +79,7 @@ export default function DepositorsPage() {
         </div>
       </section>
 
-      <Block id="table" eyebrow={`${rows.length} casinos`} title="Every tracked casino" lede="Sort by any column. Averages are our division of FairGambling's published totals, so they carry its rounding.">
+      <Block id="table" eyebrow={`${rows.length} casinos`} title="Every tracked casino" lede="Sort by any column. Averages are our division of FairGambling's published totals, so they carry its rounding. The week column compares unique depositors with our previous weekly snapshot; both are trailing 30-day counts.">
         <DepositorTable rows={rows} />
       </Block>
 

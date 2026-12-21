@@ -10,6 +10,17 @@ const usd = (n: number) => (n >= 1e6 ? `$${(n / 1e6).toFixed(1)}M` : n >= 1e4 ? 
 const COLS = [
   { key: "volNum", label: "30-day deposits", show: (r: DepositorRow) => r.volume },
   { key: "uniqueNum", label: "Depositors", show: (r: DepositorRow) => r.unique },
+  {
+    key: "uniqueChange",
+    label: "Depositors, week",
+    show: (r: DepositorRow) =>
+      r.uniqueChange == null ? <span className="text-text-dim">—</span> : (
+        <span className={r.uniqueChange > 0 ? "text-accent-bright" : r.uniqueChange < 0 ? "text-warning" : ""} title={`${r.prevUnique!.text} on ${r.prevUnique!.date}`}>
+          {r.uniqueChange > 0 ? "+" : ""}
+          {(r.uniqueChange * 100).toFixed(1)}%
+        </span>
+      ),
+  },
   { key: "countNum", label: "Deposits", show: (r: DepositorRow) => r.count },
   { key: "avgDeposit", label: "Avg deposit", show: (r: DepositorRow) => usd(r.avgDeposit) },
   { key: "perDepositor", label: "Per depositor", show: (r: DepositorRow) => usd(r.perDepositor) },
@@ -21,8 +32,9 @@ type Key = (typeof COLS)[number]["key"];
 export function DepositorTable({ rows }: { rows: DepositorRow[] }) {
   const [key, setKey] = useState<Key>("volNum");
   const [small, setSmall] = useState(false);
-  const shown = useMemo(() => rows.filter((r) => small || r.volNum >= 1e6).sort((a, b) => b[key] - a[key]), [rows, key, small]);
-  const max = Math.max(...shown.map((r) => r[key]), 1);
+  const val = (r: DepositorRow) => r[key] ?? -Infinity;
+  const shown = useMemo(() => rows.filter((r) => small || r.volNum >= 1e6).sort((a, b) => (b[key] ?? -Infinity) - (a[key] ?? -Infinity)), [rows, key, small]);
+  const max = Math.max(...shown.map((r) => Math.abs(r[key] ?? 0)), 1e-9);
   const hidden = rows.length - rows.filter((r) => r.volNum >= 1e6).length;
 
   return (
@@ -42,7 +54,7 @@ export function DepositorTable({ rows }: { rows: DepositorRow[] }) {
         ))}
       </div>
       <div className="ccs-card min-w-0 overflow-x-auto">
-        <table className="w-full min-w-[760px] text-sm">
+        <table className="w-full min-w-[860px] text-sm">
           <thead>
             <tr className="border-b border-border text-xs text-text-dim">
               <th scope="col" className="w-10 px-4 py-3 text-left font-medium">#</th>
@@ -67,7 +79,7 @@ export function DepositorTable({ rows }: { rows: DepositorRow[] }) {
                     <span className="truncate">{r.name}</span>
                   </Link>
                   <span className="mt-1.5 block h-1.5 w-full max-w-[180px] overflow-hidden rounded-full bg-page" aria-hidden>
-                    <span className="ccs-bar block h-full rounded-full" style={{ width: `${Math.max(2, (r[key] / max) * 100)}%` }} />
+                    <span className="ccs-bar block h-full rounded-full" style={{ width: `${Math.max(2, (Math.max(0, val(r)) / max) * 100)}%` }} />
                   </span>
                 </th>
                 {COLS.map((c) => (

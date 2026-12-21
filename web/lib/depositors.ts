@@ -1,4 +1,5 @@
 import { volumeTable, isCurrent, parseMoney } from "./volume";
+import { priorDeposit } from "./history";
 import { getCasino, casinoPath } from "./casinos";
 
 /**
@@ -43,6 +44,9 @@ export interface DepositorRow {
   depositsEach: number;
   asOf: string;
   sourceUrl: string;
+  /** Unique depositors in the prior weekly snapshot (its own trailing 30 days), when it kept them. */
+  prevUnique: { n: number; text: string; date: string } | null;
+  uniqueChange: number | null;
 }
 
 export function depositorRows(): DepositorRow[] {
@@ -53,6 +57,9 @@ export function depositorRows(): DepositorRow[] {
       const p = parseNote(f.note);
       if (!p.unique || !p.count || !(p.unique.n > 0) || !(p.count.n > 0)) return null;
       const o = getCasino(r.slug);
+      const prior = priorDeposit(r.slug, f.asOf);
+      const pu = prior ? parseNote(prior.fig.note).unique : null;
+      const prevUnique = prior && pu && pu.n > 0 ? { n: pu.n, text: pu.text, date: prior.date } : null;
       return {
         slug: r.slug,
         name: r.name,
@@ -70,6 +77,8 @@ export function depositorRows(): DepositorRow[] {
         depositsEach: p.count.n / p.unique.n,
         asOf: f.asOf,
         sourceUrl: f.sourceUrl,
+        prevUnique,
+        uniqueChange: prevUnique ? p.unique.n / prevUnique.n - 1 : null,
       };
     })
     .filter((x): x is DepositorRow => !!x)

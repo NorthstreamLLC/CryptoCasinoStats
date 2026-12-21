@@ -71,6 +71,11 @@ export function OnChain({ p }: { p: CasinoProfileData }) {
               <p className="mt-1 text-xs text-text-muted">
                 {p.depositors.count} deposits · average <span className="ccs-num">{usd(p.depositors.avgDeposit)}</span> · {p.depositors.depositsEach.toFixed(1)} per depositor
               </p>
+              {p.depositors.uniqueChange != null && p.depositors.prevUnique && (
+                <p className="mt-1 text-xs text-text-muted">
+                  <span className={`ccs-num font-semibold ${p.depositors.uniqueChange > 0 ? "text-accent-bright" : p.depositors.uniqueChange < 0 ? "text-warning" : "text-text-secondary"}`}>{pct(p.depositors.uniqueChange)}</span> depositors since {p.depositors.prevUnique.text} on {fmtDate(p.depositors.prevUnique.date)}
+                </p>
+              )}
               <Link href="/crypto-casino-depositors/" className="mt-3 inline-flex text-xs text-accent hover:underline">
                 Compare depositors across casinos →
               </Link>
