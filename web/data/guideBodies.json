@@ -1397,29 +1397,19 @@
     "published": "2026-12-16",
     "contentType": "news",
     "key": [
-      "Coinbase scheduled maintenance for December 19 at 10 a.m. Eastern. It estimates up to four hours, subject to change.",
-      "Coinbase says existing orders may go unfilled. Incoming crypto and bank transfers could also be delayed."
+      "Coinbase reported services restored at 2:37 p.m. Eastern on December 19, 37 minutes after its estimated finish.",
+      "Delayed transactions could still be processing after the restoration notice."
     ],
     "body": [
-      "Coinbase expects customers to retain access to their accounts during maintenance scheduled for December 19. The company says several services inside those accounts may be unavailable or slow.",
-      "The work is due to start around 7 a.m. Pacific, or 10 a.m. Eastern. Coinbase estimates it could take up to four hours and says the duration may change.",
-      "## Incoming and outgoing transfers face different delays",
-      "The November 25 notice lists cash deposits, cash withdrawals, sends and asset recovery among services that could become unavailable. Incoming crypto and bank transfers may take longer to appear. Some transactions already underway may resume processing after maintenance.",
-      "## Open orders may also be affected",
-      "Coinbase says spot trading on Coinbase Advanced may be interrupted. Customers could lose the ability to place, amend or cancel orders, and existing orders may go unfilled.",
-      "The notice also covers staking, unstaking, some wrapped assets and reward payments, including USDC rewards. Coinbase describes possible interruptions. It has not specified that every listed service will stop for the full window."
+      "Coinbase said at 2:37 p.m. Eastern on December 19 that it had restored services affected by scheduled maintenance. It marked the work complete six minutes later.",
+      "## Why a transfer might still have been pending",
+      "The exchange said transactions delayed during maintenance would continue to process. Its restoration notice did not give a completion time for each transfer.",
+      "Coinbase had confirmed at 10:18 a.m. Eastern that work was underway. It had warned of potential delays or interruptions to trading, cash deposits and withdrawals, and crypto transfers. The exchange initially expected work to finish around 2 p.m. Eastern."
     ],
     "sources": [
       {
-        "label": "Coinbase scheduled maintenance notice",
+        "label": "Coinbase maintenance timeline",
         "url": "https://status.coinbase.com/incidents/djgtrkkpk9mt"
-      }
-    ],
-    "next": [
-      {
-        "href": "/exchanges",
-        "label": "Exchanges",
-        "hint": "Where to buy crypto for casino deposits, with each exchange's fees and limits."
       }
     ]
   },
@@ -1586,22 +1576,22 @@
     "published": "2026-12-18",
     "contentType": "news",
     "key": [
-      "Coinbase reported possible errors on Base trades and other transactions on December 18, after closing a separate Solana transfer incident.",
-      "The two notices covered different services and gave no common cause."
+      "Coinbase marked its December 18 Base transaction incident resolved at 8:29 a.m. Eastern.",
+      "A separate Solana transfer issue was marked resolved at 6:15 a.m. Eastern."
     ],
     "body": [
-      "Coinbase said at 7:58 a.m. Eastern on December 18 that some customers could see errors when trying to complete decentralised exchange trades on Base, borrow, lend or use Collectibles. The company listed the issue as under investigation in that notice.",
-      "## Solana transfers had a separate timeline",
-      "At 6:04 a.m. Eastern, Coinbase had warned that some users could face delays sending or receiving funds on Solana. It marked that incident resolved at 6:15 a.m. Eastern. The 11 minutes between public updates measure the reporting interval. Coinbase did not specify when the delays began.",
-      "Coinbase said buying, selling and fiat deposits and withdrawals were unaffected by the Solana issue. That assurance applied to the earlier transfer incident. The later notice covered a different set of transactions and did not establish an outage across either blockchain."
+      "Coinbase closed its investigation into transaction errors affecting Base decentralised exchange trades, borrowing, lending and Collectibles on December 18. The resolution came 31 minutes after the exchange first posted about the issue at 7:58 a.m. Eastern.",
+      "## Solana had a separate timeline",
+      "Earlier that morning, Coinbase flagged delays sending and receiving funds on Solana at 6:04 a.m. Eastern. It reported resolution 11 minutes later. Trading and fiat payments were unaffected by that issue, according to Coinbase.",
+      "Those intervals measure the time between public notices. They do not establish how long any particular user experienced problems. Coinbase identified no shared cause in the two incident reports."
     ],
     "sources": [
       {
-        "label": "Coinbase incident report for Base transactions",
+        "label": "Coinbase Base resolution",
         "url": "https://status.coinbase.com/incidents/wqgxnggqfm38"
       },
       {
-        "label": "Coinbase Solana transfer incident timeline",
+        "label": "Coinbase Solana timeline",
         "url": "https://status.coinbase.com/incidents/tj28vdjjnpky"
       }
     ]
@@ -1664,6 +1654,329 @@
       {
         "label": "Austrian Parliament, correspondence 1256",
         "url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1256"
+      }
+    ]
+  },
+  "kraken-august-delisting-liquidation-extension": {
+    "published": "2026-12-19",
+    "contentType": "news",
+    "key": [
+      "Kraken says liquidation of remaining balances from its August delisting batch can continue through January 15, 2027.",
+      "The extension applies to liquidation. Kraken did not announce a new withdrawal window."
+    ],
+    "body": [
+      "Kraken extended the period for processing leftover balances from its August delistings. The exchange’s December 19 UTC update gives January 15, 2027 as the new end date, replacing a December 14–18 window in its earlier support notice.",
+      "## Which deadline moved?",
+      "The support notice lists 21 assets. It says trading and deposits stopped on September 11, with withdrawals disabled on December 10 at 15:00 UTC. The later announcement addresses balances that remained after that cutoff.",
+      "Kraken says it will remove affected balances still in accounts during the extended period and credit proceeds where applicable. Its support page warns that limited trading activity could leave some holders with little or no proceeds.",
+      "## Two dates on the status page",
+      "The status calendar runs to January 17 at 00:45 UTC. The written notice specifies the end of January 15 for liquidation without naming a time zone for that cutoff. Neither date guarantees when an individual account will receive a credit."
+    ],
+    "sources": [
+      {
+        "label": "Kraken liquidation extension",
+        "url": "https://status.kraken.com/incidents/7szt804285n6"
+      },
+      {
+        "label": "Kraken August delisting terms, updated December 14",
+        "url": "https://support.kraken.com/articles/asset-delistings-august-2026"
+      },
+      {
+        "label": "Kraken status calendar",
+        "url": "https://status.kraken.com/"
+      }
+    ]
+  },
+  "crypto-casino-withdrawal-fees-and-limits": {
+    "published": "2026-12-20",
+    "data": "withdrawal-limits",
+    "key": [
+      "Most crypto casinos say they take no fee of their own and pass on the network fee, so the network you pick usually matters more than the casino: JackpotBet caps the fee at 3 USDT on Ethereum but 0.2 USDT on Tron, BNB Smart Chain or Polygon.",
+      "A few charge their own: MetaWin $2.50 on every withdrawal, Cybet $1 to $3, and CoinCasino and Wager.com 8% (at least €4) if the deposit wasn't wagered once.",
+      "Stake, Thrill, Gamba, Duelbits, JackpotBet, Toshibet and Yeet say there is no maximum; 7Bit caps at 0.13 BTC a week, Flush at $2,500 a day and Wager.com at €10,000 a month.",
+      "Almost every casino wants each deposit wagered at least once before it pays out; at CoinCasino a withdrawal without it costs 8%."
+    ],
+    "body": [
+      "Every crypto casino says it pays fast, and our fastest payouts page ranks them on that. Speed is only one part of it, though. What actually lands in your wallet depends on three other things: the fee taken on the way out, the most you can withdraw in a day, week or month, and the smallest amount the cashier will send. Those are in the terms and help centres, and they differ a lot. Below is what 45 casinos say about each. Most pages were read between 14 and 18 September 2026; Stake's limits were re-read on 29 October, Roobet's and Gamdom's on 2 November and Solcasino's on 3 December. Every casino's own wording is in the table at the end, linked to the page it came from.",
+      "## The fee: usually the network's, sometimes the casino's",
+      "The common line is that the casino takes nothing and you pay the blockchain's fee. Duelbits, Flush and Rainbet say exactly that, Rollbit says there are no fees beyond on-chain gas, which it previews before you send, and mBit, Dicey, Shock and Gamba state no fee of their own beyond the network's.",
+      "A few go further and say you pay nothing. Sportsbet.io says it covers the crypto transaction fee, so the amount you withdraw is the amount that arrives, though its general terms still reserve the right to deduct fees. BitStarz's terms say there are no fees from BitStarz or its payment processor. Toshibet describes withdrawals as completely fee-free. Solcasino charges no house fee to a Web3 wallet, only network gas, and a flat-rate fee to any other wallet.",
+      "Then there are casinos with a fee of their own. MetaWin charges $2.50 on all withdrawals. Cybet's guidebook gives a fee of $1 to $3. CoinCasino and Wager.com take no commission once your deposit has been wagered at least once, but 8% with a €4 minimum if it hasn't. Roobet charges no fee on crypto withdrawals, but its terms add 2% to each fiat withdrawal from the 10th in a rolling 30 days. Winna says several withdrawals within 24 hours may incur a processing fee. Cloudbet's help centre says there are no fees beyond the network's, while its terms reserve a handling charge of up to 5%.",
+      "Some publish a fixed fee per coin instead of passing on whatever the network charges. Stake and Thrill both list 0.00001571 BTC on a Bitcoin withdrawal; Stake lists 1 USDT for Tether, Thrill 1 USDT on Ethereum and 0.5 on Solana. Goated takes the network fee on top of the amount rather than out of it, so by its own example a 100 USDC withdrawal on Ethereum costs 103 USDC.",
+      "**The network matters more than the casino.** BetFury's own example puts a Bitcoin withdrawal at 0.00025 BTC on the Bitcoin network and 0.00000112 BTC on BNB Chain. JackpotBet caps the fee at 3 USDT on Ethereum and 0.2 USDT on BNB Smart Chain, Tron or Polygon. Betplay suggests Lightning or Liquid to avoid Bitcoin fees altogether. If your wallet accepts the cheaper network, a stablecoin on Tron, BNB Smart Chain, Polygon or Solana usually costs a fraction of the same coin on Ethereum. Check the network on both ends before you send; a wrong network is the player's risk at most of these casinos.",
+      "## The maximum: who caps what",
+      "**No maximum.** Stake says the whole available balance can be withdrawn, with no daily or monthly cap stated. Thrill, Gamba, Duelbits, JackpotBet, Toshibet and Yeet also say there is no maximum, as does Bitcasino.io for crypto. Razed has no maximum on crypto; card and bank withdrawals run up to CA$10,000 per transaction. Roobet's terms set no maximum. Rollbit asks new accounts to deposit and wager $10 and says there are no limits on withdrawals after that. Cloudbet caps unverified and Level 1 accounts at $2,200 a day and removes the cap at Level 2 verification. \"No maximum\" isn't \"no checks\", though: most of them say a large withdrawal can be held for review or extra verification.",
+      "**A daily cap.** Flush's terms cap withdrawals at $2,500 a day, $5,000 a week and $10,000 a month, rolling, unless you have a special VIP level, although its transparency page says there are no daily caps. Betplay allows up to $8,000 of crypto every 24 hours, plus whatever you deposited the same day. Winna's standard limit is $10,000 per 24 hours, which a VIP host can raise. Solcasino's core tokens have a default limit of $10,000 a day. MetaWin's limit per rolling 24 hours depends on your tier, from $10,000 unranked upwards, though its FAQ gives two different sets of tier figures. Acebet caps daily winnings at €100,000. Spartans' terms set 6,000 BRL a day per player.",
+      "**A weekly or monthly cap.** 7Bit pays out at most 0.13 BTC a week and 0.52 BTC a month, and a bigger balance can be paid in monthly instalments; progressive jackpots are paid in full. mBit caps at 3 BTC in 7 days and 10 BTC in 30 days. Wager.com allows €10,000 a month, or €5,000 if your balance is at least ten times your total deposits. CoinCasino allows €150,000 a month in crypto by default, higher for VIPs, but its fiat limits are €4,000 a day, €10,000 a week and €20,000 a month. Bitcasino.io can pay very large withdrawals at no more than 1 million USDT a week.",
+      "**A cap per withdrawal or per win.** BitStarz lists Bitcoin withdrawals at a maximum of 1 BTC per transaction. FortuneJack caps fiat withdrawals at €2,000 per transaction. Cybet's KYC page caps a single winning at $100,000 per transaction, though its fast-payout page says there is no upper cap. BetFury and Qzino set a $300,000 maximum win limit on any bet or spin, and may pay it out over up to 90 days.",
+      "**Instalments.** Several casinos keep the right to split a big win: JackpotBet can pay wins over €50,000 in monthly instalments of up to €50,000, Whale.io may split requests above 50,000 USDT, Wager.com can cap payments at $50,000 a month on withdrawals above that, and mBit may pay wins of 10 BTC or more at 10% a month for ten months. If you play for big wins, these clauses matter more than the headline speed.",
+      "## The minimum: from $1 to $50",
+      "Minimums are mostly set per coin and network, and the cashier shows the current figure. At the low end, Dicey takes $1 per token ($2.50 for USDT on Tron), BetFury 1 USDT (0.5 on BNB Chain) and Stake 2.5 USDT. Toshibet, Whale.io and Rollbit (for USDC and USDT) start at $5. Gamba sets its minimum at 1.5 times the current network fee.",
+      "At the other end, Duelbits wants $50 for BTC, ETH and USDT on Ethereum, though $10 for LTC, SOL, DOGE and USDT on Tron. Flush's FAQ says $30 for Bitcoin and $1 for most coins, while its terms say $10 per transaction. MetaWin and Winna start at $20, Rainbet at $15 and CoinCasino at €10. The network matters here too: JackpotBet's minimum for USDT is 6 on Ethereum and 0.4 on Tron, BNB Smart Chain or Polygon.",
+      "## The condition people miss: wager the deposit once",
+      "Nearly every casino on the list requires each deposit to be wagered at least once before it can be withdrawn, an anti-money-laundering rule rather than a bonus term. 1win, Betplay, Winna, Yeet, Housebets and Whale.io all say so, and Roobet says 100%. A few differ: Duelbits asks for only 10% of a deposit, Spartans for 1.3 times, and Qzino for the full deposit except from level 15. Shuffle waives it when the funds go back to the same wallet on the same network. CoinCasino's terms charge 8% on a withdrawal whose deposit wasn't wagered once, and Wager.com's terms do the same, though its help centre says the deposit must be wagered before any withdrawal.",
+      "Two more holds to know about: BC.Game suspends withdrawals for 24 hours after a password change, and Bitcasino.io for 48 hours. Several casinos, 1win and BetFury among them, also pay out only to the wallet or method the deposit came from.",
+      "## Keeping more of your withdrawal",
+      "**Pick the cheapest network your wallet supports.** A stablecoin on Tron, BNB Smart Chain, Polygon or Solana usually costs a fraction of the same coin on Ethereum, and the minimum is often lower too.",
+      "**Wager the deposit once before you ask.** At CoinCasino skipping it costs 8%; at most others the request is simply refused.",
+      "**Don't split withdrawals at Winna or Roobet fiat.** Winna may charge for several withdrawals within 24 hours, and Roobet's 2% starts at the 10th fiat withdrawal in 30 days.",
+      "**Check the cap before a big session.** At 7Bit, mBit, Flush or Wager.com a large win can take weeks or months to come out under the stated limits.",
+      "These are what each casino stated when we read it, and casinos change them without notice. The cashier shows the current fee and minimum before you confirm; if it disagrees with this page, the cashier is right."
+    ],
+    "sources": [
+      {
+        "label": "1win: withdrawal limits, read 17 September 2026",
+        "url": "https://1win.com/rules"
+      },
+      {
+        "label": "500 Casino: withdrawal limits, read 17 September 2026",
+        "url": "https://help.500.casino/en/articles/5925240-what-are-the-requirements-for-withdraw"
+      },
+      {
+        "label": "7Bit: withdrawal limits, read 17 September 2026",
+        "url": "https://7bitcasino.com/terms-and-conditions"
+      },
+      {
+        "label": "Acebet: withdrawal limits, read 17 September 2026",
+        "url": "https://acebet.co/policies/terms-of-service"
+      },
+      {
+        "label": "BC.Game: withdrawal fees, read 15 September 2026",
+        "url": "https://help.bc.support/en/articles/8755805-fiat-withdrawal-fee-update"
+      },
+      {
+        "label": "BetFury: withdrawal limits, read 17 September 2026",
+        "url": "https://docs.betfury.com/betfury/terms-of-services/terms-and-conditions.md"
+      },
+      {
+        "label": "Betplay: withdrawal fees, read 16 September 2026",
+        "url": "https://betplay.io/"
+      },
+      {
+        "label": "Bitcasino.io: withdrawal limits, read 17 September 2026",
+        "url": "https://bitcasino.io/help-center/help-your-transactions/what-is-the-maximum-withdrawal-"
+      },
+      {
+        "label": "BitStarz: withdrawal limits, read 17 September 2026",
+        "url": "https://www.bitstarz.com/payments"
+      },
+      {
+        "label": "Cloudbet: withdrawal limits, read 17 September 2026",
+        "url": "https://www.cloudbet.com/en/support/articles/103199-what-is-my-maximum-daily-withdrawal-limit-on-cloudbet"
+      },
+      {
+        "label": "CoinCasino: withdrawal fees, read 15 September 2026",
+        "url": "https://www.coincasino.com/"
+      },
+      {
+        "label": "Cybet: withdrawal limits, read 17 September 2026",
+        "url": "https://guidebook.cybet.com/kyc/"
+      },
+      {
+        "label": "Degen: withdrawal limits, read 17 September 2026",
+        "url": "https://api.degen.com/v1/payments/limits/USDT"
+      },
+      {
+        "label": "Degencity: withdrawal limits, read 17 September 2026",
+        "url": "https://help.degencity.com/en/articles/13868915-how-to-withdraw"
+      },
+      {
+        "label": "Dicey: withdrawal limits, read 17 September 2026",
+        "url": "https://help.dicey.com/en/articles/12611654-supported-currencies-and-tokens"
+      },
+      {
+        "label": "Duel: withdrawal fees, read 15 September 2026",
+        "url": "https://duel.com/policies/tos"
+      },
+      {
+        "label": "Duelbits: withdrawal fees, read 14 September 2026",
+        "url": "https://help.duelbits.com/en/articles/16798784-duelbits-fees-limits-processing-times"
+      },
+      {
+        "label": "Dustbit: withdrawal fees, read 15 September 2026",
+        "url": "https://dustbit.com/legal/terms"
+      },
+      {
+        "label": "Flush: withdrawal limits, read 17 September 2026",
+        "url": "https://flush.com/terms-of-service/"
+      },
+      {
+        "label": "FortuneJack: withdrawal fees, read 15 September 2026",
+        "url": "https://fortunejack.com/faq/terms_and_conditions"
+      },
+      {
+        "label": "Gamba: withdrawal fees, read 15 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271519-minimum-deposit-withdrawal-limits"
+      },
+      {
+        "label": "Gamdom: withdrawal limits, read 2 November 2026",
+        "url": "https://help.gamdom.com/en/articles/13239748-getting-started-at-gamdom"
+      },
+      {
+        "label": "Goated: withdrawal fees, read 18 September 2026",
+        "url": "https://www.goated.com/help/article/9378854-deposits-and-withdrawals-on-goated"
+      },
+      {
+        "label": "Housebets: withdrawal fees, read 15 September 2026",
+        "url": "https://help.housebets.com/en/articles/822146-what-are-the-deposit-and-withdrawal-minimums-and-fees"
+      },
+      {
+        "label": "JackpotBet: withdrawal fees, read 15 September 2026",
+        "url": "https://help.jackpot.bet/en/articles/8511648-withdrawals-fees-limits"
+      },
+      {
+        "label": "mBit: withdrawal limits, read 17 September 2026",
+        "url": "https://www.mbitcasino.io/terms/player-terms"
+      },
+      {
+        "label": "MetaWin: withdrawal fees, read 15 September 2026",
+        "url": "https://metawin.com/faq/"
+      },
+      {
+        "label": "Qzino: withdrawal fees, read 16 September 2026",
+        "url": "https://qzino.tech/docs/Qzino_Terms_and_Conditions.pdf"
+      },
+      {
+        "label": "Rainbet: withdrawal limits, read 17 September 2026",
+        "url": "https://rainbet.com/terms"
+      },
+      {
+        "label": "Razed: withdrawal fees, read 15 September 2026",
+        "url": "https://help.razed.com/en/articles/8777871-cryptocurrency-withdrawal-limits"
+      },
+      {
+        "label": "Rollbit: withdrawal fees, read 15 September 2026",
+        "url": "https://help.rollbit.com/"
+      },
+      {
+        "label": "Roobet: withdrawal limits, read 2 November 2026",
+        "url": "https://roobet.com/terms-and-conditions"
+      },
+      {
+        "label": "Shock: withdrawal limits, read 17 September 2026",
+        "url": "https://www.shock.com/policies/terms"
+      },
+      {
+        "label": "Shuffle: withdrawal limits, read 18 September 2026",
+        "url": "https://help.shuffle.com/en/articles/16879186-how-to-deposit-and-withdraw-in-canadian-dollars"
+      },
+      {
+        "label": "Solcasino: withdrawal limits, read 3 December 2026",
+        "url": "https://docs.solcasino.io/how-to-play/supported-tokens"
+      },
+      {
+        "label": "Spartans: withdrawal fees, read 15 September 2026",
+        "url": "https://spartans.com/help-center/general-terms-and-conditions"
+      },
+      {
+        "label": "Sportsbet.io: withdrawal limits, read 17 September 2026",
+        "url": "https://sportsbet.io/promotions"
+      },
+      {
+        "label": "Stake: withdrawal fees, read 14 September 2026",
+        "url": "https://help.stake.com/en/articles/4793601-crypto-what-are-the-withdrawal-limits"
+      },
+      {
+        "label": "Thrill: withdrawal fees, read 16 September 2026",
+        "url": "https://intercom.help/thrill/en/articles/10130013-crypto-withdrawal-limits-and-fees"
+      },
+      {
+        "label": "Toshibet: withdrawal fees, read 16 September 2026",
+        "url": "https://toshi.bet/"
+      },
+      {
+        "label": "Vave: withdrawal limits, read 17 September 2026",
+        "url": "https://help.vave.com/withdrawals/are-there-withdrawal-limits/"
+      },
+      {
+        "label": "Wager.com: withdrawal limits, read 17 September 2026",
+        "url": "https://wager.com/policy/terms/"
+      },
+      {
+        "label": "Whale.io: withdrawal fees, read 15 September 2026",
+        "url": "https://whale.io/terms-and-conditions"
+      },
+      {
+        "label": "Winna: withdrawal limits, read 18 September 2026",
+        "url": "https://winna.com/tos"
+      },
+      {
+        "label": "Yeet: withdrawal fees, read 15 September 2026",
+        "url": "https://help.yeet.com/en/articles/12052341-deposits-withdrawals"
+      }
+    ],
+    "next": [
+      {
+        "href": "/fastest-payouts",
+        "label": "Fastest payouts",
+        "hint": "The same casinos ranked by stated withdrawal time."
+      },
+      {
+        "href": "/guides/crypto-casino-withdrawals",
+        "label": "Crypto withdrawals, explained",
+        "hint": "Confirmations, networks and the mistakes that cost players money."
+      },
+      {
+        "href": "/crypto-casinos",
+        "label": "All crypto casinos",
+        "hint": "Every casino we cover, with its payment methods, limits and fees from its own pages."
+      }
+    ]
+  },
+  "stake-engine-top-100-week-to-21-december-2026": {
+    "published": "2026-12-21",
+    "key": [
+      "Between our reads on 14 and 21 December, 14 games entered Engine's top 100 by 30-day turnover and 14 left it. No Good Nick came in on 18 December and was gone by the 21st.",
+      "Drac's Stacks (Massive Studios), fifth for the four mornings to 17 December, was 82nd on the 18th and is 76th now. Massive Studios has two games in the list, down from five.",
+      "Xmas Xpand (Paperclip Gaming) climbed from 54th to 15th, and Viking Dash (One Tick Gaming) from 96th to 52nd. Waylanders Forge kept first place, with about $1.57 billion of turnover in 30 days.",
+      "Six Christmas games are in the list: Xmas Xpand, Santa Vs Kramp, Lazy Santa, Santa Paws, Da Elfs and Christmas King."
+    ],
+    "body": [
+      "Engine is the platform behind the Engine category on Stake: independent creators build games, Engine reviews them, and Stake launches the ones that pass. Engine publishes a live ranking of its games by turnover over the past 30 days, and we read it every morning for our Engine Slots list. This round-up compares our read on 14 December with the one on 21 December. Turnover is the total staked on a game, not what it won or lost.",
+      "## Who came in",
+      "Fourteen games are in this week's list that weren't there on 14 December. Eight were released in December, three between 21 and 24 November, and three earlier in the year. The highest newcomer is **XXXL** (Terminal Games), released on 10 December: it entered at 86th on the 15th and has climbed every morning since, to 37th. **Lazy Santa** (Paperclip Gaming), released on 17 December, appeared at 99th on the 20th and was 60th a day later. **Santa Paws** (Valkyrie), released on the 15th, is 67th.",
+      "The rest sit between 66th and 99th: Wisp Keeper (Meta Gaming), Sugar Rift 1K and SLAIN (both Colorful Play), Loki Ways (Titan Gaming), Wild Jester 2 (Infinity Labs), Christmas King (Xposed Studios), Berserk (Paperclip Gaming), King's Tribute 2 (Uppercut Gaming), Tome of Hercules (Valkyrie), Apocalypse (Twist Gaming) and Farm 51 (Maverick Studios).",
+      "Eleven of the 14 list a 96.7% RTP on Engine, the top of the 96.0% to 96.7% range its rules require; Sugar Rift 1K and SLAIN list 96.11% and Loki Ways 96.01%. Four list a 50,000x max win. These are Engine's figures. Stake's own game pages agree for the five newcomers we've read so far: XXXL, Lazy Santa, Berserk, Tome of Hercules and Apocalypse all show 96.70%.",
+      "Fourteen left. Three were Massive Studios games: **Magic Stacks** (30th on 14 December, 18th on the 17th) and **Bonsai Banzai** both dropped out on 18 December, and Hexappeal on the 15th. The others were Glitch World (Keyframe Gaming), Ares No Mercy and Gemstone Golem (both Titan Gaming), Don Vito and Black Out (both Donut Gaming), Vice Cash (Colorful Play), Dawn Bringer and Coins and Cauldrons (both Meta Gaming), Kaiju Crashout (Black Coffee Studios), Croco Dollar (Evoslot) and Prison Break (Butter). Their pages here stay up.",
+      "## Who climbed, and who fell",
+      "**Drac's Stacks** went the other way from last week. It held fifth from 14 to 17 December, then read 82nd on the morning of the 18th, the same morning Magic Stacks and Bonsai Banzai left the list. Its 30-day turnover now reads about $7 million, against about $61 million on 14 December. Engine's ranking doesn't say why a game moves, and we don't guess.",
+      "**Xmas Xpand** rose from 54th to 15th, with about $25 million of 30-day turnover, and **Viking Dash** from 96th to 52nd. **Candy Rain 1K** (Due slots) went from 75th to 44th and **Super Team** (Meta Gaming) from 79th to 51st. Besides Drac's Stacks, the biggest falls among games still in the list were **Retail Rampage** (Donut Gaming), from 55th to 100th, **Soul Slayer** (Donut Gaming), from 62nd to 97th, and **Welcome To Miami** (Twist Gaming), from 56th to 91st.",
+      "In the top ten, Drac's Stacks and **Arch Angel** (now 17th) dropped out, and **Tongue Game** (Twist Gaming) and **Lokis Vault** (Valkyrie) moved in at 9th and 10th. The top two didn't move: **Waylanders Forge** (Valkyrie) took about $1.57 billion of turnover in 30 days and **Keno Xtreme** (Degen Lab) about $782 million. Odins Vault, third, took about $126 million.",
+      "## Christmas in the list",
+      "Six games with a Christmas theme are in this week's 100: **Xmas Xpand** (15th), **Santa Vs Kramp** (Due slots, 48th, up from 72nd), **Lazy Santa** (60th), **Santa Paws** (67th), **Da Elfs** (Butter, 86th) and **Christmas King** (Xposed Studios, 89th). Three of them are Paperclip Gaming or Valkyrie releases from the past two weeks.",
+      "## Who makes the list",
+      "Valkyrie has 18 of the 100 games, up from 16, Paperclip Gaming 15, up from 13, and Donut Gaming 8, down from 10. Across Engine as a whole, its insights page reports $5 billion of turnover from 21 November to 20 December, 751,900 unique players and 12,862 games played, up from 11,852 games played in the 30 days to 14 December. It counts 3,002 publishers, up from 2,842 a week earlier. These are Engine's own figures; we can't check them independently.",
+      "Where Stake lists an RTP we've read it from Stake's game page: 53 of this week's 100, of which 38 show 96.70%, 5 show 97.70% and 5 show 96.00%. Each game in the list has its own page here with Engine's figures, the bet range and the free demo where Engine offers one."
+    ],
+    "sources": [
+      {
+        "label": "Engine insights: games ranked by turnover over the past 30 days (feed read daily, 14 to 21 December 2026)",
+        "url": "https://stake-engine.com/api/insights/games?size=1000&sort=turnover&time=past30Days"
+      },
+      {
+        "label": "Engine insights: platform totals",
+        "url": "https://stake-engine.com/insights"
+      },
+      {
+        "label": "Stake: Lazy Santa game page (RTP listed by Stake)",
+        "url": "https://stake.com/casino/games/paperclip-lazy-santa"
+      }
+    ],
+    "next": [
+      {
+        "href": "/slots/stake-engine",
+        "label": "Engine Slots",
+        "hint": "Today's top 100, with the RTP Stake lists for each game and where else it runs."
+      },
+      {
+        "href": "/guides/what-is-stake-engine",
+        "label": "What is Stake Engine?",
+        "hint": "How its games are made, reviewed and paid for, from Engine's own rules."
+      },
+      {
+        "href": "/casinos/stake",
+        "label": "Stake review",
+        "hint": "Rakeback, withdrawals and licence, each from Stake's own pages."
       }
     ]
   }

@@ -1,5 +1,35 @@
 [
   {
+    "slug": "stake-engine-top-100-week-to-21-december-2026",
+    "title": "Stake Engine top 100, week to 21 December: Drac's Stacks falls from fifth to 76th, and six Christmas games are in",
+    "mono": "SE",
+    "tint": "#FF7EB6",
+    "standfirst": "A week of Engine's turnover ranking, read every morning: which games came in, which fell out, which climbed, and how far last week's biggest riser dropped.",
+    "category": "Slots",
+    "readMins": 4,
+    "updated": "2026-12-21"
+  },
+  {
+    "slug": "crypto-casino-withdrawal-fees-and-limits",
+    "title": "Crypto casino withdrawal fees and limits: who charges, who caps, and how little you can take out",
+    "mono": "WD",
+    "tint": "#5FE3E8",
+    "standfirst": "Speed gets the headlines, but what decides how much reaches your wallet is the fee, the cap and the minimum. We read all three off the terms and help pages of 45 crypto casinos.",
+    "category": "Crypto",
+    "readMins": 7,
+    "updated": "2026-12-20"
+  },
+  {
+    "slug": "kraken-august-delisting-liquidation-extension",
+    "title": "Kraken extends liquidation window for 21 delisted assets into January",
+    "mono": "KR",
+    "tint": "#6FB7FF",
+    "standfirst": "Kraken says liquidation of remaining balances from its August delisting batch can continue through January 15, 2027.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-19"
+  },
+  {
     "slug": "austria-online-gambling-concessions-2027-bundesrat",
     "title": "Austria’s Bundesrat backs online gambling reform with two key dates for 2027",
     "mono": "AT",
@@ -31,13 +61,13 @@
   },
   {
     "slug": "coinbase-base-transactions-solana-delays-december-18",
-    "title": "Coinbase flags Base transaction errors after resolving Solana delays",
-    "mono": "CB",
+    "title": "Coinbase marks Base transaction errors resolved after separate Solana delays",
+    "mono": "CO",
     "tint": "#6FB7FF",
-    "standfirst": "Coinbase reported possible errors on Base trades and other transactions on December 18, after closing a separate Solana transfer incident.",
+    "standfirst": "Coinbase marked its December 18 Base transaction incident resolved at 8:29 a.m. Eastern.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   {
     "slug": "south-carolina-h3106-gambling-amendment",
@@ -91,13 +121,13 @@
   },
   {
     "slug": "coinbase-december-19-maintenance-transfers",
-    "title": "Coinbase schedules up to four hours of disruption on December 19",
+    "title": "Coinbase restores services after December 19 maintenance",
     "mono": "CO",
     "tint": "#6FB7FF",
-    "standfirst": "Coinbase says account access should continue during Saturday’s work, but transfers, orders and some rewards could be delayed.",
+    "standfirst": "Coinbase reported services restored at 2:37 p.m. Eastern on December 19, 37 minutes after its estimated finish.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-16"
+    "updated": "2026-12-20"
   },
   {
     "slug": "curacao-register-15-december-2026",
