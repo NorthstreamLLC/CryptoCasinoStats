@@ -2070,19 +2070,20 @@
     "published": "2026-12-21",
     "contentType": "news",
     "key": [
-      "Kraken reported possible delays for TAC deposits on The Open Network at 07:37 UTC on December 21.",
-      "An earlier Kraken notice covered GALA on Ethereum and included withdrawals."
+      "Kraken updated its GALA incident at 21:19 UTC on December 21.",
+      "The TAC notice describes a possible deposit delay. Kraken did not announce a TAC withdrawal suspension in that notice."
     ],
     "body": [
-      "Kraken said it was investigating a funding issue affecting TAC deposits on The Open Network. Its December 21 notice described possible delays and did not announce a TAC withdrawal suspension.",
-      "## The asset and network both matter",
-      "A separate Kraken notice on December 18 covered Gala Games tokens on Ethereum. That update warned that both deposits and withdrawals could be delayed or temporarily unavailable.",
-      "The notices describe specific services at Kraken. Neither establishes a network-wide outage or a shared cause. The timestamps identify when Kraken posted the warnings, leaving the exact start of each issue open."
+      "Kraken has clarified which services customers can still use during its Gala Games funding incident. In a December 21 update, the exchange said GALA trading and other funding methods remained unaffected.",
+      "The exchange first warned on December 18 that GALA deposits and withdrawals on Ethereum could be delayed or temporarily unavailable. Its latest message says it is monitoring the token contract and will update customers when transfers can resume. It gives no restart time.",
+      "## A different issue for TAC",
+      "Kraken also flagged possible delays for TAC deposits on The Open Network on December 21. The status page still listed that investigation on the morning of December 22. That notice addresses incoming transfers only.",
+      "The distinction matters for anyone checking a transaction. A trading screen can remain available while the exchange restricts transfers on a particular network. Neither notice establishes the status of a casino cashier."
     ],
     "sources": [
       {
-        "label": "Kraken TAC notice",
-        "url": "https://status.kraken.com/incidents/6l7xztkfc1yj"
+        "label": "Kraken status board, TAC notice dated December 21",
+        "url": "https://status.kraken.com/"
       },
       {
         "label": "Kraken GALA notice",
@@ -2114,6 +2115,133 @@
       {
         "label": "Participating games",
         "url": "https://stake.com/casino/group/stakes-nice-list"
+      }
+    ]
+  },
+  "california-draftkings-daily-fantasy-lawsuit": {
+    "published": "2026-12-22",
+    "contentType": "news",
+    "key": [
+      "Attorney General Rob Bonta announced the filing on December 21.",
+      "The state alleges unlawful bookmaking and pool selling. The complaint sets out allegations and requests for relief."
+    ],
+    "body": [
+      "California Attorney General Rob Bonta has asked Sacramento County Superior Court to stop DraftKings from running the paid daily fantasy sports contests challenged in a December 21 complaint.",
+      "## How the state describes the entry fee",
+      "Players pay to submit lineups and their results depend on how the selected athletes perform in real games. According to the state, DraftKings retains a share of the money collected. Prosecutors argue that this arrangement amounts to bookmaking and pool selling under California Penal Code section 337a.",
+      "The complaint invokes California’s Unfair Competition Law and names DraftKings Inc., DK Crown Holdings Inc. and DraftKings Holdings Inc.",
+      "## What the court has been asked to decide",
+      "The state seeks a permanent injunction, restitution, the return of profits it alleges were improperly obtained and civil penalties. The complaint requests $2,500 per violation.",
+      "The per-violation figure is a request. The filing itself imposes no fine, orders no shutdown and makes no finding of liability."
+    ],
+    "sources": [
+      {
+        "label": "California Attorney General announcement",
+        "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sues-draftkings-operating-illegal-sports-gambling"
+      },
+      {
+        "label": "Sacramento County complaint, relief requested on pages 12 and 13",
+        "url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-permanent-injunction-civil-penalties-disgorgement-and-other-equitable-relief-1.pdf"
+      }
+    ]
+  },
+  "crypto-casino-vip-transfer": {
+    "published": "2026-12-22",
+    "contentType": "analysis",
+    "data": "vip-transfer",
+    "key": [
+      "18 of the crypto casinos we cover say they'll match a VIP tier you hold elsewhere. Most want screenshots of your tier and wagering history; Dustbit also asks for a $0.01 bet slip from your old account, and Degencity a screen recording.",
+      "Five publish a wager target, usually to be hit within 30 days (Yeet allows 45). Four pay cash for hitting it, and it's worth different amounts: JackpotBet about 1.05% of its target, Yeet 0.6% on most tiers. BetFury's target only keeps your status.",
+      "Some set a high bar to start: Thrill wants at least $1.5 million wagered elsewhere, Winna $1 million, Yeet $250,000; Gamdom wants a first deposit of at least $5,000.",
+      "Read the small print on how bets count. Yeet weights wagers by house edge, so on a 1% edge game a $1 bet counts as $0.25; Cybet counts slots in full but live casino and sports not at all."
+    ],
+    "body": [
+      "If you've climbed a VIP ladder at one crypto casino, starting again from zero somewhere else is a hard sell, so most of the big casinos offer a VIP transfer, sometimes called a status match: show them your tier at another site and they'll place you near the same level. What they ask for in return varies a lot, from nothing stated at all to a wager target of $1 million in 30 days. We read the VIP transfer terms of the 18 casinos we cover that offer one, mostly in September 2026; Degencity's was read on 16 October, Gamdom's on 20 October, Yeet's on 29 October and Goated's on 2 November. Each casino's own wording, with its source, is in the table at the end.",
+      "## Three kinds of deal",
+      "**A status match and nothing stated in return.** Cloudbet reviews your tier, recent wagering and the site you're leaving, usually within five business days, and matches you with a host; any reward is at the host's discretion. Dicey matches you to the rank your previous wagering qualifies for, usually within 24 to 72 hours. Degencity, Dustbit, FortuneJack and Wager.com also match status without publishing a target, MetaWin announces its transfer offers on its X account when one is live, and CoinCasino places you at the equivalent level and adds its 200% welcome bonus up to $30,000 with 50 Super Spins, for new players only.",
+      "**A trial period: keep the tier only if you play.** BetFury raises your rank straight away but you must wager $200,000 within 30 days to keep VIP status for good; miss it and your rank drops to what you actually wagered. Qzino and Razed work the same way in principle, with trial conditions or wager targets they don't put figures on, and Thrill sets an XP target per player that unlocks a reward and the matched tier.",
+      "**A published wager target.** Five casinos put numbers on it, four of them with a cash reward, and these are the easiest to compare.",
+      "## The five with numbers",
+      "**JackpotBet** sets your target at 10% of what you wagered elsewhere, to hit within 30 days, and pays a cash reload of about 1.05% of the target: $105 for a $10,000 target (Gold, from $100,000 wagered elsewhere), $1,050 for $100,000 (Elite), up to $26,250 for $2.5 million (Apex, from $25 million). Matched ranks aren't downgraded afterwards. You're not eligible if you've already wagered $2,500 at JackpotBet or taken another welcome offer, and wagering on a deposit bonus doesn't count.",
+      "**Goated** accepts players from 15 named casinos, including Stake, Roobet, Shuffle and Rainbet, with a higher VIP status there. The 30-day casino-only target depends on the tier you're matched to: $10,000 for Gold 1, $50,000 for Platinum 1, $120,000 for Pearl 1, $250,000 for Sapphire 1, $500,000 for Emerald 1 and $1,000,000 for Diamond 1. The cash bonus is wager × the game's house edge × 0.375, so on games with a 4% edge the $10,000 Gold target pays $150. Your existing Goated wagering must be under 10% of the target, and it's one transfer per person.",
+      "**Yeet** needs an active VIP status elsewhere with at least $250,000 of historical wagering and a $100 deposit. You pick one casino-only target to hit within 45 days: $250,000 for $1,500, $500,000 for $3,000, $1,000,000 for $8,000, and so on up to $25,000,000 for $150,000. That's 0.6% of the target on every tier except $1,000,000, which pays 0.8%. Wagers count at the bet amount × (house edge ÷ 0.04), so a 4% edge game counts in full but a 1% edge game counts a quarter: on those, the $250,000 target would take $1,000,000 of real betting.",
+      "**Cybet** matches you up to Plat 43 within 24 to 72 hours and adds 25% Mission Lossback and 40% Mission Insurance Protection, then gives you a 30-day VIP Mission: 100,000 XP pays $600, 300,000 XP $1,400, 500,000 XP $2,000 and 1,000,000 XP $3,000, up to $7,000 in total. Slots count 100% towards XP, Cybet Originals 25%, and live casino, game shows and sports nothing. Missing the mission costs you the cash but not the matched status.",
+      "**BetFury**'s $200,000-in-30-days target is to keep your status rather than to earn a cash prize; it adds daily VIP Lounge bonuses for the first seven days and lets you ask for personal bonuses on day 7 and at $75,000 and $150,000 wagered. Level-up bonuses and the VIP welcome bonus aren't available to transfer players.",
+      "## Who can apply",
+      "Most casinos will look at any VIP tier, but a few set a bar. **Thrill** wants at least $1.5 million wagered at another site, and isn't open once your Thrill account has 25,000 XP. **Winna** wants at least $1 million wagered elsewhere, a $100 deposit and a verification bet from your old account, and gives 30 days of VIP perks with a host. **Yeet** wants $250,000 of history. **Gamdom** wants a first deposit of at least $5,000 before the matched tier goes live, for new customers only; its programme page showed an end date of 1 January 2027 when we read it, so check it's still running. **BetFury** accepts screenshots of your status or a deposit proving a non-hot wallet holding at least $5,000.",
+      "## What proof they ask for",
+      "Screenshots of your tier and wagering history are standard, usually sent through live chat or support. Some ask for more: **Degencity** a screen recording showing your tier, total wagered and account email; **Dustbit** your VIP screenshot, the wallet address you used, and the bet slip link for a $0.01 bet on an Originals game at the old casino, to prove the account is yours; **Winna** a verification bet from the old account; **Cybet** an application through its Telegram bot. Reviews take anything from up to 48 hours (Degencity) or 24 to 72 hours (Dicey, Cybet) to about five business days (Cloudbet).",
+      "## Before you apply",
+      "**Work out the target in real bets.** A target counted with house-edge weighting (Yeet) or with game contributions (Cybet) can mean far more betting than the headline figure, depending on what you play.",
+      "**Check you're still eligible.** JackpotBet, Goated and Thrill all shut the door once you've played a certain amount at their casino, so apply before you start.",
+      "**Compare the reward with the betting it takes.** At 0.6% to about 1% of the target, the cash rewards are small next to the wagering they require, and they don't change the house edge on what you play. A VIP transfer is worth taking if you'd play that much anyway; it isn't a reason to bet more.",
+      "These terms were read between September and early November 2026, and casinos change them without notice. The casino's own page is what applies when you apply."
+    ],
+    "sources": [
+      {
+        "label": "Goated: VIP transfer terms",
+        "url": "https://www.goated.com/help/article/9671083-vip-transfer"
+      },
+      {
+        "label": "JackpotBet: VIP transfer terms",
+        "url": "https://help.jackpot.bet/en/articles/8487624-vip-transfer-program-up-to-25-000-bonus"
+      },
+      {
+        "label": "Yeet: VIP transfer terms",
+        "url": "https://help.yeet.com/en/articles/14837668-yeet-vip-tier-match-bonus-terms-and-conditions"
+      },
+      {
+        "label": "Cybet: VIP transfer terms",
+        "url": "https://cybet.com/promotions/details/VIP"
+      },
+      {
+        "label": "BetFury: VIP transfer terms",
+        "url": "https://docs.betfury.com/betfury/betfury-vip-club/vip-transfer-program"
+      },
+      {
+        "label": "Gamdom: VIP transfer terms",
+        "url": "https://gamdom.com/promotions/gamdom-vip-transfer-program"
+      },
+      {
+        "label": "Thrill: VIP transfer terms",
+        "url": "https://intercom.help/thrill/en/articles/12305579-vip-transfer-program"
+      },
+      {
+        "label": "Winna: VIP transfer terms",
+        "url": "https://help.winna.com/en/articles/10436059-winna-casino-vip-transfer-overview"
+      },
+      {
+        "label": "Cloudbet: VIP transfer terms",
+        "url": "https://www.cloudbet.com/en/support/articles/502444-does-cloudbet-offer-a-vip-transfer-program"
+      },
+      {
+        "label": "Dustbit: VIP transfer terms",
+        "url": "https://help.dustbit.com/en/articles/14668073-what-is-vip-transfer"
+      },
+      {
+        "label": "Dicey: VIP transfer terms",
+        "url": "https://help.dicey.com/en/articles/13740658-how-vip-transfer-works-and-what-it-means-for-you"
+      },
+      {
+        "label": "CoinCasino: VIP transfer terms",
+        "url": "https://www.coincasino.com/en/promotions"
+      }
+    ],
+    "next": [
+      {
+        "href": "/rakeback-casinos",
+        "label": "Rakeback casinos",
+        "hint": "Who pays rakeback, at what rate, and from which tier."
+      },
+      {
+        "href": "/vip-calculator",
+        "label": "VIP calculator",
+        "hint": "What a VIP ladder pays back on the amount you actually wager."
+      },
+      {
+        "href": "/guides/reading-wagering-requirements",
+        "label": "Reading wagering requirements",
+        "hint": "How targets, game weighting and max bets change what an offer is worth."
       }
     ]
   }

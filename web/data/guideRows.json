@@ -1,5 +1,25 @@
 [
   {
+    "slug": "crypto-casino-vip-transfer",
+    "title": "VIP transfer at crypto casinos: who matches your level, what proof they want, and the wager targets attached",
+    "mono": "VIP",
+    "tint": "#FFC531",
+    "standfirst": "Most big crypto casinos will match a VIP tier you hold somewhere else, but the deals differ a lot: some just move you up, some set a 30-day wager target with a cash reward, and a few want $1 million of wagering history before they'll talk. We compared 18 casinos' own terms.",
+    "category": "Bonuses",
+    "readMins": 7,
+    "updated": "2026-12-22"
+  },
+  {
+    "slug": "california-draftkings-daily-fantasy-lawsuit",
+    "title": "California sues DraftKings over paid daily fantasy contests",
+    "mono": "CA",
+    "tint": "#6FB7FF",
+    "standfirst": "California is asking a Sacramento court to halt paid daily fantasy contests run by DraftKings in the state. The complaint also seeks financial relief.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-22"
+  },
+  {
     "slug": "stake-nice-list-december-2026-terms",
     "title": "Stake’s Nice List sets a $500 cap and requires all five games",
     "mono": "ST",
@@ -11,13 +31,13 @@
   },
   {
     "slug": "kraken-tac-ton-deposit-delays",
-    "title": "Kraken flags possible TAC deposit delays on The Open Network",
+    "title": "Kraken clarifies GALA trading status as TAC deposit delays remain under investigation",
     "mono": "KR",
     "tint": "#6FB7FF",
-    "standfirst": "Kraken reported possible delays for TAC deposits on The Open Network at 07:37 UTC on December 21.",
+    "standfirst": "Kraken says GALA trading remains available while it monitors Ethereum transfers. Its separate TAC notice concerns deposits on The Open Network.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "slug": "goated-dana-white-1-million-race",
