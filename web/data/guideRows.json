@@ -1,5 +1,35 @@
 [
   {
+    "slug": "kraken-pix-spei-argentina-bank-transfers",
+    "title": "Kraken reports deposit and withdrawal problems in Brazil, Mexico and Argentina",
+    "mono": "KR",
+    "tint": "#6FB7FF",
+    "standfirst": "Kraken says customers using Pix, SPEI and Argentine domestic bank transfers may also have trouble loading exchange rates.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-23"
+  },
+  {
+    "slug": "crypto-casino-christmas-new-year-promotions-2026",
+    "title": "Christmas and New Year crypto casino promotions 2026: every campaign running now",
+    "mono": "XM",
+    "tint": "#E8475F",
+    "standfirst": "Races, raffles, advent calendars and cash drops at the crypto casinos we cover, each read on the casino's own promotion page and listed soonest-ending first. The list updates as campaigns end and new ones are added.",
+    "category": "Bonuses",
+    "readMins": 4,
+    "updated": "2026-12-23"
+  },
+  {
+    "slug": "crypto-casino-referral-programs",
+    "title": "Crypto casino referral programmes compared: what you earn per $1,000 your friends bet",
+    "mono": "REF",
+    "tint": "#A07CC7",
+    "standfirst": "Most crypto casinos let any player share a referral code and earn a cut of what friends bet. The headline percentages aren't comparable, because each casino applies them differently. We put 24 casinos' own formulas on the same footing.",
+    "category": "Bonuses",
+    "readMins": 6,
+    "updated": "2026-12-23"
+  },
+  {
     "slug": "crypto-casino-cashback-and-reloads",
     "title": "Cashback and reloads at crypto casinos: who publishes a rate, how often it pays, and the conditions that cut it",
     "mono": "CB",

@@ -2658,5 +2658,215 @@
         "hint": "Who matches your VIP tier, and the wager targets attached."
       }
     ]
+  },
+  "crypto-casino-referral-programs": {
+    "published": "2026-12-23",
+    "contentType": "analysis",
+    "data": "referrals",
+    "key": [
+      "A \"10% commission\" can pay $2 or $4 on the same $1,000 of a friend's slot play. Stake, Shock and Yeet take their percentage of half the house edge; Thrill, Duelbits and Housebets take 10% of the whole edge.",
+      "On $1,000 wagered on a slot with a 4% house edge, the casinos' own formulas pay the referrer from $2 (Stake, Shock) to $4 (Thrill, Duelbits, Housebets) and up to $18 at Wager.com's top tier. MetaWin pays a flat 0.5% of volume, $5, whatever the game's edge.",
+      "A few pay a fixed amount instead: mBit 75 USDT for each friend who deposits $30 or more (with 40x wagering on it), Qzino a $2,000 reward plus $500 for the friend, both locked until the friend meets wagering.",
+      "Watch the deadlines: at Duelbits, Roobet and Thrill the referral code has to be added within 24 hours of the friend signing up and can't be changed later."
+    ],
+    "body": [
+      "Almost every big crypto casino runs a referral or \"affiliate\" programme open to ordinary players: you get a code or link, a friend signs up with it, and you earn a share of what they bet, usually for as long as they play. We read the referral terms of the 24 casinos we cover that publish them, on 18 and 19 September 2026, with Cloudbet re-read on 20 October and Duel on 16 October. Each casino's own wording is in the cards at the end. (We earn commission from some of these casinos ourselves, through their partner programmes, which pay on separate terms; this guide covers only the programmes open to every player.)",
+      "## Why the percentages don't compare",
+      "A referral commission is almost always a percentage of the casino's expected profit on your friend's bets, the house edge, not of the bets themselves. But casinos apply it in two different ways. **Stake, Shock, Yeet, Shuffle and Goated** first halve the house edge: Stake's formula is house edge × amount wagered ÷ 2 × commission rate. **Thrill, Duelbits, Housebets, Roobet, Gamba, 500 Casino and Wager.com** apply their percentage to the whole house edge. So the same \"10%\" pays twice as much at Thrill as at Stake.",
+      "## Per $1,000 of a friend's slot play",
+      "To put them side by side, here's what each casino's own formula pays the referrer when a friend wagers $1,000 on a slot with a 4% house edge (a 96% RTP game). This is our arithmetic on their published rates.",
+      "**$2:** Stake (standard 10% of half the edge) and Shock (10% of half the edge). **$2 to $4:** Roobet, which starts at 5% of the edge and rises 1% per tier to 10% as you refer more players. **$2.80:** Yeet, for direct referrals (14% of half the edge), with smaller cuts from three further generations of referrals: 6%, 4% and 2%. **$4:** Thrill, Duelbits and Housebets (10% of the edge). **$4 to $10:** Gamba, whose rate rises from 10% to 25% with your referrals' 30-day wagering, and up to 40% on request for influencers. **$4 to $12:** 500 Casino, from 10% to 30% as more users join your code. **$5:** MetaWin, which pays 0.5% of qualifying wagering itself, not of the edge, so the game's edge doesn't change it; only MetaWin Originals and slots at 98% RTP or lower count. **$8:** Flush, for your top five direct referrals at 20%, with 10% and 5% on two further tiers. **$2 to $18:** Wager.com, from 5% with one active referral to 45% with 150.",
+      "**Duel** reports paying far more, 70% of the house edge on slots and live games (after deducting leaderboard prizes), which would be $28, but it describes its system as an early version with manual payouts and no committed rates, so treat that as recent practice rather than a promise.",
+      "On low-edge games the edge-based programmes pay much less. On $1,000 of 1% edge Originals, Stake's formula pays 50 cents; MetaWin's flat 0.5% would still pay $5 if the game qualifies.",
+      "## Fixed rewards instead of, or as well as, commission",
+      "**mBit** pays 75 USDT each time a friend signs up with your link and makes a first deposit of at least $30, with no limit on referrals, but the reward carries 40x wagering. **Qzino** offers a $2,000 referral reward and $500 for the friend, both locked until the friend meets wagering requirements, plus commission of up to 30%. **BC.Game** and **Solcasino** pay up to $1,000 per referral in steps as the friend climbs their VIP levels, on top of commission, and **Cloudbet** pays cash rewards as referrals level up, on top of 2.5% rakeback on every eligible bet they place.",
+      "## Where the rate isn't stated",
+      "Some casinos publish the formula but not the rate. **Shuffle**'s is wagered amount × edge × affiliate rate ÷ 2, and **Goated**'s (house edge × amount wagered ÷ 2) × commission rate, which rises at Platinum; neither puts a figure on the rate. **BC.Game** applies a commission rate to 1% of wagers, weighted 28% for its own Originals, 60% for third-party slots and live casino and 100% for sports. **Gamdom** and **Winna** pay a share based on the game's house edge without a published percentage, and **Cybet** says up to 25%. **JackpotBet** calls its rate about 10%, worked out as raked amount × 40% × 10%.",
+      "## The rules that trip people up",
+      "**The 24-hour window.** At Duelbits, Roobet and Thrill your friend's account must have your code added within 24 hours of signing up (at Thrill, also before their first deposit or bet), and it can't be changed afterwards.",
+      "**Minimums before you earn.** Roobet's earnings unlock only once 10 referred players have deposited and you've earned more than $5. Duelbits starts counting after the friend has wagered 2 Bits ($2). Wager.com counts a referral as active only after a first deposit of at least €20, and you drop a tier after two months below its requirement. Gamdom needs the referrer to have deposited.",
+      "**No self-referral.** Every programme that mentions it bans referring your own second account, and Flush also excludes bonus bets.",
+      "## Worth it?",
+      "For most players, a referral code is pocket money: at $2 to $4 per $1,000 of a friend's slot play, a friend betting $10,000 a month earns you $20 to $40. The bigger figures need many active referrals or high-volume players. It's never a reason to push someone into gambling, and it doesn't change the odds for either of you. These terms were read in September and October 2026 and change without notice; the casino's own terms when you share the code are what apply."
+    ],
+    "sources": [
+      {
+        "label": "500 Casino: referral programme, read 19 September 2026",
+        "url": "https://help.500.casino/en/articles/5925173-how-does-the-affiliate-referrals-system-work"
+      },
+      {
+        "label": "BC.Game: referral programme, read 18 September 2026",
+        "url": "https://help.bc.support/en/articles/7831323-referral-system-my-casino"
+      },
+      {
+        "label": "Cloudbet: referral programme, read 20 October 2026",
+        "url": "https://www.cloudbet.com/en/support/articles/103138-how-to-share-your-referral-link-and-track-your-referrals"
+      },
+      {
+        "label": "Cybet: referral programme, read 19 September 2026",
+        "url": "https://guidebook.cybet.com/referral-bonus/"
+      },
+      {
+        "label": "Duel: referral programme, read 16 October 2026",
+        "url": "https://duel.com/wtf-duel"
+      },
+      {
+        "label": "Duel: referral programme, read 19 September 2026",
+        "url": "https://duel.com/referral-faq"
+      },
+      {
+        "label": "Duelbits: referral programme, read 19 September 2026",
+        "url": "https://help.duelbits.com/en/articles/5351626-affiliates-explained"
+      },
+      {
+        "label": "Flush: referral programme, read 19 September 2026",
+        "url": "https://flush.com/faq/bonuses/"
+      },
+      {
+        "label": "Gamba: referral programme, read 19 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271581-how-is-commission-earned"
+      },
+      {
+        "label": "Gamdom: referral programme, read 18 September 2026",
+        "url": "https://help.gamdom.com/en/articles/9717630-affiliate-program-everything-you-need-to-know"
+      },
+      {
+        "label": "Goated: referral programme, read 19 September 2026",
+        "url": "https://www.goated.com/help/article/9379067-affiliate-program"
+      },
+      {
+        "label": "Housebets: referral programme, read 19 September 2026",
+        "url": "https://help.housebets.com/en/articles/822198-how-does-the-housebets-affiliate-program-work"
+      },
+      {
+        "label": "JackpotBet: referral programme, read 19 September 2026",
+        "url": "https://help.jackpot.bet/en/articles/9039026-jackpot-affiliate-program"
+      },
+      {
+        "label": "mBit: referral programme, read 19 September 2026",
+        "url": "https://help.mbitcasino.io/en/articles/8423842-refer-a-friend"
+      },
+      {
+        "label": "MetaWin: referral programme, read 19 September 2026",
+        "url": "https://metawin.com/faq/"
+      },
+      {
+        "label": "Qzino: referral programme, read 19 September 2026",
+        "url": "https://qzino.ai/referral-and-earn"
+      },
+      {
+        "label": "Roobet: referral programme, read 18 September 2026",
+        "url": "https://help.roobet.com/en/articles/5017835-referrals-explained"
+      },
+      {
+        "label": "Shock: referral programme, read 19 September 2026",
+        "url": "https://help.shock.com/en/articles/10070304-how-to-refer-friends-and-earn-rewards"
+      },
+      {
+        "label": "Shuffle: referral programme, read 18 September 2026",
+        "url": "https://help.shuffle.com/en/articles/6969004-shuffle-affiliate-program"
+      },
+      {
+        "label": "Solcasino: referral programme, read 19 September 2026",
+        "url": "https://docs.solcasino.io/referral-and-partnerships/referral-commission"
+      },
+      {
+        "label": "Stake: referral programme, read 18 September 2026",
+        "url": "https://help.stake.com/en/articles/9995651-how-to-get-an-affiliate-commission-with-stake"
+      },
+      {
+        "label": "Thrill: referral programme, read 19 September 2026",
+        "url": "https://intercom.help/thrill/en/articles/11736577-refer-a-friend-and-earn-as-they-play"
+      },
+      {
+        "label": "Wager.com: referral programme, read 19 September 2026",
+        "url": "https://wager.com/promotions/refer-a-friend/"
+      },
+      {
+        "label": "Winna: referral programme, read 18 September 2026",
+        "url": "https://help.winna.com/en/articles/10436117-the-winna-affiliate-program"
+      },
+      {
+        "label": "Yeet: referral programme, read 19 September 2026",
+        "url": "https://help.yeet.com/en/articles/12052326-affiliate-program"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-casino-vip-transfer",
+        "label": "VIP transfer compared",
+        "hint": "Who matches your VIP tier, and the wager targets attached."
+      },
+      {
+        "href": "/guides/crypto-casino-cashback-and-reloads",
+        "label": "Cashback and reloads",
+        "hint": "Who publishes a cashback rate, and the conditions that cut it."
+      },
+      {
+        "href": "/rakeback-casinos",
+        "label": "Rakeback casinos",
+        "hint": "A share of every bet back, win or lose, compared."
+      }
+    ]
+  },
+  "crypto-casino-christmas-new-year-promotions-2026": {
+    "published": "2026-12-23",
+    "data": "promotions-roundup",
+    "key": [
+      "Every campaign below was read on the casino's own promotion page and its terms; none comes from a third-party site.",
+      "Many are network promotions run by a game studio, such as Pragmatic Play's Holiday Prize Express, BGaming's Million Drops or Evolution's Winter Cash Drops: the prize pool is shared across every casino running them, not one casino's alone.",
+      "Where a casino states two different end times, we use the earlier one, so a card never outlives the campaign.",
+      "Prizes, minimum bets and eligible games differ for each; open the casino's card for the full conditions before you play for one."
+    ],
+    "body": [
+      "December is the busiest month of the year for casino promotions, and most crypto casinos run several at once: wagering races, raffles that turn bets into tickets, advent calendars with a new offer each day, and random cash drops on a studio's games. This page lists every one we've read and checked at the casinos we cover, with when it ends and what it pays. It's rebuilt with the site, at least daily, so a campaign drops off once it's over and new ones appear as we add them.",
+      "## How to read the list",
+      "**Races and tournaments** rank players by how much they wager, their single biggest multiplier, or a points score, depending on the terms. Wagering races reward volume; multiplier races can be won with a small stake and one big hit.",
+      "**Raffles and drops** are random: each qualifying bet earns a ticket or a chance at a drop, so more betting means more chances, not a better chance per bet.",
+      "**Network promotions** are run by a game studio across many casinos, so the headline pool is shared with players everywhere. They're still real prizes, but the size of the pool says little about your odds.",
+      "Each casino's card on its review page lists every condition we read, including what its terms don't say: the countries that can take part, minimum stakes, wagering on prizes. Check those before you opt in.",
+      "These are promotions, not a reason to bet more than you planned. Set a budget for the holidays and stick to it."
+    ],
+    "sources": [],
+    "next": [
+      {
+        "href": "/guides/crypto-casino-bonus-small-print",
+        "label": "Bonus small print compared",
+        "hint": "What 40x really means, max bets, cashout caps and time limits."
+      },
+      {
+        "href": "/races",
+        "label": "Casino races",
+        "hint": "The standing weekly and monthly races at each casino."
+      },
+      {
+        "href": "/promo-codes",
+        "label": "Promo codes",
+        "hint": "Our codes and what each one gets you."
+      }
+    ]
+  },
+  "kraken-pix-spei-argentina-bank-transfers": {
+    "published": "2026-12-23",
+    "contentType": "news",
+    "key": [
+      "Kraken posted the investigation at 11:39 UTC on December 23.",
+      "The notice covers incoming and outgoing payments in Brazilian reais, Mexican pesos and Argentine pesos through specific local payment methods."
+    ],
+    "body": [
+      "Kraken reported on December 23 that customers were unable to deposit or withdraw funds through three local payment methods in Latin America. The exchange also warned that exchange rates might fail to load when customers tried to use those methods.",
+      "## Which transfers are affected?",
+      "The Brazilian real issue concerns Pix. In Mexico, the notice covers peso transfers through SPEI. For Argentine pesos, Kraken identified domestic bank transfers.",
+      "Kraken posted its investigation at 11:39 UTC. That timestamp marks the public notice. The exchange gave no start time for the disruption or estimate for restoring service in that update.",
+      "## What the notice covers",
+      "A failed rate display and a blocked bank transfer can both fall within the scope of this incident. Kraken did not announce a change to exchange fees or report a network-wide failure of Pix or SPEI.",
+      "The notice concerns cash moving into and out of Kraken. It does not establish a suspension of cryptocurrency withdrawals, trading or casino payments."
+    ],
+    "sources": [
+      {
+        "label": "Kraken status board, BRL, MXN and ARS investigation at 11:39 UTC",
+        "url": "https://status.kraken.com/"
+      }
+    ]
   }
 }
