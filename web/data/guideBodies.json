@@ -2244,5 +2244,419 @@
         "hint": "How targets, game weighting and max bets change what an offer is worth."
       }
     ]
+  },
+  "crypto-casino-bonus-small-print": {
+    "published": "2026-12-22",
+    "contentType": "analysis",
+    "data": "bonus-terms",
+    "key": [
+      "The same multiple can mean very different betting. On a $100 deposit with a $100 bonus, 40x the bonus alone is $4,000 of bets; Rainbet's 40x on deposit plus bonus is $8,000; Betplay's and CoinCasino's 60x on the deposit is $6,000.",
+      "Many casinos now count each bet by the game's house edge against 4%: a 4% edge game counts in full, a 1% edge game counts a quarter. Shuffle, Shock, Degen and Yeet work this way, and JackpotBet shows a $5 bet on 1% edge Plinko counting about $1.43.",
+      "Maximum bets while wagering run from 1% of your deposit at Rainbet ($1 on a $100 deposit) through $5 (BitStarz, Flush) and $10 (Shuffle, Yeet, Degen, Shock, BetFury, FortuneJack) up to 300 USDT at Sportsbet.io.",
+      "Cashout caps decide the top end: FortuneJack caps winnings at 5x the bonus, CoinCasino at 10x, Razed at $3,000; Yeet says its first-deposit bonus has no maximum cashout."
+    ],
+    "body": [
+      "A bonus headline gives you two numbers, the match and the multiple, and leaves out most of what decides what the offer is worth. We read the bonus terms of 39 crypto casinos we cover, almost all on 15 and 16 September 2026; Rainbet, Yeet, Degen, BetFury and Shuffle were re-read on 29 October. This guide compares four things in the small print. Every casino's own wording, with its source and date, is in the cards at the end.",
+      "## 1. What the multiple applies to",
+      "This is the biggest difference and the easiest to miss. There are three versions in use, and on a $100 deposit with a $100 bonus they work out like this:",
+      "**The bonus only.** mBit and Wager.com set 40x the bonus, so $4,000 of bets; 1win 30x and Bitcasino.io 30x, so $3,000. 7Bit's welcome bonuses are 35x the bonus, though its bonuses page says most others need 40x to 45x.",
+      "**The deposit plus the bonus.** Degen's 30x comes to $6,000, Yeet's 35x to $7,000 and Rainbet's 40x to $8,000, each by the casino's own example. Flush, Shock and JackpotBet also count deposit plus bonus, at 30x to 35x, and Razed puts both into one bonus balance wagered 40x.",
+      "**The deposit only.** Betplay asks for 60x the deposit, and CoinCasino 60x the deposit too, releasing the bonus in 10% instalments as you go. Both come to $6,000 on a $100 deposit.",
+      "A few don't say. BitStarz's 40x and BetFury's 40x don't state whether they apply to the bonus or to deposit plus bonus, and Sportsbet.io's 25x and 40x don't say whether the deposit is included. Ask support before you rely on the lower reading.",
+      "## 2. How each bet counts",
+      "**Fixed rates by game type** are the older model: slots count 100% and everything else less. Bitcasino.io and Sportsbet.io count live game shows at 20% and live dealer and table games at 10%; Flush counts live and table games at 10% and its Originals at 5%; CoinCasino counts live game shows at 50%, roulette at 5% and dice and arcade games at nothing. At 7Bit everything except video slots counts 5% and live casino nothing, and mBit counts table games and live blackjack, roulette and baccarat at 0%.",
+      "**Weighting by house edge** is now common at the newer crypto casinos. Shuffle, Shock, Degen and Yeet count each bet as the amount × (the game's house edge ÷ 4%). A slot with a 4% edge counts in full, a 2% edge game counts half and a 1% edge game a quarter. JackpotBet does the same against its own rollover rate and gives the example of a $5 bet on 1% edge Plinko counting about $1.43, and Gamba and BC.Game also count bets by house edge without publishing the formula.",
+      "**Some penalise high RTP directly.** Rainbet turns off games above 97.4% RTP while its promotion is active. Gamdom counts lower-RTP games more and higher-RTP ones less, and lists Originals, many live baccarat and roulette tables and games like Aviator and Limbo as not counting. 500 Casino counts games at 96% RTP or lower 1:1 but a 99.6% RTP game 1:10.",
+      "The effect is the same either way: the cheapest games to play are the ones that count least. If a bonus is weighted by house edge, $8,000 of wagering on 1% edge games means $32,000 of actual bets.",
+      "## 3. The maximum bet",
+      "Most casinos cap each bet while a bonus is being wagered, and going over can void the bonus or, at some casinos, simply not count. **Rainbet** sets 1% of the deposit, so $1 a bet on a $100 deposit. **JackpotBet** sets 5% of deposit plus bonus, with a $5 floor. **BitStarz** caps at 5 EUR, USD or USDT (or 0.00006 BTC), including double-ups and bonus buys, and **Flush** counts only bets of $5 or less towards wagering. **Shuffle, Yeet, Degen, Shock, BetFury and FortuneJack** use $10. **CoinCasino** allows $20, **Razed** $50 ($20 while wagering free-spin winnings), **500 Casino** $100 on bonus balance and **Sportsbet.io** 300 USDT, the maximum bonus amount. mBit sets 0.003 BTC or 28 USDT, and going over forfeits the bonus and its winnings.",
+      "Two casinos contradict themselves here. Vave's welcome terms say there's no maximum bet while wagering it, but its general bonus terms set 5 USDT; Betplay says a max bet applies and only shows the figure in the offer itself.",
+      "## 4. The cap on what you can cash out",
+      "Caps are where a bonus's top end disappears. **1win**'s first-deposit bonus card lists a maximum withdrawal of x1. **FortuneJack** caps winnings from a wagering bonus at 5x the bonus, and **CoinCasino** at 10x. **Razed** lets you withdraw $3,000 from the bonus once wagering is done. **Sportsbet.io** caps at 10x the maximum bonus, 3,000 USDT. **Vave** caps winnings from deposit, cashback, VIP and tournament bonuses at 10,000 USDT, and from no-deposit bonuses and free spins at 50 USDT.",
+      "At the other end, **Yeet** says there's no maximum win or cashout on its first-deposit bonus, and **Betplay**, **Rainbet** (for its 40x first-deposit bonus), **7Bit**, **mBit** and **BetFury** state no cap on the deposit bonus itself. Free-spin winnings are usually capped even where the bonus isn't: $550 across BetFury's pack, 1.3 mBTC at 7Bit, 50 USDT at mBit, 100 EUR/USD/USDT on BitStarz's no-deposit spins.",
+      "## Time limits",
+      "How long you get ranges from a day to no limit at all. **mBit** gives deposit bonuses and free spins 1 day unless a promotion says otherwise. **Bitcasino.io, Razed and Sportsbet.io** give 7 days, as do BitStarz's welcome bonuses. **7Bit, BetFury and CoinCasino** give 14 days. **Flush, Vave, Whale.io, Shuffle, JackpotBet and Betplay** give 30, and **Yeet** 90. **Degen** sets no time limit on its rollover, and **Shock** says its bonus amounts don't expire.",
+      "## Reading an offer in a minute",
+      "**Turn the multiple into dollars.** Multiply it by what it applies to: the bonus, deposit plus bonus, or the deposit.",
+      "**Check how your games count.** If you play live tables or low-edge Originals, a bonus with fixed slot-only rates or house-edge weighting may barely move.",
+      "**Find the max bet and the cap.** A low max bet stretches the wagering over many more bets, and a low cashout cap limits what a good run can pay.",
+      "**Check the clock.** 7 days for $8,000 of betting is a lot more pressure than 90 days for $7,000.",
+      "The terms here were read in September and October 2026, and casinos change them without notice; the terms shown when you claim are what apply. A bonus is only worth taking if you'd play that much anyway. Wagering requirements are a reason to bet more, not a reason to expect to win."
+    ],
+    "sources": [
+      {
+        "label": "1win: bonus terms, read 16 September 2026",
+        "url": "https://1win.com/bonuses"
+      },
+      {
+        "label": "500 Casino: bonus terms, read 15 September 2026",
+        "url": "https://help.500.casino/en/articles/9239792-how-does-the-new-welcome-package-work"
+      },
+      {
+        "label": "7Bit: bonus terms, read 16 September 2026",
+        "url": "https://7bitcasino.com/bonus-terms"
+      },
+      {
+        "label": "BetFury: bonus terms, read 29 October 2026",
+        "url": "https://docs.betfury.com/betfury/bonus-system/welcome-pack-terms-and-conditions.md"
+      },
+      {
+        "label": "Betplay: bonus terms, read 16 September 2026",
+        "url": "https://betplay.io/en/info/promotions"
+      },
+      {
+        "label": "Bitcasino.io: bonus terms, read 15 September 2026",
+        "url": "https://bitcasino.io/promotions/2025-05-22-bitcasino-welcome-row"
+      },
+      {
+        "label": "BitStarz: bonus terms, read 16 September 2026",
+        "url": "https://bitstarz.com/bonus-terms-and-conditions"
+      },
+      {
+        "label": "Cloudbet: bonus terms, read 16 October 2026",
+        "url": "https://www.cloudbet.com/en/promotions/general/welcome-package"
+      },
+      {
+        "label": "CoinCasino: bonus terms, read 16 September 2026",
+        "url": "https://www.coincasino.com/"
+      },
+      {
+        "label": "Degen: bonus terms, read 29 October 2026",
+        "url": "https://help.degen.com/en/articles/15558569-unlock-up-to-1-500-on-your-first-deposit"
+      },
+      {
+        "label": "Degencity: bonus terms, read 16 September 2026",
+        "url": "https://degencity.com/promotions"
+      },
+      {
+        "label": "Dicey: bonus terms, read 16 September 2026",
+        "url": "https://help.dicey.com/en/articles/16182871-how-does-the-sports-welcome-bonus-work"
+      },
+      {
+        "label": "Flush: bonus terms, read 16 September 2026",
+        "url": "https://flush.com/faq/bonuses/"
+      },
+      {
+        "label": "FortuneJack: bonus terms, read 15 September 2026",
+        "url": "https://fortunejack.com/promotions/welcome-bonus"
+      },
+      {
+        "label": "Gamba: bonus terms, read 16 September 2026",
+        "url": "https://help.gamba.com/en/articles/14075964-deposit-bonuses-on-gamba"
+      },
+      {
+        "label": "Gamdom: bonus terms, read 16 September 2026",
+        "url": "https://help.gamdom.com/en/articles/16108950-deposit-bonus-guide"
+      },
+      {
+        "label": "Housebets: bonus terms, read 16 October 2026",
+        "url": "https://help.housebets.com/en/articles/822162-do-bonuses-have-wagering-requirements-or-an-expiry"
+      },
+      {
+        "label": "JackpotBet: bonus terms, read 16 September 2026",
+        "url": "https://help.jackpot.bet/en/articles/9607235-deposit-bonuses-terms-conditions"
+      },
+      {
+        "label": "mBit: bonus terms, read 16 September 2026",
+        "url": "https://www.mbitcasino.io/terms/bonus-terms"
+      },
+      {
+        "label": "Rainbet: bonus terms, read 29 October 2026",
+        "url": "https://help.rainbet.com/en/articles/15268657-first-deposit-promotion"
+      },
+      {
+        "label": "Razed: bonus terms, read 16 September 2026",
+        "url": "https://www.razed.com/promotions/"
+      },
+      {
+        "label": "Rollbit: bonus terms, read 15 September 2026",
+        "url": "https://help.rollbit.com/"
+      },
+      {
+        "label": "Roobet: bonus terms, read 29 October 2026",
+        "url": "https://help.roobet.com/en/articles/13239839-wagering-requirements"
+      },
+      {
+        "label": "Shock: bonus terms, read 16 September 2026",
+        "url": "https://www.shock.com/policies/bonus-terms"
+      },
+      {
+        "label": "Shuffle: bonus terms, read 29 October 2026",
+        "url": "https://shuffle.com/info/deposit-bonus-tcs"
+      },
+      {
+        "label": "Solcasino: bonus terms, read 16 October 2026",
+        "url": "https://docs.solcasino.io/calendar-bonuses-and-rewards/360-deposit-bonus"
+      },
+      {
+        "label": "Spartans: bonus terms, read 16 October 2026",
+        "url": "https://spartans.com/promotions"
+      },
+      {
+        "label": "Sportsbet.io: bonus terms, read 16 September 2026",
+        "url": "https://sportsbet.io/promotions/2025-04-welcome-champion"
+      },
+      {
+        "label": "Stake: bonus terms, read 29 October 2026",
+        "url": "https://help.stake.com/en/articles/9946687-do-i-have-to-wager-my-weekly-bonus"
+      },
+      {
+        "label": "Vave: bonus terms, read 16 September 2026",
+        "url": "https://vave.com/information/bonus-terms"
+      },
+      {
+        "label": "Wager.com: bonus terms, read 16 September 2026",
+        "url": "https://wager.com/"
+      },
+      {
+        "label": "Whale.io: bonus terms, read 15 September 2026",
+        "url": "https://whale.io/terms-and-conditions"
+      },
+      {
+        "label": "Yeet: bonus terms, read 29 October 2026",
+        "url": "https://help.yeet.com/en/articles/13464278-deposit-bonus-faqs"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/reading-wagering-requirements",
+        "label": "Reading wagering requirements",
+        "hint": "The basics of rollovers, game weighting and expiry."
+      },
+      {
+        "href": "/lowest-wagering",
+        "label": "Lowest wagering bonuses",
+        "hint": "The offers with the smallest rollover, from each casino's own terms."
+      },
+      {
+        "href": "/guides/crypto-casino-vip-transfer",
+        "label": "VIP transfer compared",
+        "hint": "Who matches your VIP tier, and the wager targets attached."
+      }
+    ]
+  },
+  "crypto-casino-cashback-and-reloads": {
+    "published": "2026-12-22",
+    "contentType": "analysis",
+    "data": "cashback",
+    "key": [
+      "Only some casinos publish a cashback rate. Whale.io pays daily cashback on the previous day's net loss from 1% at Bronze 1 up to 25% at its top level, as cash with 1x wagering; mBit pays 2% to 10% daily; FortuneJack 2% to 15% monthly; Betplay 10% weekly from Bronze I.",
+      "The conditions matter as much as the rate. FortuneJack pays only if your monthly net loss reaches 40% to 80% of your deposits; mBit needs a deposit on the same day as the losses; 7Bit puts 35x wagering on cashback at its lowest levels, falling to 1x at Level 12.",
+      "Spartans ties its cashback to the game: 2% back on a 94% RTP game, falling to nothing from 97.5% RTP.",
+      "Reloads come in two kinds: deposit matches on a set day (Vave's Thursday 100% up to 2,500 USDT, mBit's weekend 25% to 100%, BitStarz's Monday 50% up to $300) and activity-based reloads sized on your recent play, which at Stake, Winna and Thrill start only at Platinum."
+    ],
+    "body": [
+      "Cashback, lossback, rakeback, reloads, weekly and monthly bonuses: crypto casinos use the words loosely, and most don't put a number on them. This guide sorts out what 42 of the casinos we cover actually say, from their own rewards and VIP pages, read mostly between 16 and 19 September 2026, with Goated, Winna, Razed, Rainbet, Roobet, Shuffle, Thrill, Yeet, BetFury and Duelbits re-read on 29 October and Housebets on 5 December. Rakeback, a share of every bet win or lose, has its own page; here we cover money paid back on losses and reloads. Every casino's own wording is in the cards at the end.",
+      "## Cashback with a published rate",
+      "**Whale.io** pays daily cashback on the previous day's net loss: 1% at Bronze 1, rising 1% per level to 24% at Emerald 4 and 25% at its top Whale level. It's paid as real cash with 1x wagering, claimable from 07:00 UTC within 24 hours, and each day starts at zero, so yesterday's big win doesn't reduce today's cashback.",
+      "**mBit** pays Daily MoneyBack of 2% to 10% by Stellar Club level, on net deposit losses between 00:01 and 23:59 UTC, but only if you made a qualifying deposit the same day.",
+      "**FortuneJack** pays monthly cashback of 2% at Bronze 1 up to 15% at Legend, with no wagering, but only when your net loss for the month reaches 40% to 80% of your deposits, depending on level (40% from Level 15). It must be claimed within 10 days.",
+      "**Betplay** pays 10% weekly cashback on losses from VIP Bronze I, every Thursday around 13:00 UTC, up to $20,000 a week, with higher levels paying more. Sportsbook and live dealer bets are excluded.",
+      "**7Bit** pays up to 20% of weekly net losses, but with wagering attached at the lower levels: 5% with 35x wagering at Levels 1 to 5, 10% at Levels 6 to 9 (30x falling to 15x), 15% at Levels 10 and 11 (10x to 5x), and 20% with 1x only at Level 12.",
+      "**Vave** pays up to 7% of weekly net losses every Monday from VIP level 1, plus two 5% football cashbacks. **Dicey** pays weekly lossback tiered up to 15%. **Qzino** says its casino cashback rises with rank to 40% of losses, paid twice a week and stated with no limit, with sports cashback separately from 3% up to 20%.",
+      "**For new players only**, BC.Game's Welcome Shield covers 20% of net losses up to $5,000 for a limited time after joining, and Degencity returns 10% of net slot losses over your first 7 days once you've deposited.",
+      "## Cashback that depends on the game",
+      "**Spartans** publishes the cashback half of its CashRake by game RTP: 2% on a 94.00% RTP game, 1.70% at 94.50%, 1.50% at 95.00%, 1.20% at 95.50%, 1% at 96.00%, 0.80% at 96.50%, 0.20% at 97.00%, and nothing from 97.50% up. The idea is the same as house-edge weighting on bonuses: the games where you lose more slowly pay back less.",
+      "## Cashback you have to reach",
+      "At several casinos lossback starts only at a VIP tier or through a host. **Winna** offers up to 25% lossback from Platinum. **Goated** offers lossback from Platinum 1 and a one-time lossback at Gold. **Gamba** arranges custom lossback of 10% to 20% through a VIP host for players with $1,000 or more in losses. **BetFury** offers cashback to everyone from the start, twice a week, though its own page says both \"up to 20%\" and \"up to 25%\", and on claim pays lower ranks half now and half over three days.",
+      "Others build lossback into a weekly or monthly bonus without publishing a rate: **Razed**'s Monthly Bonus, **Rollbit**'s weekly and monthly bonuses, **MetaWin**'s Weekly Bonus (a small return on wagering plus an amount based on net losses, Bronze and above), and **500 Casino**'s Monthly Bonus. **Housebets** lets you choose: its Rewards Slider splits your weekly and monthly rewards between rakeback and lossback, 50/50 by default. **Flush** lists daily, weekly and monthly cashback as VIP rewards without percentages, and **Roobet**'s VIP cashback is for its invite-only VIP Club.",
+      "## Reloads: two different things",
+      "**Deposit matches on a set day.** These work like a small repeat welcome bonus. **Vave** gives 100% up to 2,500 USDT on a Thursday deposit of at least 20 USDT. **mBit** matches 25% to 100% by level, up to 500 USDT, on the first deposit between Friday and Sunday. **BitStarz** gives 50% up to $300 on Monday's first deposit, but only after four earlier deposits. **7Bit** gives 25% plus 50 free spins on Mondays, and **FortuneJack** 25% to 50% on Mondays from Silver 1, with 35x wagering on the bonus.",
+      "**Activity-based reloads.** These aren't tied to a deposit: they're sized on your recent wagering and, often, your losses, and paid in slices you have to claim. **Stake** starts them at Platinum, sized on 7 to 42 days of wagers and weighted so a losing period pays a bit more. **Thrill** pays level-up reloads at Platinum I to III, and **Winna** 7-day reloads from Platinum. **Goated** pays Weekly Reloads every Tuesday in 168 hourly claims, each open for 12 hours. **Rainbet** pays a Daily Reload in three parts every 8 hours, on top of daily, weekly, pre-monthly and monthly rewards. **Solcasino** and **Rollbit** credit 20% at once and release the other 80% over the following days. **Yeet**, **Shuffle**, **Roobet**, **Gamba** and **Razed** run daily, weekly and monthly bonuses on similar lines.",
+      "Missed claims usually expire. Goated's hourly slices last 12 hours, Winna's missed days are lost for good, and most weekly and monthly bonuses vanish when the next one arrives.",
+      "## What to check",
+      "**Is there a rate, or just a promise?** A published percentage you can hold the casino to is worth more than \"cashback as a VIP reward\".",
+      "**What has to happen first?** A loss threshold (FortuneJack), a same-day deposit (mBit), a VIP tier (Winna, Goated, Stake) or a host's say-so (Gamba).",
+      "**Is it cash?** Whale.io, FortuneJack and Bitcasino.io pay cashback without wagering, or with 1x; at 7Bit's lower levels it carries 35x.",
+      "**How is it paid?** In slices you must keep claiming, or in one go.",
+      "Cashback softens losses; it doesn't turn a losing session into a winning one, and none of it is a reason to play more. These terms were read between September and early December 2026 and change often; the casino's own rewards page is what applies."
+    ],
+    "sources": [
+      {
+        "label": "1win: cashback, read 17 September 2026",
+        "url": "https://1win.com/rules"
+      },
+      {
+        "label": "500 Casino: cashback, read 17 September 2026",
+        "url": "https://help.500.casino/en/articles/9356888-what-are-daily-cases-and-how-can-i-claim-them"
+      },
+      {
+        "label": "7Bit: cashback, read 17 September 2026",
+        "url": "https://7bitcasino.com/vip"
+      },
+      {
+        "label": "Acebet: cashback, read 16 September 2026",
+        "url": "https://acebet.co/"
+      },
+      {
+        "label": "BC.Game: cashback, read 18 September 2026",
+        "url": "https://help.bc.support/en/articles/14468373-lossback-bonus"
+      },
+      {
+        "label": "BetFury: cashback, read 29 October 2026",
+        "url": "https://docs.betfury.com/betfury/bonus-system/cashback.md"
+      },
+      {
+        "label": "Betplay: cashback, read 18 September 2026",
+        "url": "https://betplay.io/en/info/promotions"
+      },
+      {
+        "label": "Bitcasino.io: cashback, read 19 September 2026",
+        "url": "https://bitcasino.io/loyalty"
+      },
+      {
+        "label": "BitStarz: cashback, read 19 September 2026",
+        "url": "https://www.bitstarz.com/promotions/bonuz-mania"
+      },
+      {
+        "label": "CoinCasino: cashback, read 18 September 2026",
+        "url": "https://www.coincasino.com/en/vip"
+      },
+      {
+        "label": "Degen: reloads, read 29 October 2026",
+        "url": "https://help.degen.com/en/articles/12570409-reloads"
+      },
+      {
+        "label": "Degencity: cashback, read 19 September 2026",
+        "url": "https://degencity.com/promotions"
+      },
+      {
+        "label": "Dicey: cashback, read 17 September 2026",
+        "url": "https://dicey.com/vip-transfer"
+      },
+      {
+        "label": "Duelbits: reloads, read 29 October 2026",
+        "url": "https://help.duelbits.com/en/articles/6758643-duelbits-promotions-and-bonuses"
+      },
+      {
+        "label": "Dustbit: reloads, read 17 September 2026",
+        "url": "https://dustbit.com/vip-program"
+      },
+      {
+        "label": "Flush: cashback, read 17 September 2026",
+        "url": "https://flush.com/faq/bonuses/"
+      },
+      {
+        "label": "FortuneJack: cashback, read 17 September 2026",
+        "url": "https://fortunejack.com/jacks-loyalty-club"
+      },
+      {
+        "label": "Gamba: cashback, read 19 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271552-unlocking-a-vip-host"
+      },
+      {
+        "label": "Gamdom: reloads, read 17 September 2026",
+        "url": "https://gamdom.com/promotions/stack-of-the-week"
+      },
+      {
+        "label": "Goated: cashback, read 29 October 2026",
+        "url": "https://www.goated.com/llms-full.txt"
+      },
+      {
+        "label": "Housebets: cashback, read 19 September 2026",
+        "url": "https://www.housebets.com/rewards"
+      },
+      {
+        "label": "JackpotBet: cashback, read 17 September 2026",
+        "url": "https://help.jackpot.bet/en/articles/9607163-weekly-monthly-bonuses"
+      },
+      {
+        "label": "mBit: cashback, read 17 September 2026",
+        "url": "https://help.mbitcasino.io/en/articles/9760524-what-is-the-daily-moneyback"
+      },
+      {
+        "label": "MetaWin: cashback, read 18 September 2026",
+        "url": "https://help.metawin.com/en/articles/9455021-metamax-rewards"
+      },
+      {
+        "label": "Qzino: cashback, read 17 September 2026",
+        "url": "https://qzino.ai/vip-club"
+      },
+      {
+        "label": "Rainbet: reloads, read 29 October 2026",
+        "url": "https://help.rainbet.com/en/articles/15253793-calendar-rewards"
+      },
+      {
+        "label": "Razed: cashback, read 29 October 2026",
+        "url": "https://help.razed.com/en/articles/9079076-razed-com-vip-program-overview"
+      },
+      {
+        "label": "Rollbit: cashback, read 18 September 2026",
+        "url": "https://blog.rollbit.com/rollbit-rewards-rewards-calendar/"
+      },
+      {
+        "label": "Roobet: cashback, read 19 September 2026",
+        "url": "https://roobet.com/vip"
+      },
+      {
+        "label": "Shock: reloads, read 17 September 2026",
+        "url": "https://www.shock.com/blog/rewards-3-0"
+      },
+      {
+        "label": "Shuffle: reloads, read 29 October 2026",
+        "url": "https://help.shuffle.com/en/articles/10020491-what-is-the-shuffle-reload-bonus"
+      },
+      {
+        "label": "Solcasino: reloads, read 17 September 2026",
+        "url": "https://docs.solcasino.io/calendar-bonuses-and-rewards/daily-weekly-monthly-bonuses.md"
+      },
+      {
+        "label": "Spartans: cashback, read 17 September 2026",
+        "url": "https://spartans.com/vip-program"
+      },
+      {
+        "label": "Sportsbet.io: cashback, read 19 September 2026",
+        "url": "https://sportsbet.io/help-centre/help-our-features/help-our-features-clubhouse/what-rewards-can-i-get-from-the-clubhouse"
+      },
+      {
+        "label": "Stake: reloads, read 17 September 2026",
+        "url": "https://help.stake.com/en/articles/7992896-what-is-a-reload"
+      },
+      {
+        "label": "Thrill: reloads, read 29 October 2026",
+        "url": "https://intercom.help/thrill/en/articles/11882961-what-are-the-level-up-bonuses"
+      },
+      {
+        "label": "Toshibet: reloads, read 18 September 2026",
+        "url": "https://toshi.bet/rewards"
+      },
+      {
+        "label": "Vave: cashback, read 17 September 2026",
+        "url": "https://vave.com/promotions/weekly-cashback"
+      },
+      {
+        "label": "Wager.com: cashback, read 17 September 2026",
+        "url": "https://wager.com/promotions/Weekly%20Rebate%20Program%20-%20Get%20Back%20What%20You%20Play!/"
+      },
+      {
+        "label": "Whale.io: cashback, read 18 September 2026",
+        "url": "https://whale.io/rewards"
+      },
+      {
+        "label": "Winna: cashback, read 29 October 2026",
+        "url": "https://help.winna.com/en/articles/10431169-the-winna-vip-program"
+      },
+      {
+        "label": "Yeet: reloads, read 29 October 2026",
+        "url": "https://help.yeet.com/en/articles/12052425-offers-vip-program"
+      }
+    ],
+    "next": [
+      {
+        "href": "/rakeback-casinos",
+        "label": "Rakeback casinos",
+        "hint": "A share of every bet back, win or lose, compared."
+      },
+      {
+        "href": "/guides/crypto-casino-bonus-small-print",
+        "label": "Bonus small print compared",
+        "hint": "What 40x really means, max bets, cashout caps and time limits."
+      },
+      {
+        "href": "/guides/crypto-casino-vip-transfer",
+        "label": "VIP transfer compared",
+        "hint": "Who matches your VIP tier, and the wager targets attached."
+      }
+    ]
   }
 }
