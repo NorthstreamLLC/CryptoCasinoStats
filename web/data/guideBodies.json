@@ -2868,5 +2868,36 @@
         "url": "https://status.kraken.com/"
       }
     ]
+  },
+  "cftc-california-kalshi-sports-contracts-lawsuit": {
+    "published": "2026-12-23",
+    "contentType": "news",
+    "key": [
+      "The CFTC filed in federal court on December 21 and announced the case on December 22.",
+      "California had already asked a state court for a preliminary injunction against Kalshi."
+    ],
+    "body": [
+      "The Commodity Futures Trading Commission has taken California to federal court over who can regulate sports contracts traded on Kalshi. Its December 21 complaint in the Eastern District of California challenges the state’s attempt to stop those trades.",
+      "## Two courts and two requests",
+      "California sued Kalshi in Sacramento County on December 2. Attorney General Rob Bonta says the platform accepts sports wagers in violation of California law. On December 15, his office announced a request to stop the disputed activity while that case proceeds.",
+      "The CFTC is seeking an order against the state. It argues that the Commodity Exchange Act gives the federal regulator exclusive authority over derivatives traded on designated contract markets such as Kalshi.",
+      "## What the filings establish",
+      "The disagreement has immediate implications for the scope of any court order. California wants restrictions on the platform’s conduct in the state. The federal complaint seeks to limit California’s ability to enforce those restrictions.",
+      "Neither filing itself grants an injunction or decides which regulator prevails. The dispute concerns contracts traded on a federally regulated exchange and does not determine the status of conventional sportsbooks in California."
+    ],
+    "sources": [
+      {
+        "label": "CFTC announcement",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+      },
+      {
+        "label": "Federal complaint",
+        "url": "https://www.cftc.gov/media/15206/OGC_CaliforniaComplaint122126/download"
+      },
+      {
+        "label": "California Attorney General motion announcement",
+        "url": "https://oag.ca.gov/news/press-releases/all-illegal-bets-are-attorney-general-bonta-files-preliminary-injunction-against"
+      }
+    ]
   }
 }
