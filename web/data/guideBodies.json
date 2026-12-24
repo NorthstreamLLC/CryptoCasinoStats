@@ -2899,5 +2899,102 @@
         "url": "https://oag.ca.gov/news/press-releases/all-illegal-bets-are-attorney-general-bonta-files-preliminary-injunction-against"
       }
     ]
+  },
+  "sweden-spelpaus-overload-attack-december-2026": {
+    "published": "2026-12-24",
+    "contentType": "news",
+    "key": [
+      "Spelpaus.se, Sweden's national self-exclusion register, was hit by an overload attack on the evening of 23 December, according to the Swedish Gambling Authority (Spelinspektionen).",
+      "The authority said on 24 December that the system works as it should again, but that further problems cannot be ruled out.",
+      "Its notice does not say how long the problems lasted or whether gambling companies could check the register while they lasted."
+    ],
+    "body": [
+      "Spelpaus.se is the register Swedish players use to exclude themselves from all gambling with companies licensed in Sweden. On 24 December the Swedish Gambling Authority, which runs it, said the service had suffered technical problems during the evening of 23 December as a result of an overload attack.",
+      "In its own words, the system \"now works as it should again, but further problems cannot be ruled out\" (\"Systemet fungerar nu som det ska igen, men ytterligare problem kan inte uteslutas\").",
+      "## Why the register matters to licensed sites",
+      "Licensed companies that must register their players have to check each player against Spelpaus.se. Since 1 August 2026 a regulation (SIFS 2026:3) requires them to use the unique connection details the authority gave them and the register's interface that matches the purpose of the check. A check counts as done only once it has shown whether the person is excluded or not.",
+      "The authority's notice is two sentences long. It does not say how long the problems lasted, whether checks failed during them, or what companies were expected to do in the meantime. We have not filled those gaps.",
+      "## Also from the authority in December",
+      "On 15 December it banned two companies without a Swedish licence, Gemify Labs Belize Ltd and Exceptiosoft LTD, from offering gambling to players in Sweden.",
+      "On 14 December it opened a review of customer service at four licence holders: Entbox Limited, Forseti Services Limited, Swedix Limited and United Lottery Solutions Ltd. Swedish law requires licence holders to have customer service with procedures and staff to handle complaints and other questions.",
+      "On 8 December it reported that the administrative court had rejected Charm entertainment AB's appeal against the interim withdrawal of its licence, which the authority decided on 1 October 2026. The court found that the company's representative being convicted of crimes in a similar business, and banned from trading, were grounds for the interim withdrawal. The authority has yet to make its final decision on the licence."
+    ],
+    "sources": [
+      {
+        "label": "Swedish Gambling Authority: Spelpaus.se fungerar igen (24 December 2026)",
+        "url": "https://www.spelinspektionen.se/nyhetsarkiv/Spelpaus.se-fungerar-igen"
+      },
+      {
+        "label": "Swedish Gambling Authority: new regulation on checks against Spelpaus.se (29 April 2026)",
+        "url": "https://www.spelinspektionen.se/nyhetsarkiv/ny-foreskrift-om-kontroller-mot-spelpaus.se"
+      },
+      {
+        "label": "Swedish Gambling Authority: Gemify Labs Belize Ltd banned from targeting Sweden (15 December 2026)",
+        "url": "https://www.spelinspektionen.se/nyhetsarkiv/gemify-labs-belize-ltd-far-forbud-att-rikta-spel-mot-sverige/"
+      },
+      {
+        "label": "Swedish Gambling Authority: Exceptiosoft LTD banned from targeting Sweden (15 December 2026)",
+        "url": "https://www.spelinspektionen.se/nyhetsarkiv/exceptiosoft-ltd-far-forbud-att-rikta-spel-mot-sverige/"
+      },
+      {
+        "label": "Swedish Gambling Authority: review of customer service routines and staffing (14 December 2026)",
+        "url": "https://www.spelinspektionen.se/nyhetsarkiv/ny-tillsyn-av-rutiner-och-bemanning-av-kundtjanst/"
+      },
+      {
+        "label": "Swedish Gambling Authority: court rejects Charm entertainment AB's appeal (8 December 2026)",
+        "url": "https://www.spelinspektionen.se/nyhetsarkiv/dom-forvaltningsratten-avslar-charm-entertainment-abs-overklagande-om-aterkallelse-av-licens2/"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/se",
+        "label": "Gambling law in Sweden",
+        "hint": "The licensed market, the regulator and its sources."
+      },
+      {
+        "href": "/legal/europe",
+        "label": "Gambling law across Europe",
+        "hint": "Country by country, each with the regulator's own pages."
+      },
+      {
+        "href": "/guides/bankroll-separation",
+        "label": "Keeping gambling money separate",
+        "hint": "A simple way to cap what you can lose."
+      }
+    ]
+  },
+  "curacao-register-23-december-2026": {
+    "published": "2026-12-24",
+    "contentType": "news",
+    "key": [
+      "The Curaçao Gaming Authority lists 671 rows covering 670 distinct licence numbers.",
+      "The only row difference found against December 16 is the company suffix on row 568."
+    ],
+    "body": [
+      "The Curaçao Gaming Authority’s December 23 register makes one visible distinction from the previous edition. Under licence OGL/2024/1307/0748, the licensee appears as Scores55 Tech B.V. The December 16 entry used N.V.",
+      "Both entries give company registration number 162990, identify the licence as B2C and show the status **Indefinite**. The documents do not say why the suffix differs. The entry alone establishes neither a transfer of ownership nor the award of a new licence.",
+      "## How the 671 entries break down",
+      "The register has 296 rows under assessment and 207 marked indefinite. Another 46 have no status entered. A blank cell leaves the status unspecified.",
+      "The expired group includes 55 straightforward expiry entries and one that also refers to administrative appeal. The 66 rows grouped under revocation include a source spelling error. These totals count rows because one identifier appears twice.",
+      "## Why the count of licence numbers is lower",
+      "Licence OGL/2024/599/0274 appears on two lines. One Boom Line B.V. row records an assessment in progress and the other records revocation at the operator’s request on November 5, 2026. Keeping both in the status breakdown preserves the entries as printed and leaves 670 distinct numbers. Readers checking a particular business should compare the full licence number and registered company across both editions."
+    ],
+    "sources": [
+      {
+        "label": "CGA register dated December 23",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261223_20261223_ogl_registry.pdf"
+      },
+      {
+        "label": "CGA register dated December 16",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261216_20261216_ogl_registry.pdf"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curaçao licence tracker",
+        "hint": "Compare licence entries."
+      }
+    ]
   }
 }

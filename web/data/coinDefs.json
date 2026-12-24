@@ -74,6 +74,11 @@
         "label": "Discontinued networks",
         "text": "Listed as deprecated: Algorand, EOS (now Vaulta), Kusama AssetHub (formerly Statemine), Omni Protocol on Bitcoin, and SLP on Bitcoin Cash. Tether says it no longer issues or is obliged to redeem USDT on these chains, and keeps their information for historical reference only.",
         "url": "https://tether.to/en/supported-protocols/"
+      },
+      {
+        "label": "Tezos and Kava",
+        "text": "On 18 December 2026 Tether announced that it stopped all new issuance of USDT on Tezos and Kava, effective that day. Redemptions on both networks remain available until 18 December 2027, under Tether's terms of service. Tether's supported-protocols page still listed both networks as supported when checked on 24 December 2026. Neither notice says whether a given exchange, wallet or casino still accepts USDT on these networks.",
+        "url": "https://tether.io/news/tether-announces-strategic-transition-to-discontinue-usdt-support-on-tezos-and-kava/"
       }
     ]
   },
