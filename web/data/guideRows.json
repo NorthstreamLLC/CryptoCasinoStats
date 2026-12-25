@@ -1,5 +1,25 @@
 [
   {
+    "slug": "kraken-onyxcoin-xcn-ethereum-deposits",
+    "title": "Kraken disables Onyxcoin deposits on Ethereum",
+    "mono": "KR",
+    "tint": "#6FB7FF",
+    "standfirst": "Kraken temporarily disabled XCN deposits and opened an investigation on December 24. The notice covers a specific funding route.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-25"
+  },
+  {
+    "slug": "coinbase-seievm-sends-receives",
+    "title": "Coinbase reports SEIEVM transfers unavailable in both directions",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase said customers could still buy and sell assets and move fiat funds while it investigated the disruption.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-25"
+  },
+  {
     "slug": "curacao-register-23-december-2026",
     "title": "Curaçao updates the Scores55 Tech name while licence status counts hold steady",
     "mono": "CW",

@@ -2996,5 +2996,45 @@
         "hint": "Compare licence entries."
       }
     ]
+  },
+  "coinbase-seievm-sends-receives": {
+    "published": "2026-12-25",
+    "contentType": "news",
+    "key": [
+      "The notice covers both sends and receives on SEIEVM.",
+      "Coinbase posted the notice on December 24 at 5:01 p.m. Pacific time."
+    ],
+    "body": [
+      "Coinbase said customers could neither send nor receive assets on the network it identifies as SEIEVM. The company listed the incident as under investigation when checked on the morning of December 25 in New York.",
+      "## Trading and transfers have different status",
+      "Coinbase said buying and selling remained available. It also excluded fiat deposits and withdrawals from the incident. That distinction matters for anyone who can see a balance and trade on the exchange but cannot move the asset to another wallet.",
+      "The notice was posted at 8:01 p.m. Eastern time on December 24. It did not specify when the interruption began, identify the cause or give an estimated restoration time. Its scope is limited to Coinbase services on the named network."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase issues SEIEVM incident notice",
+        "url": "https://status.coinbase.com/incidents/nvdtd2pb84tw"
+      }
+    ]
+  },
+  "kraken-onyxcoin-xcn-ethereum-deposits": {
+    "published": "2026-12-25",
+    "contentType": "news",
+    "key": [
+      "Kraken identifies the affected asset and network as Onyxcoin on Ethereum.",
+      "The notice concerns incoming deposits."
+    ],
+    "body": [
+      "Kraken temporarily disabled deposits of Onyxcoin, which trades under the ticker XCN, on Ethereum. The exchange posted its notice at 13:48 UTC on December 24 and still listed the issue as under investigation at the December 25 morning check.",
+      "## What Kraken confirmed",
+      "The incident title uses the name Onyx, while the affected service entry identifies Onyxcoin and the Ethereum network. The exchange explicitly describes deposits as disabled, a distinction that could be missed by a reader looking only at the performance warning in the heading.",
+      "Kraken did not specify a cause or a time for reopening deposits. The notice makes no statement about the availability of XCN withdrawals or trading, or the status of other tokens on Ethereum."
+    ],
+    "sources": [
+      {
+        "label": "Kraken posts XCN deposit suspension",
+        "url": "https://status.kraken.com/incidents/4z1jmkk2mxnx"
+      }
+    ]
   }
 }
