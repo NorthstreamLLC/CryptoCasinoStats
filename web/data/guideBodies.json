@@ -3036,5 +3036,38 @@
         "url": "https://status.kraken.com/incidents/4z1jmkk2mxnx"
       }
     ]
+  },
+  "britain-gambling-sponsorship-ban-august-2027": {
+    "published": "2026-12-26",
+    "contentType": "news",
+    "key": [
+      "The government announced its decision on 26 December 2026 following consultation.",
+      "The test is whether the operator holds a Gambling Commission licence in Great Britain.",
+      "The planned restrictions extend beyond sport to other sectors, including music and the arts."
+    ],
+    "body": [
+      "An existing sponsorship deal will offer no exemption under the British government’s plan to restrict gambling advertising from August 2027. Ministers announced the timetable on 26 December, ahead of the 2027/28 football season.",
+      "The decision affects gambling companies that lack a British Gambling Commission licence. The government says it will introduce secondary legislation and make breaches a criminal offence. Its announcement gives a month for implementation without specifying a day.",
+      "## Why a shirt sleeve matters",
+      "Premier League clubs had already agreed to remove gambling sponsors from the front of match shirts. That voluntary measure addresses a particular position on the kit. A sleeve deal illustrates how the government’s approach differs.",
+      "Under the announced policy, a company without a British licence could not move its branding to a sleeve. The restrictions would also reach pitchside boards, stadium signage and naming rights.",
+      "The government says a Premier League club can currently accept sponsorship from an operator without a British licence if British consumers cannot access the gambling site. Under the plan, keeping British customers off the site would no longer preserve that sponsorship arrangement.",
+      "## Existing deals and other industries",
+      "The government says the same restrictions would apply to sponsorship and physical advertising across sectors. Music events and arts organisations are among the examples it gives. An agreement signed before the new rules take effect would receive no automatic protection for its remaining term.",
+      "Ministers described further restrictions on online advertising as a separate step dependent on parliamentary time. The August timetable concerns sponsorship and physical advertising. The announcement gives no start date for those additional online measures."
+    ],
+    "sources": [
+      {
+        "label": "UK government announcement on gambling sponsorship and physical advertising",
+        "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+      }
+    ],
+    "next": [
+      {
+        "href": "/crypto-casinos",
+        "label": "Crypto casino directory",
+        "hint": "Compare operator details and licence information."
+      }
+    ]
   }
 }
