@@ -114,6 +114,9 @@ export default function TopSlotsPage() {
 
       <Section id="rtp-by-casino" eyebrow="RTP by casino" title="Same slot, every casino" lede="Studios release games in several RTP versions and each casino picks one. These are the versions each casino showed us when we last read them; a casino can switch versions, so treat older readings as historical." action={<RtpStatusBadge />} className="bg-section">
         <RtpMatrix m={m} />
+        <p className="mt-4 max-w-3xl text-sm">
+          Comparing two readings? Check the observation date and game edition first. A difference between two casinos can reflect different settings, even when both list the same title. Read <Link className="underline" href="/why-casino-rtp-observation-dates-matter/">why RTP observation dates matter</Link> and <Link className="underline" href="/methodology/#rtp">how we check each reading</Link>.
+        </p>
       </Section>
 
       <Section id="lists" eyebrow="Slots across crypto casinos" title="Picks, payers and volatility">

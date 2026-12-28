@@ -120,7 +120,7 @@ export default function Page() {
                 shows for its own copy of the game, read by our team on the casino&apos;s game page or in the in-game paytable, with the date. Readings are
                 due for re-checking monthly. The latest observation was read on {fmtDate(lastRead)}
                 {rtp.overdue ? <>; <strong>{rtp.historical} of {rtp.total} observations are overdue</strong> and remain historical. Each observation keeps its own date; refreshing one does not refresh the others.</> : <>; the next check is due by {fmtDate(rtp.due)}.</>}{" "}
-                Public game-page figures are advertised claims, not authenticated paytable checks. A region or optional game mode may use a different configuration. See them all on <Link href="/top-slots/#rtp-by-casino">RTP by casino</Link>.
+                Public game-page figures are advertised claims, not authenticated paytable checks. A region or optional game mode may use a different configuration. See <Link href="/why-casino-rtp-observation-dates-matter/">how to interpret an older RTP reading</Link> or compare the figures on <Link href="/top-slots/#rtp-by-casino">RTP by casino</Link>.
               </p>
               <p>
                 We do not publish an RTP above 100%. RTP is a game&apos;s long-run theoretical return: almost always below 100%, and exactly 100% only
