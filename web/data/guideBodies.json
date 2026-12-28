@@ -3069,5 +3069,515 @@
         "hint": "Compare operator details and licence information."
       }
     ]
+  },
+  "crypto-casino-minimum-deposits": {
+    "published": "2026-12-24",
+    "data": "deposit-minimums",
+    "key": [
+      "Most crypto casinos set no single minimum. Each coin and network has its own, shown in the cashier, and it can change.",
+      "Stake and Thrill state no minimum on crypto deposits, and Shuffle starts at $0.01. Whale.io and Cybet start at $1, Spartans at 1 USDT, Winna at $5.",
+      "The network can matter more than the casino: Duelbits sets no minimum for USDT on Tron but $50 for USDT on Ethereum.",
+      "Send less than the minimum and you may not get it back: BetFury says such deposits are lost and not refunded, and Rollbit says they don't credit and can't be recovered.",
+      "The minimum to deposit is often lower than the minimum to get the bonus: Cybet takes $1 but its welcome bonus needs $10, and Sportsbet.io takes 0.25 USDT but its bonus needs 10 USDT."
+    ],
+    "body": [
+      "\"Minimum deposit\" sounds like one number. At most crypto casinos it isn't. The smallest amount you can send depends on the coin, often on the network you send it over, and sometimes on whether you want a bonus. Below is what 42 crypto casinos say about it, mostly read from their terms and help centres in September 2026, with Duelbits and Thrill re-read on 29 October and Shuffle on 2 November. Each casino's own wording is in the table at the end, linked to the page it came from.",
+      "## Per coin, not per casino",
+      "The usual rule is a separate minimum for every coin, shown on the deposit page. HouseBets says each coin and network has its own minimum in Wallet > Deposit, so there is no single figure. Goated sets each minimum so that a deposit is worth more than the network fee to move it. Yeet, Qzino and BetFury publish no amounts but say each coin has its own.",
+      "Some do publish the list. Gamdom gives 0.0002 BTC, 0.003 ETH and 5 USDT or USDC, among others. Bitcasino.io and Sportsbet.io go as low as 0.000007 BTC and 0.25 USDT or USDC. MetaWin lists 0.0001 BTC, 0.002 ETH and 5 for each stablecoin. Rollbit sets $5 for stablecoins and 0.0001 BTC. Gamdom and DegenCity both say their minimums can change, and to check before you send.",
+      "## The lowest: no minimum, or close to it",
+      "Stake states no minimum on crypto deposits, though deposits under $0.01 can't be processed automatically and need support to credit. Thrill says there is no minimum and no maximum for any supported coin. Shuffle starts at $0.01 or the coin equivalent. Wager.com has no set minimum, technically $0.01, but advises against sending less than $5 because network and processing fees can be larger than the deposit.",
+      "Just above that, Whale.io and Cybet start at the equivalent of $1, Spartans at 1 USDT, and Winna at $5 when you deposit from a connected wallet or exchange.",
+      "## The network can change the minimum",
+      "The same coin can have very different minimums depending on the chain. Duelbits sets no minimum for USDT on Tron but $10 on BNB Smart Chain and $50 on Ethereum. DegenCity goes the other way: $5 for USDT on Ethereum but $20 for USDT on Tron. At Vave it is 5 USDT on Tron and 19.99 USDT on Ethereum. Before you send, check the minimum for the network you are actually using, not just the coin.",
+      "## Short of the minimum, you may lose it",
+      "A deposit below the minimum isn't simply bounced back. BetFury says anything sent below a currency's minimum is lost and not refunded. Qzino says such deposits may be lost and are not refunded. Rollbit says they don't credit and can't be recovered. MetaWin and Gamba say they aren't credited. Network fees come out before the casino sees the amount, so leave some room: Sportsbet.io states its minimums as the amount received after network fees.",
+      "## The bonus has its own minimum",
+      "Getting in costs less than getting the welcome offer at many casinos. Cybet takes $1 but needs $10 for the welcome bonus. Flush says there is no minimum to play, but its bonus needs a $10 first deposit. Sportsbet.io takes 0.25 USDT, but its welcome bonus needs at least 10 USDT. Rainbet's first-deposit promotions need at least $30 and count up to $700. Degen and JackpotBet need $20 for theirs. If the bonus is why you're there, check its minimum, not the cashier's.",
+      "## Card and bank deposits are different",
+      "Fiat methods usually carry fixed limits per transaction. Roobet takes card deposits from $10 to $5,000. FortuneJack's fiat deposits run from EUR 20 to EUR 2,000 per transaction. Razed's card and regional methods start at CA$20 and stop at CA$10,000 per transaction, though several deposits in a row can go past that. Shuffle's Interac deposits run from CA$5 to CA$10,000. Our card and bank deposits guide covers which casinos take them at all.",
+      "## Maximums are rare, caps rarer",
+      "Most casinos publish no maximum crypto deposit. The exceptions are mostly about verification: Cloudbet caps an unverified Level 1 account at a cumulative USD 2,200, the point at which its terms say identity checks become mandatory, while fully verified accounts have no limit. Degen publishes per-coin maximums, such as 100 BTC or 1,000,000 USDT. Some casinos also let you set your own limits: Roobet offers deposit, wager and loss limits over a day, week or month. Solcasino says deposit limits aren't possible for crypto and offers a break from gambling instead."
+    ],
+    "sources": [
+      {
+        "label": "1win: deposit limits, read 17 September 2026",
+        "url": "https://1win.com/rules"
+      },
+      {
+        "label": "500 Casino: deposit limits, read 17 September 2026",
+        "url": "https://help.500.casino/en/articles/5925242-what-is-the-minimum-deposit-value"
+      },
+      {
+        "label": "7Bit: deposit limits, read 17 September 2026",
+        "url": "https://7bitcasino.com/terms-and-conditions"
+      },
+      {
+        "label": "Acebet: deposit limits, read 17 September 2026",
+        "url": "https://acebet.co/policies/terms-of-service"
+      },
+      {
+        "label": "BetFury: deposit limits, read 18 September 2026",
+        "url": "https://docs.betfury.com/betfury/terms-of-services/terms-and-conditions.md"
+      },
+      {
+        "label": "Betplay: minimum deposit, read 16 September 2026",
+        "url": "https://betplay.io/"
+      },
+      {
+        "label": "Bitcasino.io: minimum deposit, read 16 September 2026",
+        "url": "https://bitcasino.io/help-center/help-your-transactions/what-is-the-minimum-deposit-"
+      },
+      {
+        "label": "BitStarz: minimum deposit, read 16 September 2026",
+        "url": "https://www.bitstarz.com/terms"
+      },
+      {
+        "label": "Cloudbet: deposit limits, read 17 September 2026",
+        "url": "https://www.cloudbet.com/en/support/articles/103248-what-is-the-maximum-deposit-amount"
+      },
+      {
+        "label": "CoinCasino: minimum deposit, read 15 September 2026",
+        "url": "https://www.coincasino.com/"
+      },
+      {
+        "label": "Cybet: deposit limits, read 17 September 2026",
+        "url": "https://guidebook.cybet.com/payment/"
+      },
+      {
+        "label": "Degen: minimum deposit, read 15 September 2026",
+        "url": "https://help.degen.com/en/articles/15558569-unlock-up-to-1-500-on-your-first-deposit"
+      },
+      {
+        "label": "Degencity: minimum deposit, read 15 September 2026",
+        "url": "https://help.degencity.com/en/articles/13868262-how-to-deposit-crypto"
+      },
+      {
+        "label": "Dicey: deposit limits, read 17 September 2026",
+        "url": "https://help.dicey.com/en/articles/12611654-supported-currencies-and-tokens"
+      },
+      {
+        "label": "Duelbits: minimum deposit, read 29 October 2026",
+        "url": "https://help.duelbits.com/en/articles/16798784-duelbits-fees-limits-processing-times"
+      },
+      {
+        "label": "Dustbit: deposit limits, read 17 September 2026",
+        "url": "https://dustbit.com/legal/terms"
+      },
+      {
+        "label": "Flush: deposit limits, read 17 September 2026",
+        "url": "https://flush.com/faq/deposits/"
+      },
+      {
+        "label": "FortuneJack: deposit limits, read 17 September 2026",
+        "url": "https://fortunejack.com/faq/terms_and_conditions"
+      },
+      {
+        "label": "Gamba: deposit limits, read 17 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271519-minimum-deposit-withdrawal-limits"
+      },
+      {
+        "label": "Gamdom: deposit limits, read 17 September 2026",
+        "url": "https://help.gamdom.com/en/articles/8818767-how-to-deposit"
+      },
+      {
+        "label": "Goated: minimum deposit, read 18 September 2026",
+        "url": "https://www.goated.com/help/article/9378854-deposits-and-withdrawals-on-goated"
+      },
+      {
+        "label": "Housebets: minimum deposit, read 16 September 2026",
+        "url": "https://help.housebets.com/en/articles/822146-what-are-the-deposit-and-withdrawal-minimums-and-fees"
+      },
+      {
+        "label": "JackpotBet: deposit limits, read 17 September 2026",
+        "url": "https://help.jackpot.bet/en/articles/9607235-deposit-bonuses-terms-conditions"
+      },
+      {
+        "label": "mBit: deposit limits, read 17 September 2026",
+        "url": "https://help.mbitcasino.io/en/articles/4383566-what-are-the-minimum-and-maximum-deposit-amounts"
+      },
+      {
+        "label": "MetaWin: minimum deposit, read 16 September 2026",
+        "url": "https://metawin.com/hub/guides/deposit-play-btc-metawin/"
+      },
+      {
+        "label": "Qzino: minimum deposit, read 16 September 2026",
+        "url": "https://qzino.tech/docs/Qzino_Terms_and_Conditions.pdf"
+      },
+      {
+        "label": "Rainbet: minimum deposit, read 16 September 2026",
+        "url": "https://rainbet.com/deposit-promotion-terms"
+      },
+      {
+        "label": "Razed: minimum deposit, read 18 September 2026",
+        "url": "https://help.razed.com/en/articles/11138244-fiat-deposit-limits"
+      },
+      {
+        "label": "Rollbit: minimum deposit, read 15 September 2026",
+        "url": "https://rollbit.com/deposit"
+      },
+      {
+        "label": "Roobet: minimum deposit, read 16 September 2026",
+        "url": "https://help.roobet.com/en/articles/6391927-how-to-deposit-using-a-credit-card"
+      },
+      {
+        "label": "Shuffle: minimum deposit, read 2 November 2026",
+        "url": "https://shuffle.com/blog/payment-methods"
+      },
+      {
+        "label": "Solcasino: deposit limits, read 17 September 2026",
+        "url": "https://docs.solcasino.io/rules-and-conditions/terms-and-condition.md"
+      },
+      {
+        "label": "Spartans: minimum deposit, read 16 September 2026",
+        "url": "https://spartans.com/help-center/general-terms-and-conditions"
+      },
+      {
+        "label": "Sportsbet.io: minimum deposit, read 16 September 2026",
+        "url": "https://sportsbet.io/help-centre/help-payments"
+      },
+      {
+        "label": "Stake: minimum deposit, read 16 September 2026",
+        "url": "https://stake.com/blog/deposit-withdrawal-methods-online-betting"
+      },
+      {
+        "label": "Thrill: minimum deposit, read 16 September 2026",
+        "url": "https://intercom.help/thrill/en/articles/10110969-crypto-how-to-make-a-deposit-faqs"
+      },
+      {
+        "label": "Toshibet: deposit limits, read 17 September 2026",
+        "url": "https://help.toshi.bet/en/articles/9986441-crypto-deposit-rules"
+      },
+      {
+        "label": "Vave: minimum deposit, read 16 September 2026",
+        "url": "https://help.vave.com/deposits/"
+      },
+      {
+        "label": "Wager.com: minimum deposit, read 15 September 2026",
+        "url": "https://help.wager.com/"
+      },
+      {
+        "label": "Whale.io: minimum deposit, read 16 September 2026",
+        "url": "https://whale.io/terms-and-conditions"
+      },
+      {
+        "label": "Winna: minimum deposit, read 16 September 2026",
+        "url": "https://help.winna.com/en/articles/15960277-deposit-via-wallet-or-exchange"
+      },
+      {
+        "label": "Yeet: minimum deposit, read 16 September 2026",
+        "url": "https://help.yeet.com/en/articles/12052341-deposits-withdrawals"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-casino-withdrawal-fees-and-limits",
+        "label": "Withdrawal fees and limits",
+        "hint": "Who charges, who caps, and the smallest amount you can take out."
+      },
+      {
+        "href": "/guides/who-pays-the-network-fee",
+        "label": "Who pays the network fee",
+        "hint": "Why the chain you pick changes what arrives."
+      },
+      {
+        "href": "/guides/crypto-casinos-card-and-bank-deposits",
+        "label": "Card and bank deposits",
+        "hint": "Which crypto casinos take fiat, and how."
+      }
+    ]
+  },
+  "crypto-sportsbook-maximum-payouts": {
+    "published": "2026-12-24",
+    "data": "sportsbook-limits",
+    "key": [
+      "Most crypto sportsbooks publish no single maximum payout. Their rules say limits are set per bet, event, market or account, and can change without notice.",
+      "Where there is a figure, it varies widely: MetaWin caps sports winnings at $100,000 per customer per day, Roobet at $500,000 and Shuffle at $500,000 a day, while Sportsbet.io allows up to €1,000,000 on a single bet in top football.",
+      "On a multiple, the lowest limit can apply: Sportsbet.io says so outright, and Betplay caps daily winnings from multiples at 1 BTC.",
+      "Cash-out is offered almost everywhere but rarely on every bet: Stake and Shuffle exclude Same Game Multis, and Gamba excludes bet builders and player props."
+    ],
+    "body": [
+      "The odds on a bet slip are only half the story. The other half is what the sportsbook will actually pay, and most crypto casinos keep a cap on it somewhere in their sports rules or general terms. Below is what 37 crypto casino sportsbooks say about their maximum payout and their cash-out, read from their own rules, terms and help centres between 16 and 18 September 2026. Each casino's wording is in the table at the end, linked to the page it came from.",
+      "## Usually no single figure",
+      "The most common answer is that there isn't one number. Rainbet, Cybet, Shock and Spartans say limits on maximum winnings are set per bet or per event, can apply to everyone or to one account, and vary by sport, league and market. Degen, Flush and Thrill reserve the right to change payout limits without notice. Gamdom says each event and market has its own maximum payout per bet, with winnings above it capped. HouseBets says there is no universal cap, only limits per market.",
+      "Two leave the line blank. Gamba's sports rules have a daily multiple-bet winnings clause with no figure in it, and its help centre says limits depend on your tier and the market's tier. JackpotBet's Sports Rules have a maximum-winnings-per-slip clause with the amount left blank.",
+      "## Where there is a cap",
+      "MetaWin caps sportsbook net winnings at $100,000 per customer per calendar day, across all sports, markets and bet types, and separately caps any single wager's win at $1,500,000. Qzino caps winnings from multiple bets at USD 100,000 per calendar day. Acebet's general terms cap winnings at EUR 100,000 per customer per day; that clause isn't specific to sports.",
+      "Roobet caps winnings at USD 500,000 and maximum odds at x1000, though its Sportsbook Policy doesn't say whether the cap is per bet or per day. Shuffle applies a Maximum Win Limit of USD 500,000 to all sports bets and sets a customer's maximum daily winnings at the same figure unless it has agreed otherwise. FortuneJack's general terms cap any single bet or spin at EUR 300,000, but its current sportsbook terms only say limits may be changed.",
+      "## The biggest caps depend on the sport",
+      "Sportsbet.io sets its caps per sport over any 24 hours, in euros and excluding the stake. The highest is €1,000,000 per single bet, for top football (international fixtures, the Champions League and Europa League, the Premier League, Ligue 1, the Bundesliga, Serie A and La Liga), tennis Grand Slams and the Super Bowl. The NBA is €500,000, top esports competitions in League of Legends, Dota and CS are €100,000, and everything else is €10,000. VIP limits are as agreed.",
+      "Stake publishes no general sportsbook cap; the one figure it gives is USD 100,000 per account per race on exotic horse racing bets. Cloudbet says there are no limits on wins, but each click has a maximum stake, and limits depend on market liquidity. Solcasino's sportsbook terms say there is no limit on total daily winnings from multiple bets, though it may still limit stakes.",
+      "## Multiples hit the cap first",
+      "An accumulator multiplies the odds, so it's the bet most likely to run into a cap. Sportsbet.io says the lowest limit among the legs applies to a multiple. Betplay caps total winnings from multiple bets at 1 BTC per calendar day. Qzino's USD 100,000 daily cap is on multiples too. If you're building a long acca, find the cap first and work out whether your potential return is above it.",
+      "## Cash-out: offered, not guaranteed",
+      "Almost every sportsbook here offers cash-out, and almost all of them say it's at their discretion and not on every market. The exclusions are worth knowing. Stake doesn't offer it on Same Game Multis and only pre-match on player props. Shuffle excludes Same-Game Multis and outrights. Goated excludes Same Game Multis. Gamba excludes bet builders and player props. Dustbit offers full and partial cash-out on singles and combos but not system bets. Dicey offers only full cash-out.",
+      "Cash-out is also a price, not a refund. Rollbit says plainly that its cash-out price is lower than the odds you would get by letting the bet run. Sportsbet.io says its cash-out has a 2% auto-accept threshold. Yeet's boost terms say cashing out removes the boost."
+    ],
+    "sources": [
+      {
+        "label": "1win: sportsbook cash-out, read 16 September 2026",
+        "url": "https://1win.com/rules"
+      },
+      {
+        "label": "500 Casino: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://help.500.casino/en/articles/5970868-how-does-matchbetting-work"
+      },
+      {
+        "label": "Acebet: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://acebet.co/policies/terms-of-service"
+      },
+      {
+        "label": "BC.Game: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://bc.game/help/terms-sports"
+      },
+      {
+        "label": "BetFury: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://docs.betfury.com/betfury/terms-of-services/sports-betting-terms-and-conditions"
+      },
+      {
+        "label": "Betplay: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://betplay.io/info/sports-betting-rules"
+      },
+      {
+        "label": "Cloudbet: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://www.cloudbet.com/en/lp/no-limits"
+      },
+      {
+        "label": "Cybet: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://s3.ap-south-1.amazonaws.com/cybet.com/BettingRules"
+      },
+      {
+        "label": "Degen: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://degen.com/policies/sportsbook-policy"
+      },
+      {
+        "label": "Dicey: sportsbook cash-out, read 16 September 2026",
+        "url": "https://help.dicey.com/en/articles/15892292-how-to-cashout-your-sports-bet"
+      },
+      {
+        "label": "Duel: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://duel.com/policies/sports-betting-rules"
+      },
+      {
+        "label": "Duelbits: sportsbook cash-out, read 16 September 2026",
+        "url": "https://help.duelbits.com/en/articles/6505340-cash-out"
+      },
+      {
+        "label": "Dustbit: sportsbook cash-out, read 16 September 2026",
+        "url": "https://dustbit.com/legal/sportsbook-rules"
+      },
+      {
+        "label": "Flush: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://flush.com/terms-sports/"
+      },
+      {
+        "label": "FortuneJack: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://fortunejack.com/faq/terms_and_conditions"
+      },
+      {
+        "label": "Gamba: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://help.gamba.com/en/articles/14884430-sports-betting-limits"
+      },
+      {
+        "label": "Gamdom: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://help.gamdom.com/en/articles/13238563-sports-betting-how-to-bet-key-details-features"
+      },
+      {
+        "label": "Goated: sportsbook cash-out, read 16 September 2026",
+        "url": "https://www.goated.com/policies/sports"
+      },
+      {
+        "label": "Housebets: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://www.housebets.com/legal/sportsbook-rules"
+      },
+      {
+        "label": "JackpotBet: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://jackpot.bet/assets/legal/sport-settlement-rules.pdf"
+      },
+      {
+        "label": "MetaWin: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://metawin.com/terms-and-conditions/"
+      },
+      {
+        "label": "Qzino: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://qzino.tech/docs/Qzino_Sports_Betting_Rules.pdf"
+      },
+      {
+        "label": "Rainbet: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://rainbet.com/sportsbook-rules"
+      },
+      {
+        "label": "Razed: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://www.razed.com/policy/sports-terms/"
+      },
+      {
+        "label": "Rollbit: sportsbook cash-out, read 16 September 2026",
+        "url": "https://help.rollbit.com/en/articles/6221249-why-is-cashout-not-available"
+      },
+      {
+        "label": "Roobet: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://roobet.com/sportsbook-policy"
+      },
+      {
+        "label": "Shock: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://www.shock.com/policies/sportsbook"
+      },
+      {
+        "label": "Shuffle: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://shuffle.com/info/sports"
+      },
+      {
+        "label": "Solcasino: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://docs.solcasino.io/rules-and-conditions/sportsbook-terms-and-conditions"
+      },
+      {
+        "label": "Spartans: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://spartans.com/help-center/sportsbook-rules-odds88"
+      },
+      {
+        "label": "Sportsbet.io: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://sportsbet.io/help-centre/help-getting-started/help-getting-started-my-bets/sports-maximum-winnings"
+      },
+      {
+        "label": "Stake: sportsbook maximum payout, read 16 September 2026",
+        "url": "https://stake.com/policies/racing-rules"
+      },
+      {
+        "label": "Thrill: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://thrill.com/policies/sports-rules"
+      },
+      {
+        "label": "Toshibet: sportsbook cash-out, read 18 September 2026",
+        "url": "https://toshi.bet/sports"
+      },
+      {
+        "label": "Wager.com: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://wager.com/policy/term-and-conditions/"
+      },
+      {
+        "label": "Winna: sportsbook maximum payout, read 18 September 2026",
+        "url": "https://winna.com/sports-terms"
+      },
+      {
+        "label": "Yeet: sportsbook cash-out, read 16 September 2026",
+        "url": "https://help.yeet.com/en/articles/16973186-yeet-boost"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/sportsbook-margin-explained",
+        "label": "Sportsbook margin, explained",
+        "hint": "How much the odds take before you win anything."
+      },
+      {
+        "href": "/sportsbooks",
+        "label": "Crypto sportsbooks compared",
+        "hint": "Every sportsbook we cover, with its rules and sources."
+      },
+      {
+        "href": "/guides/bankroll-separation",
+        "label": "Keeping gambling money separate",
+        "hint": "A simple way to cap what you can lose."
+      }
+    ]
+  },
+  "churchill-downs-sells-del-lago-terre-haute-clairvest": {
+    "published": "2026-12-28",
+    "contentType": "news",
+    "key": [
+      "Churchill Downs Incorporated (CDI) announced on 23 December 2026 that it has agreed to sell two casinos to private equity funds managed by Clairvest Group Inc.",
+      "del Lago Resort & Casino in Waterloo, New York, is being sold for $500 million in cash and Terre Haute Casino Resort in Terre Haute, Indiana, for $440 million, $940 million in all, both subject to customary purchase price adjustments.",
+      "The deals are expected to close in 2027, subject to customary regulatory approvals and other closing conditions."
+    ],
+    "body": [
+      "Churchill Downs Incorporated (CDI) has agreed to sell two of its regional casinos to private equity funds managed by Clairvest Group Inc. It announced the agreements on 23 December 2026.",
+      "## The two sales",
+      "del Lago Resort & Casino in Waterloo, New York, is being sold for $500 million in cash. Terre Haute Casino Resort in Terre Haute, Indiana, is being sold for $440 million in cash. Both prices are subject to customary purchase price adjustments, and together they come to $940 million.",
+      "CDI's board has approved both transactions. They are expected to close in 2027, subject to customary regulatory approvals and other closing conditions. The two deals are independent: neither depends on the other being completed.",
+      "## What CDI says it will do with the money",
+      "CDI says it will use the proceeds for general corporate purposes, which may include paying down debt, buying back shares, targeted investment to support Churchill Downs Racetrack, and other opportunities. Its chief executive, Bill Carstanjen, called the sales a step toward unlocking the value of the company's regional gaming assets.",
+      "The announcement does not say whether staff, licences or property arrangements change hands with the businesses, and it gives no other financial figures for the two casinos. Macquarie Capital is CDI's financial adviser and Wachtell, Lipton, Rosen & Katz its legal adviser."
+    ],
+    "sources": [
+      {
+        "label": "Churchill Downs Incorporated: agreements to sell Terre Haute Casino Resort and del Lago Resort & Casino to Clairvest Group Inc. for $940 million (23 December 2026)",
+        "url": "https://ir.churchilldownsincorporated.com/news-releases/news-release-details/churchill-downs-incorporated-announces-agreements-sell-terre"
+      }
+    ],
+    "next": [
+      {
+        "href": "/us-casinos",
+        "label": "US casinos",
+        "hint": "Where online casino play is legal in the US, state by state."
+      },
+      {
+        "href": "/legal/us",
+        "label": "US gambling law",
+        "hint": "Each state's regulator and its sources."
+      },
+      {
+        "href": "/guides/bankroll-separation",
+        "label": "Keeping gambling money separate",
+        "hint": "A simple way to cap what you can lose."
+      }
+    ]
+  },
+  "stake-engine-top-100-week-to-28-december-2026": {
+    "published": "2026-12-28",
+    "key": [
+      "Between our reads on 21 and 28 December, 16 games entered Engine's top 100 by 30-day turnover and 16 left it. Three more came and went within the week: Mayan Gate, Rack City Baddies and Joe.",
+      "Keno Xtreme (Degen Lab), second every morning from 21 to 24 December, was sixth on the 25th, 33rd on the 26th and is 34th now. Its 30-day turnover reads about $13 million, against about $782 million a week ago.",
+      "Lazy Santa (Paperclip Gaming) climbed from 60th to 17th and Santa Paws (Valkyrie) from 67th to 31st. Pharaoh's Curse (Paperclip Gaming), released on 24 December, entered at 81st on the 27th and was 18th a day later.",
+      "Waylanders Forge kept first place, with about $979 million of turnover in 30 days. Odins Vault, now second, took about $135 million."
+    ],
+    "body": [
+      "Engine is the platform behind the Engine category on Stake: independent creators build games, Engine reviews them, and Stake launches the ones that pass. Engine publishes a live ranking of its games by turnover over the past 30 days, and we read it every morning for our Engine Slots list. This round-up compares our read on 21 December with the one on 28 December. Turnover is the total staked on a game, not what it won or lost.",
+      "## Who came in",
+      "Sixteen games are in this week's list that weren't there on 21 December. Fifteen were released in December and one, Gator Bites (Colorful Play), on 28 November. The highest newcomer is **Pharaoh's Curse** (Paperclip Gaming): released on 24 December, it entered at 81st on the 27th and was 18th on the 28th, with about $22 million of 30-day turnover.",
+      "The other 15 sit between 78th and 100th: Ganja Snail Xmas MatchWin™ and Submission (both Donut Gaming), Gingy House (Butter), Sticky Sweets 2 (Phantom Interactive), Christmas Presents (Meta Gaming), Max Ways, Sugar Rift MatchWin™ and Gator Bites (all Colorful Play), Tiamat (Terminal Games), No Good Nick (Bad Decision Gaming), Devil's Diary (Titan Gaming), Goat God (Twist Gaming), Oni Drop (One Tick Gaming), Snippet (Valkyrie) and Gargoyles (Creative City). No Good Nick came and went last week; it came back on 23 December.",
+      "Twelve of the 16 list a 96.7% RTP on Engine, the top of the 96.0% to 96.7% range its rules require; Max Ways, Sugar Rift MatchWin™ and Gator Bites list 96.11% and Devil's Diary 96.01%. Five list a 50,000x max win. These are Engine's figures. Of the newcomers, we've read Stake's own game page for Sugar Rift MatchWin™ so far, and it shows 96.11%.",
+      "Sixteen left. Three were Paperclip Gaming games: **Kraken Slayer** (61st on 21 December), **Dragonspire MatchWin™** and **Berserk**. Donut Gaming lost three as well: **Novarado**, **Soul Slayer** and **Retail Rampage**. The others were Chocolate 98 (Creative City), Final Impact (Bad Decision Gaming), Chonk (Titan Gaming), Da Elfs and Racing Snail (both Butter), Christmas King (Xposed Studios), Welcome To Miami (Twist Gaming), SLAIN (Colorful Play), Hidden Pond (Meta Gaming) and Immortal (Terminal Games). Their pages here stay up.",
+      "Three games came and went within the week: **Mayan Gate** (Uppercut Gaming) was in from 22 to 26 December, **Rack City Baddies** (Donut Gaming) on four mornings between the 22nd and the 26th, and **Joe** (Black Coffee Studios) only on the 27th.",
+      "## Who climbed, and who fell",
+      "**Keno Xtreme** (Degen Lab) held second from 21 to 24 December, was sixth on the 25th and 33rd on the 26th, and reads 34th today. Its 30-day turnover is now about $13 million, against about $782 million on 21 December. Engine's ranking doesn't say why a game moves, and we don't guess.",
+      "**Lazy Santa** (Paperclip Gaming) rose every morning, from 60th to 17th, and **Santa Paws** (Valkyrie) from 67th to 31st. **Gummy Zap** (Spinify) went from 84th to 54th, **Super Team** (Meta Gaming) from 51st to 32nd and **Viking Dash** (One Tick Gaming) from 52nd to 36th. Besides Keno Xtreme, the biggest falls among games still in the list were **Bearclaw** (Terminal Games), from 40th to 76th, **chop** (Twist Gaming), from 45th to 75th, **Fat Stacks** (JUNKIE STUDIOS), from 69th to 91st, and **Sieged** (Meta Gaming), from 27th to 46th.",
+      "In the top ten, Keno Xtreme and **Candy Swipe MatchWin™** (Coreffect Interactive, now 11th) dropped out, and **Xmas Xpand** (Paperclip Gaming) and **Arch Angel** (Donut Gaming) moved in at 5th and 8th. **Waylanders Forge** (Valkyrie) stayed first, with about $979 million of turnover in 30 days, against about $1.57 billion a week ago. **Odins Vault** (Valkyrie) moved up to second, with about $135 million.",
+      "## Christmas in the list",
+      "Six games with Christmas or Santa in the name are in this week's 100: **Xmas Xpand** (5th, up from 15th), **Lazy Santa** (17th), **Santa Paws** (31st), **Santa Vs Kramp** (Due slots, 38th, up from 48th), **Ganja Snail Xmas MatchWin™** (78th) and **Christmas Presents** (83rd). Da Elfs and Christmas King, in last week's list, have left it.",
+      "## Who makes the list",
+      "Valkyrie has 19 of the 100 games, up from 18, Paperclip Gaming 13, down from 15, Donut Gaming 7, down from 8, and Colorful Play 5. Across Engine as a whole, its insights page reports $3.7 billion of turnover from 28 November to 27 December, against $5 billion for 21 November to 20 December. It reports 775,400 unique players, up from 751,900, and 14,196 games played, up from 12,862. It counts 3,245 publishers, up from 3,002 a week earlier. These are Engine's own figures; we can't check them independently.",
+      "Where Stake lists an RTP we've read it from Stake's game page: 50 of this week's 100, of which 34 show 96.70%, 5 show 97.70% and 5 show 96.00%. Each game in the list has its own page here with Engine's figures, the bet range and the free demo where Engine offers one."
+    ],
+    "sources": [
+      {
+        "label": "Engine insights: games ranked by turnover over the past 30 days (feed read daily, 21 to 28 December 2026)",
+        "url": "https://stake-engine.com/api/insights/games?size=1000&sort=turnover&time=past30Days"
+      },
+      {
+        "label": "Engine insights: platform totals",
+        "url": "https://stake-engine.com/insights"
+      },
+      {
+        "label": "Stake: Lazy Santa game page (RTP listed by Stake)",
+        "url": "https://stake.com/casino/games/paperclip-lazy-santa"
+      }
+    ],
+    "next": [
+      {
+        "href": "/slots/stake-engine",
+        "label": "Engine Slots",
+        "hint": "Today's top 100, with the RTP Stake lists for each game and where else it runs."
+      },
+      {
+        "href": "/guides/what-is-stake-engine",
+        "label": "What is Stake Engine?",
+        "hint": "How its games are made, reviewed and paid for, from Engine's own rules."
+      },
+      {
+        "href": "/casinos/stake",
+        "label": "Stake review",
+        "hint": "Rakeback, withdrawals and licence, each from Stake's own pages."
+      }
+    ]
   }
 }

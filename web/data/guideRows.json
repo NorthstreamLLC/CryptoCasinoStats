@@ -1,5 +1,45 @@
 [
   {
+    "slug": "stake-engine-top-100-week-to-28-december-2026",
+    "title": "Stake Engine top 100, week to 28 December: Keno Xtreme drops from second to 34th, and 16 games are in",
+    "mono": "SE",
+    "tint": "#FF7EB6",
+    "standfirst": "A week of Engine's turnover ranking, read every morning: which games came in, which fell out, which climbed, and how far last week's second-placed game dropped.",
+    "category": "Slots",
+    "readMins": 4,
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "churchill-downs-sells-del-lago-terre-haute-clairvest",
+    "title": "Churchill Downs agrees to sell two casinos to Clairvest funds for $940 million",
+    "mono": "CD",
+    "tint": "#6FB7FF",
+    "standfirst": "Churchill Downs Incorporated is selling del Lago Resort & Casino in New York and Terre Haute Casino Resort in Indiana. Both deals still need regulatory approval and are expected to close in 2027.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "crypto-sportsbook-maximum-payouts",
+    "title": "Crypto sportsbook maximum payouts: how much a winning bet can actually pay",
+    "mono": "MP",
+    "tint": "#FFC531",
+    "standfirst": "A big accumulator only pays what the sportsbook's cap allows. We read the winnings caps and cash-out rules of 37 crypto casino sportsbooks, from $100,000 a day to €1,000,000 a bet.",
+    "category": "Betting",
+    "readMins": 6,
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "crypto-casino-minimum-deposits",
+    "title": "Crypto casino minimum deposits: how little you can start with, coin by coin",
+    "mono": "MD",
+    "tint": "#57E39A",
+    "standfirst": "Some crypto casinos take a cent, some want $50 for the same coin on the wrong network, and some keep a deposit that falls short. We read the minimums off the terms and help pages of 42 crypto casinos.",
+    "category": "Crypto",
+    "readMins": 6,
+    "updated": "2026-12-24"
+  },
+  {
     "slug": "britain-gambling-sponsorship-ban-august-2027",
     "title": "Britain plans August 2027 sponsorship ban for gambling firms without a British licence",
     "mono": "GB",
