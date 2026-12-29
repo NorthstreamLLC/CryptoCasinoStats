@@ -3001,18 +3001,20 @@
     "published": "2026-12-25",
     "contentType": "news",
     "key": [
-      "The notice covers both sends and receives on SEIEVM.",
-      "Coinbase posted the notice on December 24 at 5:01 p.m. Pacific time."
+      "Coinbase first posted the incident on December 24 at 5:01 pm Pacific time.",
+      "The resolution notice appeared on December 27 at 9:28 pm Pacific time.",
+      "Coinbase said buying, selling and fiat transfers were unaffected."
     ],
     "body": [
-      "Coinbase said customers could neither send nor receive assets on the network it identifies as SEIEVM. The company listed the incident as under investigation when checked on the morning of December 25 in New York.",
-      "## Trading and transfers have different status",
-      "Coinbase said buying and selling remained available. It also excluded fiat deposits and withdrawals from the incident. That distinction matters for anyone who can see a balance and trade on the exchange but cannot move the asset to another wallet.",
-      "The notice was posted at 8:01 p.m. Eastern time on December 24. It did not specify when the interruption began, identify the cause or give an estimated restoration time. Its scope is limited to Coinbase services on the named network."
+      "Coinbase has closed the incident that prevented customers from sending and receiving funds on the SEIEVM network. Its resolution notice appeared at 9:28 pm Pacific time on December 27, or 12:28 am on December 28 in New York.",
+      "The first public alert went up on December 24 at 5:01 pm Pacific time. The notices were 76 hours and 27 minutes apart. Coinbase did not give a separate time for the start of the disruption.",
+      "## Which services were affected?",
+      "Coinbase identified transfers in both directions on SEIEVM. Customers could still buy and sell, and the company said deposits and withdrawals in fiat currency were unaffected.",
+      "The closing update gives no cause for the interruption or separate timetable for any individual transfers that were pending."
     ],
     "sources": [
       {
-        "label": "Coinbase issues SEIEVM incident notice",
+        "label": "Coinbase incident history with December 27 resolution",
         "url": "https://status.coinbase.com/incidents/nvdtd2pb84tw"
       }
     ]

@@ -61,13 +61,13 @@
   },
   {
     "slug": "coinbase-seievm-sends-receives",
-    "title": "Coinbase reports SEIEVM transfers unavailable in both directions",
+    "title": "Coinbase closes SEIEVM transfer incident after three days",
     "mono": "CB",
     "tint": "#6FB7FF",
-    "standfirst": "Coinbase said customers could still buy and sell assets and move fiat funds while it investigated the disruption.",
+    "standfirst": "Coinbase marked the incident resolved on December 27 Pacific time. The disruption affected both incoming and outgoing transfers on the SEIEVM network.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   {
     "slug": "curacao-register-23-december-2026",
