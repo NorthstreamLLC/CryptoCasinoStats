@@ -1,5 +1,125 @@
 [
   {
+    "slug": "singapore-police-tether-usdt-recovery",
+    "title": "Singapore police say they recovered 3.84 million USDT with Tether’s help",
+    "mono": "SG",
+    "tint": "#6FB7FF",
+    "standfirst": "Singapore police traced stolen assets through several wallets and networks to a single wallet holding USDT. Officers said they recovered about 96% of the reported loss.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-25"
+  },
+  {
+    "slug": "new-jersey-kalshi-supreme-court-january-conference",
+    "title": "New Jersey’s Kalshi petition goes on the Supreme Court’s January 8 conference list",
+    "mono": "NJ",
+    "tint": "#6FB7FF",
+    "standfirst": "New Jersey wants the justices to decide how much authority states have over sports event contracts. Kalshi says federal rulemaking gives the Court a reason to wait.",
+    "category": "Law",
+    "readMins": 2,
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "ethereum-january-2027-validator-update",
+    "title": "Ethereum sets January 7 deadline for consensus software update",
+    "mono": "ETH",
+    "tint": "#6FB7FF",
+    "standfirst": "The planned mainnet change temporarily pauses automatic attester penalties for conflicting votes. The Ethereum Foundation says ordinary users need take no action.",
+    "category": "Crypto",
+    "readMins": 2,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "digiplus-philippines-2027-games-plan",
+    "title": "DigiPlus targets 60 localised slots in its 2027 game plan",
+    "mono": "PH",
+    "tint": "#6FB7FF",
+    "standfirst": "The Philippine operator has outlined a 100-game target across BingoPlus, ArenaPlus and GameZone for 2027.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "bwin-austria-casino-pause-december-2026",
+    "title": "Bwin sets December 30 deadline for Austrian casino bonuses",
+    "mono": "AT",
+    "tint": "#6FB7FF",
+    "standfirst": "Bwin says Austrian customers will retain access to their balances when it pauses real-money casino play. Casino bonuses have a separate deadline.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "argentina-online-gambling-google-ads-december-2026",
+    "title": "Google Ads closes online gambling certification for Argentina",
+    "mono": "AR",
+    "tint": "#6FB7FF",
+    "standfirst": "Google says its December 23 advertising change also covers content that promotes online gambling to people in Argentina.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "tabcorp-betmakers-accc-phase-two-review",
+    "title": "Why the ACCC sent Tabcorp’s BetMakers deal to a second review",
+    "mono": "AU",
+    "tint": "#6FB7FF",
+    "standfirst": "Australia’s competition regulator wants to know what would happen if Tabcorp controlled software and data used by competing wagering firms.",
+    "category": "Betting",
+    "readMins": 1,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "pagcor-minimum-guaranteed-fees-july-2027",
+    "title": "PAGCOR extends first fee period through June 2027",
+    "mono": "PH",
+    "tint": "#6FB7FF",
+    "standfirst": "The Philippine regulator has set July 1, 2027 as the start of a higher minimum fee schedule for gaming system administrators.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "curacao-supplier-licensing-registration-december-2026",
+    "title": "Curaçao sets out who qualifies for supplier enforcement relief",
+    "mono": "CW",
+    "tint": "#6FB7FF",
+    "standfirst": "The Curaçao Gaming Authority set December 24 as the start of two supplier obligations. Its guidance treats local licensing and registration separately.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "curacao-register-28-december-2026",
+    "title": "Curaçao’s register lists two more rows under assessment as licence count holds at 670",
+    "mono": "CW",
+    "tint": "#6FB7FF",
+    "standfirst": "The December 28 edition lists 671 rows and 670 distinct licence numbers. Two previously blank status fields now show assessments in progress.",
+    "category": "Law",
+    "readMins": 2,
+    "updated": "2026-12-29"
+  },
+  {
+    "slug": "crypto-casino-vip-programmes-compared",
+    "title": "Crypto casino VIP programmes compared: how you climb, what counts, and whether you can fall",
+    "mono": "VP",
+    "tint": "#B284FF",
+    "standfirst": "Every crypto casino has a VIP ladder, but they count bets differently, pay at different points and don't all let you keep your level. We read the VIP pages of 44 crypto casinos.",
+    "category": "Bonuses",
+    "readMins": 6,
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "crypto-sportsbook-welcome-bonuses",
+    "title": "Crypto sportsbook welcome bonuses: most don't have one, and the rest need reading closely",
+    "mono": "SB",
+    "tint": "#FFC531",
+    "standfirst": "Only six of 39 crypto casino sportsbooks we cover offer a welcome bonus made for sports. We read the offer, wagering, minimum odds and time limit at each, from its own pages.",
+    "category": "Betting",
+    "readMins": 6,
+    "updated": "2026-12-28"
+  },
+  {
     "slug": "stake-engine-top-100-week-to-28-december-2026",
     "title": "Stake Engine top 100, week to 28 December: Keno Xtreme drops from second to 34th, and 16 games are in",
     "mono": "SE",
@@ -51,13 +171,13 @@
   },
   {
     "slug": "kraken-onyxcoin-xcn-ethereum-deposits",
-    "title": "Kraken disables Onyxcoin deposits on Ethereum",
-    "mono": "KR",
+    "title": "Kraken closes Onyxcoin deposit incident on Ethereum",
+    "mono": "XCN",
     "tint": "#6FB7FF",
-    "standfirst": "Kraken temporarily disabled XCN deposits and opened an investigation on December 24. The notice covers a specific funding route.",
+    "standfirst": "Kraken marked its XCN deposit incident resolved on December 28 after monitoring a fix for 57 minutes.",
     "category": "Crypto",
-    "readMins": 1,
-    "updated": "2026-12-25"
+    "readMins": 2,
+    "updated": "2026-12-29"
   },
   {
     "slug": "coinbase-seievm-sends-receives",

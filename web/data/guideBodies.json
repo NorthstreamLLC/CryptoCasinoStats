@@ -3023,18 +3023,20 @@
     "published": "2026-12-25",
     "contentType": "news",
     "key": [
-      "Kraken identifies the affected asset and network as Onyxcoin on Ethereum.",
-      "The notice concerns incoming deposits."
+      "Kraken first reported the Ethereum deposit interruption on December 24.",
+      "The exchange announced a fix at 15:16 UTC on December 28.",
+      "Kraken marked the incident resolved at 16:13 UTC the same day."
     ],
     "body": [
-      "Kraken temporarily disabled deposits of Onyxcoin, which trades under the ticker XCN, on Ethereum. The exchange posted its notice at 13:48 UTC on December 24 and still listed the issue as under investigation at the December 25 morning check.",
-      "## What Kraken confirmed",
-      "The incident title uses the name Onyx, while the affected service entry identifies Onyxcoin and the Ethereum network. The exchange explicitly describes deposits as disabled, a distinction that could be missed by a reader looking only at the performance warning in the heading.",
-      "Kraken did not specify a cause or a time for reopening deposits. The notice makes no statement about the availability of XCN withdrawals or trading, or the status of other tokens on Ethereum."
+      "Kraken has closed the incident that temporarily disabled deposits of Onyxcoin, known as XCN, over Ethereum. The exchange marked the issue resolved on December 28 at 16:13 UTC.",
+      "The first alert appeared on December 24 at 13:48 UTC. Kraken reported a fix four days later and spent 57 minutes monitoring it before closing the incident.",
+      "## What the notice covers",
+      "Kraken identified the affected service as Onyxcoin funding on Ethereum and described a deposit interruption. The notice gives no indication that the restriction extended to withdrawals or to all assets using Ethereum.",
+      "The exchange gave no cause for the interruption and no timetable for crediting any individual deposit. The timestamps document the public updates rather than the precise period each customer experienced."
     ],
     "sources": [
       {
-        "label": "Kraken posts XCN deposit suspension",
+        "label": "Kraken Onyxcoin incident and resolution",
         "url": "https://status.kraken.com/incidents/4z1jmkk2mxnx"
       }
     ]
@@ -3579,6 +3581,691 @@
         "href": "/casinos/stake",
         "label": "Stake review",
         "hint": "Rakeback, withdrawals and licence, each from Stake's own pages."
+      }
+    ]
+  },
+  "crypto-sportsbook-welcome-bonuses": {
+    "published": "2026-12-28",
+    "data": "sports-bonuses",
+    "key": [
+      "Only six of the 39 crypto casino sportsbooks we cover have a welcome offer made for sports: Sportsbet.io, Dicey, Vave, Razed, 500 Casino and FortuneJack.",
+      "Seventeen, including Stake, Roobet, Gamdom and BC.Game, run rotating sports promotions instead of a fixed welcome offer.",
+      "At several casinos the welcome bonus can't be used on sports at all, or blocks sports betting while it's active: Gamdom, JackpotBet, Cybet, Yeet and Shock.",
+      "Where there is a sports bonus, the terms vary widely: Sportsbet.io wants 25× wagering in 7 days at odds of 1.50, Dicey 15× the deposit plus the bonus at 1.5 with no time limit stated."
+    ],
+    "body": [
+      "A casino's welcome bonus is usually built for slots. Whether it works on the sportsbook, and on what terms, is a separate question that the headline rarely answers. Below is what 39 crypto casino sportsbooks say about their sports offers, read from their own promotions pages, bonus terms and sports rules in September 2026 (Shuffle's offer re-read on 20 October). Every casino's wording is in the table at the end, linked to the page it came from.",
+      "## Most have no sports welcome offer",
+      "Seventeen of the 39 say, in effect, that they run rotating sports promotions rather than one fixed welcome offer: Roobet, Stake, BC.Game, Gamdom, Duelbits, Rainbet, Winna, Thrill, Goated, Yeet, Gamba, Acebet, HouseBets, Toshibet, Flush, Dustbit and 1win. What's on offer changes week to week, so their promotions page is the only place to check.",
+      "Several others have none at all. MetaWin has no welcome bonus of any kind. Wager.com's promotions page lists only Refer a Friend and VIP Transfer. Duel offers no bonus-style sports promotions by design and pays every sports bet instant rakeback worth 50% of the house edge instead.",
+      "## Where the casino bonus doesn't reach the sportsbook",
+      "At some casinos, taking the casino welcome bonus shuts you out of sports betting, or the bonus simply can't be used there. Gamdom says sports betting is unavailable while its first-deposit bonus is active. JackpotBet says you cannot bet on the sportsbook with a currency that has an active deposit-bonus rollover. Cybet's bonus coins can't be used on the sportsbook, live casino or game shows. Yeet's 100% first deposit bonus excludes sports bets, and Shock's welcome bonus doesn't list sports among the categories its rollover balance can be played on.",
+      "## The six sports welcome offers",
+      "**Sportsbet.io** has a sports version of its Champions Welcome Bonus: 100% of the first deposit, up to 300 USDT, chosen in Rewards before you deposit. It needs 25× wagering within 7 days, at odds of 1.50 or more, and the whole deposit stays locked until the bonus is wagered or forfeited. Winnings are capped at 3,000 USDT.",
+      "**Dicey** offers 100% of the first qualifying deposit up to $1,000. Wagering is 15× the deposit plus the bonus at odds of 1.5 or more, and the deposit itself must also be wagered once. Its terms give no time limit.",
+      "**Vave** offers 100% up to 1 BTC, paid in instalments as you wager, at minimum odds of 1.7 within 30 days. The wagering multiplier is shown only on the bonus card once you have an account. Winnings from deposit bonuses are capped at 10,000 USDT.",
+      "**Razed** gives a $50 free bet after a first deposit of $50 and a set amount of sports betting at odds of 1.50 or more. Its own page disagrees on that amount: its terms and FAQ say $250, its feature list says $500.",
+      "**500 Casino**'s Sportsbook Welcome Package is a 300% rakeback boost on the first eligible deposit, up to $15,000, plus a free bet matching the deposit up to $500, to be placed at odds between 1.6 and 6. **FortuneJack** advertises a 100% Sports Welcome Bonus paid as a free bet; its current promotions page states no cap.",
+      "## General bonuses that count on sports",
+      "A few casino-wide bonuses can be wagered on sports. Degen's 100% first deposit bonus up to $1,500 counts sports wagers at odds of 1.30 or more toward its 30× (deposit plus bonus) rollover, with a $10 maximum bet and no time limit. Shuffle's first deposit bonuses count sportsbook bets at minimum odds of 1.30, with a $10 maximum bet and 30 days to finish, unless a promotion says otherwise. Cloudbet's Welcome Package covers casino and sports: up to $2,500 in cash drops and 10% rakeback over the first 30 days, with no rollover on the rewards.",
+      "## Standing features instead of bonuses",
+      "Many sportsbooks lean on standing features rather than a sign-up offer. Rollbit and Rainbet pay football bets as winners once the backed team goes two goals up, on the leagues each one lists, and Duelbits has its own \"2 Up, You're Up\" early payouts on tagged football markets. BC.Game's Comboboost raises multi-bet winnings by 1.01x for 2 selections up to 2x for 20, with each selection at odds of 1.50 or more. CoinCasino's ACCA Boost Club adds up to 40% to accumulator winnings. These need no deposit bonus, but each has its own rules on which markets and bets qualify."
+    ],
+    "sources": [
+      {
+        "label": "1win: sports offer, read 17 September 2026",
+        "url": "https://1win.com/bonuses"
+      },
+      {
+        "label": "500 Casino: sports offer, read 17 September 2026",
+        "url": "https://help.500.casino/en/articles/9239792-how-does-the-new-welcome-package-work"
+      },
+      {
+        "label": "Acebet: sports offer, read 18 September 2026",
+        "url": "https://acebet.co/race/4"
+      },
+      {
+        "label": "BC.Game: sports offer, read 18 September 2026",
+        "url": "https://bc.game/help/terms-sports"
+      },
+      {
+        "label": "BetFury: sports offer, read 16 September 2026",
+        "url": "https://bf1.io/promo/sports-bonuses"
+      },
+      {
+        "label": "Cloudbet: sports offer, read 17 September 2026",
+        "url": "https://www.cloudbet.com/en/support/articles/103253-how-do-i-claim-my-welcome-package"
+      },
+      {
+        "label": "CoinCasino: sports offer, read 18 September 2026",
+        "url": "https://www.coincasino.com/en/promotions"
+      },
+      {
+        "label": "Cybet: sports offer, read 17 September 2026",
+        "url": "https://guidebook.cybet.com/deposit-bonus/"
+      },
+      {
+        "label": "Degen: sports offer, read 17 September 2026",
+        "url": "https://help.degen.com/en/articles/15558569-unlock-up-to-1-500-on-your-first-deposit"
+      },
+      {
+        "label": "Dicey: sports offer, read 17 September 2026",
+        "url": "https://help.dicey.com/en/articles/16182871-how-does-the-sports-welcome-bonus-work"
+      },
+      {
+        "label": "Duel: sports offer, read 18 September 2026",
+        "url": "https://duel.com/wtf-duel"
+      },
+      {
+        "label": "Duelbits: sports offer, read 17 September 2026",
+        "url": "https://duelbits.com/en/promotions"
+      },
+      {
+        "label": "Dustbit: sports offer, read 17 September 2026",
+        "url": "https://dustbit.com/promotions"
+      },
+      {
+        "label": "Flush: sports offer, read 18 September 2026",
+        "url": "https://flush.com/special-bets/"
+      },
+      {
+        "label": "FortuneJack: sports offer, read 16 September 2026",
+        "url": "https://fortunejack.com/promotions"
+      },
+      {
+        "label": "Gamba: sports offer, read 17 September 2026",
+        "url": "https://gamba.com/promotions"
+      },
+      {
+        "label": "Gamdom: sports offer, read 17 September 2026",
+        "url": "https://help.gamdom.com/en/articles/16108950-deposit-bonus-guide"
+      },
+      {
+        "label": "Goated: sports offer, read 18 September 2026",
+        "url": "https://www.goated.com/sports"
+      },
+      {
+        "label": "Housebets: sports offer, read 17 September 2026",
+        "url": "https://help.housebets.com/en/articles/822179-does-housebets-offer-sports-bonuses"
+      },
+      {
+        "label": "JackpotBet: sports offer, read 17 September 2026",
+        "url": "https://help.jackpot.bet/en/articles/9607235-deposit-bonuses-terms-conditions"
+      },
+      {
+        "label": "MetaWin: sports offer, read 17 September 2026",
+        "url": "https://help.metawin.com/en/articles/13848305-are-there-any-bonuses-available-outside-of-metamax-rewards-and-onsite-promotions-on-metawin"
+      },
+      {
+        "label": "Qzino: sports offer, read 17 September 2026",
+        "url": "https://qzino.ai/blog/bonus-balance-terms-and-conditions"
+      },
+      {
+        "label": "Rainbet: sports offer, read 18 September 2026",
+        "url": "https://help.rainbet.com/en/articles/15266539-promotions"
+      },
+      {
+        "label": "Razed: sports offer, read 17 September 2026",
+        "url": "https://www.razed.com/promotions/"
+      },
+      {
+        "label": "Rollbit: sports offer, read 18 September 2026",
+        "url": "https://blog.rollbit.com/soccer-2-up-early-payout-2/"
+      },
+      {
+        "label": "Roobet: sports offer, read 17 September 2026",
+        "url": "https://roobet.com/promotions"
+      },
+      {
+        "label": "Shock: sports offer, read 17 September 2026",
+        "url": "https://www.shock.com/policies/bonus-terms"
+      },
+      {
+        "label": "Shuffle: sports offer, read 20 October 2026",
+        "url": "https://shuffle.com/promotions"
+      },
+      {
+        "label": "Solcasino: sports offer, read 17 September 2026",
+        "url": "https://docs.solcasino.io/rules-and-conditions/free-sports-bet-promotion"
+      },
+      {
+        "label": "Spartans: sports offer, read 17 September 2026",
+        "url": "https://spartans.com/promotions/9fec46a5-3a1b-4ab0-9736-6c5d91309971"
+      },
+      {
+        "label": "Sportsbet.io: sports offer, read 17 September 2026",
+        "url": "https://sportsbet.io/promotions/2025-04-welcome-champion"
+      },
+      {
+        "label": "Stake: sports offer, read 17 September 2026",
+        "url": "https://stake.com/promotions"
+      },
+      {
+        "label": "Thrill: sports offer, read 17 September 2026",
+        "url": "https://intercom.help/thrill/en/"
+      },
+      {
+        "label": "Toshibet: sports offer, read 18 September 2026",
+        "url": "https://toshi.bet/sports"
+      },
+      {
+        "label": "Vave: sports offer, read 17 September 2026",
+        "url": "https://vave.com/promotions"
+      },
+      {
+        "label": "Wager.com: sports offer, read 17 September 2026",
+        "url": "https://wager.com/promotions/"
+      },
+      {
+        "label": "Whale.io: sports offer, read 17 September 2026",
+        "url": "https://whale.io/terms-and-conditions"
+      },
+      {
+        "label": "Winna: sports offer, read 17 September 2026",
+        "url": "https://winna.com/promotions"
+      },
+      {
+        "label": "Yeet: sports offer, read 17 September 2026",
+        "url": "https://help.yeet.com/en/articles/13464278-deposit-bonus-faqs"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-sportsbook-maximum-payouts",
+        "label": "Sportsbook maximum payouts",
+        "hint": "How much a winning bet can actually pay, casino by casino."
+      },
+      {
+        "href": "/guides/reading-wagering-requirements",
+        "label": "Reading wagering requirements",
+        "hint": "What 25× or 15× actually asks you to bet."
+      },
+      {
+        "href": "/sportsbooks",
+        "label": "Crypto sportsbooks compared",
+        "hint": "Every sportsbook we cover, with its rules and sources."
+      }
+    ]
+  },
+  "crypto-casino-vip-programmes-compared": {
+    "published": "2026-12-28",
+    "data": "vip-levels",
+    "key": [
+      "Most crypto casinos rank you by how much you wager, but not every bet counts the same: BetFury counts sports wagers three times, while FortuneJack counts sports at half the rate of slots and Betplay doesn't count sports at all.",
+      "Many say your level is kept once reached, among them Cloudbet, 7Bit and MetaWin. mBit says its Stellar Club is reviewed monthly, with possible downgrades.",
+      "The top of the VIP programme is often by invitation: Roobet's VIP Club and Sportsbet.io's VIP Clubhouse are invite-only, and Gamdom runs a separate invitation-only VIP programme alongside its public levels.",
+      "Rank-up rewards differ in kind as well as size: MetaWin's Rank Up Reward replaces the previous one rather than stacking, and Gamdom's must be claimed by hand."
+    ],
+    "body": [
+      "Almost every crypto casino has a VIP or loyalty ladder, and the headline perks look alike: rakeback, weekly and monthly bonuses, a host at the top. The differences are in the detail: which bets move you up, whether you can slip back down, and how the rewards are paid. Below is what 44 crypto casinos say about their programmes, read from their own VIP, rewards and loyalty pages, mostly in September 2026 with some re-read in October. Each casino's own wording is in the table at the end, linked to the page it came from. Rakeback itself is covered in our cashback and reloads guide, and moving your status from another casino in our VIP transfer guide.",
+      "## How long the ladder is",
+      "The ladders vary from a handful of steps to dozens. Stake has fifteen levels by points wagered, from Bronze at 10,000 to Obsidian at 1,000,000,000. JackpotBet has ten ranks, from Bronze at $10,000 wagered to Apex at $25 million. Cloudbet has eight tiers by lifetime turnover, with VIP status starting at Sapphire. At the long end, Qzino has 77 levels, from $250 wagered to $2,777,777,777, and Solcasino 80, earned at 1 EXP per $1 wagered.",
+      "## Not every bet counts the same",
+      "Most casinos count every dollar wagered, but several weight it by product. BetFury counts sports wagers at 3x. Wager.com gives 3 XP per $1 on sports against 1 XP on casino and live casino. Thrill gives 3 XP per $1 on sports bets above odds of 1.10, and 0.5 to 1.5 XP per $1 on casino games depending on the house edge.",
+      "Others weight sports down or leave it out. FortuneJack's Jack Points count slots at 100% and sports at 50%, with live casino and crash at 25%. Dustbit gives 100 XP per $1 on casino and 50 on sports. Betplay's levels come from casino wagering only; poker and sportsbook bets don't count. 7Bit and mBit count only real-money slot play. MetaWin earns Rank Up Points at 1 per $1 on standard games, 25% on games above 98% RTP, and nothing on zero-edge games.",
+      "## Can you lose your level?",
+      "Many of these casinos say you keep a level once you reach it. Cloudbet keeps tiers permanently, 7Bit says levels are never lost, MetaWin says ranks never decay, and Shock, Qzino, Spartans and Whale.io describe their ladders as never resetting or going down. Dicey says rank and XP don't decay through inactivity.",
+      "mBit is different: its seven Stellar Club levels are reviewed monthly, with possible downgrades.",
+      "## Invitation-only at the top",
+      "Several casinos keep their real VIP programme behind an invitation. Roobet's VIP Club is invite-only with no application process. Sportsbet.io's VIP Clubhouse is invite-only, earned through regular play. Gamdom runs its public Royalty Up levels alongside a separate invitation-only VIP programme whose tiers and thresholds it doesn't publish. Rainbet's VIP Program needs a lifetime wager of $2,500,000 to qualify, and the top tiers at MetaWin (Red Room), Wager.com (Void Stone) and mBit (Space General) are by invitation.",
+      "## How rank-up rewards are paid",
+      "Level-up rewards range from a few dollars to six figures. Gamba pays a fixed rank-up bonus from $7.50 at Bronze 1 to $220,000 at Immortal 3. Degen pays from $10 at Bronze I to $100,000 at its top level. Cloudbet's level-up rewards total $15 across Silver and $9,970,000 across Blue Diamond.",
+      "The way they're paid matters too. Gamdom's rank-up rewards aren't automatic; you have to claim them. MetaWin's Rank Up Reward for each new tier replaces the previous one rather than stacking. Gamba lets you take each rank-up bonus in four parts as you progress, if you choose its Incremental Mode.",
+      "## No ladder at all",
+      "One casino rejects the idea. Duel has no VIP ladder or level-up rewards, calling daily, weekly and monthly level-up bonuses retention tricks, and returns value through instant rakeback instead."
+    ],
+    "sources": [
+      {
+        "label": "1win: VIP levels, read 17 September 2026",
+        "url": "https://1win.com/loyalty-program"
+      },
+      {
+        "label": "500 Casino: VIP levels, read 17 September 2026",
+        "url": "https://help.500.casino/en/articles/5925550-what-kind-of-rewards-does-500-casino-offer"
+      },
+      {
+        "label": "7Bit: VIP levels, read 17 September 2026",
+        "url": "https://7bitcasino.com/vip"
+      },
+      {
+        "label": "Acebet: VIP perks, read 19 September 2026",
+        "url": "https://acebet.co/api/rewards/edge-rakeback/config"
+      },
+      {
+        "label": "BC.Game: VIP levels, read 18 September 2026",
+        "url": "https://help.bc.support/en/articles/14151207-vip-level-system"
+      },
+      {
+        "label": "BetFury: VIP levels, read 29 October 2026",
+        "url": "https://docs.betfury.com/betfury/betfury-vip-club/super-vip-club.md"
+      },
+      {
+        "label": "Betplay: VIP levels, read 18 September 2026",
+        "url": "https://betplay.io/en/info/promotions"
+      },
+      {
+        "label": "Bitcasino.io: VIP levels, read 17 September 2026",
+        "url": "https://bitcasino.io/help-center/help-loyalty/what-are-the-loyalty-levels"
+      },
+      {
+        "label": "BitStarz: VIP levels, read 17 September 2026",
+        "url": "https://www.bitstarz.com/promotions"
+      },
+      {
+        "label": "Cloudbet: VIP levels, read 17 September 2026",
+        "url": "https://www.cloudbet.com/en/lp/vip-club"
+      },
+      {
+        "label": "CoinCasino: VIP levels, read 15 September 2026",
+        "url": "https://www.coincasino.com/"
+      },
+      {
+        "label": "Cybet: VIP levels, read 17 September 2026",
+        "url": "https://cybet.com/promotions/details/VIP"
+      },
+      {
+        "label": "Degen: VIP levels, read 29 October 2026",
+        "url": "https://api.degen.com/v1/bonus/vip-tiers"
+      },
+      {
+        "label": "Degencity: VIP levels, read 17 September 2026",
+        "url": "https://help.degencity.com/en/articles/13885358-how-do-i-become-a-vip"
+      },
+      {
+        "label": "Dicey: VIP levels, read 17 September 2026",
+        "url": "https://help.dicey.com/en/articles/13729989-understanding-the-rewards-program"
+      },
+      {
+        "label": "Duel: VIP levels, read 29 October 2026",
+        "url": "https://duel.com/wtf-duel"
+      },
+      {
+        "label": "Duelbits: VIP levels, read 29 October 2026",
+        "url": "https://help.duelbits.com/en/articles/12547694-rakeback-bits-at-duelbits"
+      },
+      {
+        "label": "Dustbit: VIP levels, read 17 September 2026",
+        "url": "https://dustbit.com/vip-program"
+      },
+      {
+        "label": "Flush: VIP levels, read 17 September 2026",
+        "url": "https://flush.com/vip/"
+      },
+      {
+        "label": "FortuneJack: VIP levels, read 17 September 2026",
+        "url": "https://fortunejack.com/jacks-loyalty-club"
+      },
+      {
+        "label": "Gamba: VIP levels, read 17 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271544-vip-ranking-system-overview"
+      },
+      {
+        "label": "Gamdom: VIP levels, read 17 September 2026",
+        "url": "https://help.gamdom.com/en/articles/10290516-gamdom-rewards"
+      },
+      {
+        "label": "Goated: VIP levels, read 29 October 2026",
+        "url": "https://www.goated.com/help/article/9788115-goated-level-up-bonus"
+      },
+      {
+        "label": "Housebets: VIP levels, read 5 December 2026",
+        "url": "https://help.housebets.com/en/articles/819736-can-housebets-match-my-vip-status-from-another-casino"
+      },
+      {
+        "label": "JackpotBet: VIP levels, read 15 September 2026",
+        "url": "https://jackpot.bet/"
+      },
+      {
+        "label": "mBit: VIP levels, read 17 September 2026",
+        "url": "https://www.mbitcasino.io/casino-rewards-program"
+      },
+      {
+        "label": "MetaWin: VIP levels, read 18 September 2026",
+        "url": "https://metawin.com/terms-and-conditions/"
+      },
+      {
+        "label": "Qzino: VIP levels, read 17 September 2026",
+        "url": "https://qzino.ai/vip-club"
+      },
+      {
+        "label": "Rainbet: VIP levels, read 17 September 2026",
+        "url": "https://help.rainbet.com/en/articles/15265421-vip-program"
+      },
+      {
+        "label": "Razed: VIP levels, read 17 September 2026",
+        "url": "https://help.razed.com/en/articles/9079076-razed-com-vip-program-overview"
+      },
+      {
+        "label": "Roobet: VIP levels, read 17 September 2026",
+        "url": "https://roobet.com/vip"
+      },
+      {
+        "label": "Shock: VIP levels, read 17 September 2026",
+        "url": "https://www.shock.com/blog/rewards-3-0"
+      },
+      {
+        "label": "Shuffle: VIP levels, read 29 October 2026",
+        "url": "https://help.shuffle.com/en/articles/8528228-shuffle-level-up-bonus"
+      },
+      {
+        "label": "Solcasino: VIP levels, read 17 September 2026",
+        "url": "https://docs.solcasino.io/calendar-bonuses-and-rewards/levels.md"
+      },
+      {
+        "label": "Spartans: VIP levels, read 17 September 2026",
+        "url": "https://spartans.com/vip-program"
+      },
+      {
+        "label": "Sportsbet.io: VIP levels, read 17 September 2026",
+        "url": "https://sportsbet.io/promotions"
+      },
+      {
+        "label": "Stake: VIP levels, read 29 October 2026",
+        "url": "https://help.stake.com/en/articles/9968893-what-are-the-stake-vip-levels-benefits"
+      },
+      {
+        "label": "Thrill: VIP levels, read 29 October 2026",
+        "url": "https://intercom.help/thrill/en/articles/11882893-what-are-the-rewards-levels-and-benefits-at-thrill"
+      },
+      {
+        "label": "Toshibet: VIP levels, read 18 September 2026",
+        "url": "https://toshi.bet/rewards"
+      },
+      {
+        "label": "Vave: VIP levels, read 17 September 2026",
+        "url": "https://vave.com/vip-programs"
+      },
+      {
+        "label": "Wager.com: VIP levels, read 17 September 2026",
+        "url": "https://wager.com/promotions/Weekly%20Rebate%20Program%20-%20Get%20Back%20What%20You%20Play!/"
+      },
+      {
+        "label": "Whale.io: VIP levels, read 18 September 2026",
+        "url": "https://whale.io/rewards"
+      },
+      {
+        "label": "Winna: VIP levels, read 17 September 2026",
+        "url": "https://help.winna.com/en/articles/10431169-the-winna-vip-program"
+      },
+      {
+        "label": "Yeet: VIP levels, read 29 October 2026",
+        "url": "https://help.yeet.com/en/articles/12052425-offers-vip-program"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-casino-vip-transfer",
+        "label": "VIP transfer",
+        "hint": "Moving your status from one casino to another."
+      },
+      {
+        "href": "/guides/crypto-casino-cashback-and-reloads",
+        "label": "Cashback and reloads",
+        "hint": "Rakeback, cashback and reload bonuses, casino by casino."
+      },
+      {
+        "href": "/vip-calculator",
+        "label": "VIP calculator",
+        "hint": "What a level is worth at your stake."
+      }
+    ]
+  },
+  "curacao-register-28-december-2026": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "Nova Data Solutions and Throne Entertainment now have assessment entries in the December 28 register.",
+      "The number of blank status fields fell from 46 to 44 between December 23 and 28.",
+      "One licence number still appears twice with different status text."
+    ],
+    "body": [
+      "The number of distinct licence numbers in the Curaçao Gaming Authority register held at 670 in the December 28 edition. The changes appear inside existing records.",
+      "Nova Data Solutions B.V. and Throne Entertainment B.V. both had empty status fields in the December 23 register. The new edition lists each as **Assessment in progress**. The documents establish when the wording appeared in the comparison, but give no separate start date for either assessment.",
+      "## The dates moved for Apex Gaming",
+      "The entry for business-to-business supplier Apex Gaming International N.V. keeps the same number, CGA/2025/2724/1361. The issue date moved from June 23 to December 23, 2026. The new expiry date is June 23, 2027. The status field remains empty.",
+      "## Why 671 rows produce 670 numbers",
+      "Boom Line B.V. appears twice under OGL/2024/599/0274. One row shows an assessment in progress. The other records revocation at the operator’s request on November 5, 2026. The register does not resolve that conflict.",
+      "Counting both rows gives 298 assessments in progress, 207 indefinite entries, 66 revocations, 56 expiries and 44 blank status fields. The expiry figure includes one administrative appeal. The revocation figure includes one apparent spelling error.",
+      "An empty status field establishes no affirmative licence status. The entries identify companies, and a company name alone cannot settle the position of every website associated with it."
+    ],
+    "sources": [
+      {
+        "label": "Curaçao Gaming Authority, December 28 edition",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261228_20261228_ogl_registry.pdf"
+      },
+      {
+        "label": "December 23 comparison edition",
+        "url": "https://gamingcontrol.spin-cdn.com/media/license_registry/20261223_20261223_ogl_registry.pdf"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curacao licence tracker",
+        "hint": "Compare register entries."
+      }
+    ]
+  },
+  "curacao-supplier-licensing-registration-december-2026": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "The authority dated its guidance November 20, 2026.",
+      "The registration requirement reaches suppliers of critical services based outside Curaçao too."
+    ],
+    "body": [
+      "A sportsbook software supplier based abroad and one established in Curaçao face different licensing requirements under the authority’s November guidance. Both come within the registration rules when they supply critical services to holders of remote gaming licences.",
+      "## Which applications qualify",
+      "The authority said it would generally hold off on licensing enforcement for local critical suppliers that applied before the portal went offline on September 25 and were still awaiting a licence on December 24. That position does not grant a licence.",
+      "## A separate registration delay",
+      "The regulator also cited delays in making its registration portal available. It said it would generally refrain from enforcing the restriction on licensees sourcing critical services from unregistered suppliers until further notice.",
+      "The examples include live dealer studios, game manufacturers using random number generators, odds providers and aggregators. The authority said it could expand the list."
+    ],
+    "sources": [
+      {
+        "label": "CGA supplier licensing and registration follow-up, both pages",
+        "url": "https://gamingcontrol.spin-cdn.com/media/online_gaming/20261127_follow_up_supplier_license_and_regsistration_final_20112026.pdf"
+      }
+    ],
+    "next": [
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curacao licence tracker",
+        "hint": "Check operator register entries separately."
+      }
+    ]
+  },
+  "pagcor-minimum-guaranteed-fees-july-2027": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "PAGCOR says its board approved the timing on December 10, 2026.",
+      "Administrators offering electronic casino games face a higher minimum than those without them."
+    ],
+    "body": [
+      "PAGCOR will keep the first tranche of minimum guaranteed fees in place through June 30, 2027. Its December 14 memorandum describes the extension as temporary financial relief for gaming system administrators.",
+      "## How the two categories compare",
+      "For administrators with electronic casino games, the first schedule pairs a monthly gross gaming revenue minimum of 30 million Philippine pesos with a guaranteed fee of 9 million pesos. From July 1, the figures rise to 35 million and 10.5 million pesos respectively.",
+      "For administrators without those games, the revenue minimum moves from 15 million to 20 million pesos. The guaranteed fee rises from 3 million to 4 million pesos.",
+      "Both groups follow the same timetable. The memorandum places the start of the first period on July 1, 2026 and gives no end date for the second."
+    ],
+    "sources": [
+      {
+        "label": "PAGCOR memorandum to all gaming system administrators",
+        "url": "https://www.pagcor.ph/regulatory/pdf/announcements/Memorandum-on-extension-of-effectivity-period-of-the-first-tranche-of-minimum-guaranteed-fee.pdf#page=1"
+      }
+    ]
+  },
+  "tabcorp-betmakers-accc-phase-two-review": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "On December 2, 2026 the ACCC announced an in-depth review of the proposed takeover.",
+      "The ACCC raised questions about pricing, service quality and access to sensitive information."
+    ],
+    "body": [
+      "Tabcorp proposed buying all the shares in racing technology company BetMakers through a scheme of arrangement. In its December 2 decision, the Australian Competition and Consumer Commission identified a potential conflict in the supply of wagering technology.",
+      "## The supplier behind competing services",
+      "Several Australian wagering businesses rely on BetMakers for software and data. The ACCC said it would examine whether Tabcorp could charge those customers more or reduce the quality of the services they receive.",
+      "A separate question concerns what the buyer could learn about its rivals. The regulator said the transaction could give Tabcorp access to commercially sensitive customer information.",
+      "The ACCC invited submissions by December 16. Its announcement opened a second phase of scrutiny and left the competition questions undecided."
+    ],
+    "sources": [
+      {
+        "label": "ACCC Phase 2 announcement",
+        "url": "https://www.accc.gov.au/media-release/tabcorp%E2%80%99s-acquisition-of-betmakers-requires-phase-2-review"
+      }
+    ]
+  },
+  "argentina-online-gambling-google-ads-december-2026": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "Google dated its Argentina policy update December 23, 2026 and made it effective that day.",
+      "Google says it will revoke existing certifications for this category and stop accepting applications."
+    ],
+    "body": [
+      "Google Ads has told advertisers to stop targeting Argentina with ads for online gambling or content promoting it. The December 23 change extends beyond ads placed by betting sites themselves.",
+      "## What the law covers",
+      "Argentina published Law 27,834 on December 21. Article 8 prohibits advertising, promotion and sponsorship of online gambling and betting across channels including social networks, sports clothing and broadcast media.",
+      "Article 9 provides a limited exception for advertising or promotion inside authorised gambling venues, agencies and lottery outlets. That material must carry a visible warning and include information on where to get help.",
+      "## Two dates to keep separate",
+      "December 23 is the effective date Google gives for its own advertising rules. Its notice concerns ad targeting and certification. It does not determine the status of any operator licence."
+    ],
+    "sources": [
+      {
+        "label": "Argentina official gazette, Law 27,834, articles 8 and 9",
+        "url": "https://www.boletinoficial.gov.ar/detalleAviso/primera/352069/20261221"
+      },
+      {
+        "label": "Google Ads Argentina policy notice",
+        "url": "https://support.google.com/adspolicy/answer/19112147?hl=en"
+      }
+    ]
+  },
+  "bwin-austria-casino-pause-december-2026": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "Bwin lists December 30, 2026 as the pause date for its Austrian casino.",
+      "The operator says sports betting and account access will continue."
+    ],
+    "body": [
+      "Bwin says casino bonuses in Austrian accounts will expire by 23:59 on December 30, 2026. The notice gives no time zone for that deadline. It says account balances will remain available in customer wallets.",
+      "## What stays available",
+      "The pause covers slots, live casino and table games played for money. Customers can still log in, use sports and live betting and access selected play-money slots, according to the operator.",
+      "## A conditional return",
+      "Bwin lists December 30 as the pause date and describes January 1 as the latest point for the suspension. It plans to apply for an Austrian licence in early 2027. Its hoped-for October 1 return depends on receiving one."
+    ],
+    "sources": [
+      {
+        "label": "Bwin Austria casino pause notice and account FAQ",
+        "url": "https://www.bwin.com/en/p/generic/casino-shutdown"
+      }
+    ]
+  },
+  "digiplus-philippines-2027-games-plan": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "DigiPlus put localised slots at the centre of its December 9 plan.",
+      "The remaining 40 titles split evenly between live specialty games and projects exploring other genres."
+    ],
+    "body": [
+      "DigiPlus wants to release 100 games in 2027, with 60 slots designed around local preferences. The company gave a combined target for its three flagship platforms without assigning a title count to each one.",
+      "## Where the other 40 games fit",
+      "Another 20 titles would expand the company’s live games inspired by Filipino carnival attractions known as perya. DigiPlus earmarked the final 20 for other genres built around local themes.",
+      "The company pointed to its October launch of games based on the Filipino film series Shake, Rattle & Roll as an example of its work with entertainment franchises. It expects more adaptations in the 2027 slate. The figures describe a development target and give no individual launch dates."
+    ],
+    "sources": [
+      {
+        "label": "DigiPlus content pipeline announcement",
+        "url": "https://digiplus.com.ph/digiplus-ramps-up-content-pipeline-with-100-new-games-targeted-for-2027/"
+      }
+    ]
+  },
+  "ethereum-january-2027-validator-update": {
+    "published": "2026-12-29",
+    "contentType": "news",
+    "key": [
+      "Ethereum scheduled the mainnet change for January 7, 2027 at 06:27:35 UTC.",
+      "Validator operators need to update both the beacon node and validator software.",
+      "Penalties for block proposers remain in force."
+    ],
+    "body": [
+      "Ethereum node operators have until January 7 at 06:27:35 UTC to update their consensus software, the Ethereum Foundation’s protocol team said on December 29. The change is scheduled for epoch 501248 on the main network.",
+      "The deadline applies to the systems that help the network agree on its history. The Foundation says people who simply hold or transfer ETH have no action to take.",
+      "## Which software needs attention?",
+      "Operators running validators need to update two components, the beacon node and the validator client. A separate execution client can stay on its existing version for this change unless it includes consensus software.",
+      "## The scope of the pause",
+      "Under EIP-8560, updated nodes will reject blocks containing automatic attester slashings. Those penalties concern validators signing conflicting votes. Penalties tied to proposing blocks remain in place.",
+      "The Foundation describes the pause as temporary and says manual enforcement through Ethereum governance remains possible. It expects the signature upgrade associated with restoring automatic enforcement in the first quarter of 2027. That forecast leaves the exact restoration date open."
+    ],
+    "sources": [
+      {
+        "label": "Ethereum Foundation Protocol Cluster",
+        "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727"
+      }
+    ]
+  },
+  "new-jersey-kalshi-supreme-court-january-conference": {
+    "published": "2026-12-28",
+    "contentType": "news",
+    "key": [
+      "The December 22 docket entry schedules consideration of the petition for January 8, 2027.",
+      "New Jersey seeks review of a Third Circuit decision.",
+      "The Court has yet to say whether it will hear the case."
+    ],
+    "body": [
+      "The US Supreme Court has circulated New Jersey’s petition in its dispute with KalshiEX for the justices’ January 8 conference. The December 22 entry in case 26-299 puts a question about state authority over sports betting before the justices at the start of 2027.",
+      "The next decision is whether to take the case. The docket gives no date for a public order or oral argument.",
+      "## What counts as a sports bet?",
+      "New Jersey officials ask whether Congress took away a state’s power to regulate sports bets placed inside its borders when the market offering them is registered with the Commodity Futures Trading Commission. Their September petition traces that question to the 2010 Dodd-Frank Act.",
+      "The state officials argue that conflicting appeals court decisions make Supreme Court intervention urgent. They want the justices to review an April 6 decision by the Third Circuit.",
+      "## Why Kalshi wants the Court to wait",
+      "Kalshi starts with the financial instrument. In its December 7 opposition, the company asks whether its event contracts fall within the federal regulator’s exclusive authority and whether that authority prevents a state from barring trading on a federal derivatives exchange.",
+      "Kalshi acknowledges a split among the appeals courts. It argues that subsequent federal rulemaking has changed the legal issues enough to make review premature.",
+      "New Jersey filed its reply on December 17. The conference listing five days later leaves both the request for review and the underlying dispute open."
+    ],
+    "sources": [
+      {
+        "label": "US Supreme Court docket 26-299",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-299.html"
+      },
+      {
+        "label": "New Jersey petition filed September 2",
+        "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/422751/20260902102245623_26-_PetitionForWritOfCertiorari.pdf"
+      },
+      {
+        "label": "Kalshi opposition filed December 7",
+        "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/434729/20261207120920150_26-299%20Flaherty%20BIO.pdf"
+      }
+    ]
+  },
+  "singapore-police-tether-usdt-recovery": {
+    "published": "2026-12-25",
+    "contentType": "news",
+    "key": [
+      "Police received the theft report on November 25 and disclosed the recovery on December 24.",
+      "The authorities reported recovering 3,837,149 USDT within six hours of receiving the report."
+    ],
+    "body": [
+      "Singapore police say officers working with stablecoin issuer Tether recovered 3,837,149 USDT after a report of unauthorised transfers from a victim’s cryptocurrency wallets. The police valued the recovery at approximately US$3.84 million.",
+      "## The six-hour window began with the report",
+      "The Singapore Police Force received the report on November 25. According to its December 24 statement, someone had accessed a cryptocurrency management system without authorisation and moved assets worth roughly US$4 million.",
+      "Investigators followed transfers across multiple networks and wallets. By the time they located the assets in one wallet, the funds had been converted into USDT. Police and Tether both say the recovery took place within six hours of the initial report.",
+      "## What the recovery figure means",
+      "The police estimate of 96% compares the value recovered with the loss reported in this particular case. The statement gives no general recovery rate or guarantee that another transfer can be reversed.",
+      "Singapore police advised people who suspect their wallets have been compromised to report the incident promptly and preserve transaction records and other digital evidence."
+    ],
+    "sources": [
+      {
+        "label": "Singapore Police Force",
+        "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_police_recover_more_than_usd_3.8_million_in_stolen_cryptocurrency_within_six_hours_through_close_collaboration_with_industry_partner_tether"
+      },
+      {
+        "label": "Tether announcement",
+        "url": "https://tether.io/news/tether-assists-singapore-police-force-in-recovering-3-84-million-in-stolen-cryptocurrency-within-six-hours/"
       }
     ]
   }
