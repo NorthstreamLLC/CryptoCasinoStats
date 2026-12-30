@@ -947,25 +947,28 @@
     "published": "2026-12-05",
     "contentType": "news",
     "key": [
-      "Kraken posted the delay on December 9, 2026 at 13:19 UTC.",
-      "Ethereum CTC deposits and withdrawals operate normally, according to Kraken.",
-      "Trading and balances are unaffected; a replacement migration date is pending."
+      "Kraken marked the migration in progress on December 29 at 07:17 UTC.",
+      "Kraken warns that sending CTC via Ethereum can result in loss. Saved Ethereum addresses will no longer work for CTC after migration."
     ],
     "body": [
-      "Kraken has delayed its planned move of Creditcoin balances from Ethereum to Creditcoin mainnet. Its December 9, 2026 status update says the Creditcoin team requested the postponement.",
-      "## Ethereum funding remains available",
-      "Kraken says Ethereum CTC deposits and withdrawals are operating normally, while trading and customer balances are unaffected. It directs customers to continue using Ethereum CTC addresses and not Creditcoin mainnet addresses for now.",
-      "## A replacement date is pending",
-      "The migration previously scheduled for December 7–11 will not proceed as planned. Kraken says it will notify customers when a new date is confirmed.",
-      "The incident is labelled completed on the status page, but the accompanying notice describes a postponement, not a completed token migration. The older December 1 support article still describes the original timetable; the later dated status notice supersedes those operational instructions."
+      "Kraken has started moving Creditcoin balances from Ethereum to Creditcoin mainnet. Its December 29 notice sets a window through the end of December 31 and says funding will resume on the new network once the migration finishes.",
+      "## Balances and addresses follow different rules",
+      "Kraken says it will convert customer balances automatically at a one-to-one ratio and keep the CTC ticker. It expects trading to continue during the transfer pause.",
+      "The automatic conversion applies to balances. Kraken explicitly warns that incoming Ethereum deposits will not be migrated and could be lost. It requires Creditcoin mainnet addresses for future deposits and withdrawals after completion.",
+      "## Why the earlier dates differ",
+      "An older support article listed December 7 to 11. Kraken announced a delay on December 9 and then issued the revised schedule on December 29. The end of the scheduled window alone does not confirm that transfers have resumed."
     ],
     "sources": [
       {
-        "label": "Kraken status: December 9 migration postponement",
+        "label": "Kraken revised Creditcoin schedule",
+        "url": "https://status.kraken.com/incidents/869pq68pltmc"
+      },
+      {
+        "label": "Kraken original schedule and postponement",
         "url": "https://status.kraken.com/incidents/hg33cfqrtk9s"
       },
       {
-        "label": "Kraken support: earlier migration plan, last updated December 1",
+        "label": "Kraken support, earlier timetable",
         "url": "https://support.kraken.com/articles/creditcoin-ctc-migration"
       }
     ]
@@ -2070,24 +2073,19 @@
     "published": "2026-12-21",
     "contentType": "news",
     "key": [
-      "Kraken updated its GALA incident at 21:19 UTC on December 21.",
-      "The TAC notice describes a possible deposit delay. Kraken did not announce a TAC withdrawal suspension in that notice."
+      "Kraken first flagged the TAC gateway on December 21 at 07:37 UTC.",
+      "At 10:40 UTC on December 30, Kraken said both transfer directions were unavailable for TAC on The Open Network."
     ],
     "body": [
-      "Kraken has clarified which services customers can still use during its Gala Games funding incident. In a December 21 update, the exchange said GALA trading and other funding methods remained unaffected.",
-      "The exchange first warned on December 18 that GALA deposits and withdrawals on Ethereum could be delayed or temporarily unavailable. Its latest message says it is monitoring the token contract and will update customers when transfers can resume. It gives no restart time.",
-      "## A different issue for TAC",
-      "Kraken also flagged possible delays for TAC deposits on The Open Network on December 21. The status page still listed that investigation on the morning of December 22. That notice addresses incoming transfers only.",
-      "The distinction matters for anyone checking a transaction. A trading screen can remain available while the exchange restricts transfers on a particular network. Neither notice establishes the status of a casino cashier."
+      "Kraken changed its description of the TAC funding incident on December 30. Customers using The Open Network could neither deposit nor withdraw TAC, according to the exchange.",
+      "## What changed since December 21",
+      "The original notice warned that deposits might take longer than usual. It did not describe a withdrawal suspension. The December 30 update explicitly covered both services.",
+      "Kraken identified the affected gateway by asset and network. The notice gives no restoration time and does not describe a suspension of every token using TON."
     ],
     "sources": [
       {
-        "label": "Kraken status board, TAC notice dated December 21",
-        "url": "https://status.kraken.com/"
-      },
-      {
-        "label": "Kraken GALA notice",
-        "url": "https://status.kraken.com/incidents/5ydjmfrrflgz"
+        "label": "Kraken TAC funding incident on The Open Network",
+        "url": "https://status.kraken.com/incidents/6l7xztkfc1yj"
       }
     ]
   },
@@ -2850,22 +2848,19 @@
     "published": "2026-12-23",
     "contentType": "news",
     "key": [
-      "Kraken posted the investigation at 11:39 UTC on December 23.",
-      "The notice covers incoming and outgoing payments in Brazilian reais, Mexican pesos and Argentine pesos through specific local payment methods."
+      "The initial report covered deposits and withdrawals on December 23.",
+      "The December 29 update described a fix in progress and gave no confirmation that transfers had resumed."
     ],
     "body": [
-      "Kraken reported on December 23 that customers were unable to deposit or withdraw funds through three local payment methods in Latin America. The exchange also warned that exchange rates might fail to load when customers tried to use those methods.",
-      "## Which transfers are affected?",
-      "The Brazilian real issue concerns Pix. In Mexico, the notice covers peso transfers through SPEI. For Argentine pesos, Kraken identified domestic bank transfers.",
-      "Kraken posted its investigation at 11:39 UTC. That timestamp marks the public notice. The exchange gave no start time for the disruption or estimate for restoring service in that update.",
-      "## What the notice covers",
-      "A failed rate display and a blocked bank transfer can both fall within the scope of this incident. Kraken did not announce a change to exchange fees or report a network-wide failure of Pix or SPEI.",
-      "The notice concerns cash moving into and out of Kraken. It does not establish a suspension of cryptocurrency withdrawals, trading or casino payments."
+      "Kraken said it had identified the issue affecting local currency transfers in Brazil, Mexico and Argentina. The exchange posted the update at 14:19 UTC on December 29, six days after its first alert.",
+      "## Which routes the notice covers",
+      "The original incident report listed Brazilian real transfers via PIX, Mexican peso transfers via SPEI and Argentine peso transfers through domestic banks. It covered incoming and outgoing transfers and warned that exchange rates might fail to load.",
+      "Kraken said work on a fix was underway. Its update did not give separate recovery times for the three payment methods."
     ],
     "sources": [
       {
-        "label": "Kraken status board, BRL, MXN and ARS investigation at 11:39 UTC",
-        "url": "https://status.kraken.com/"
+        "label": "Kraken local funding incident",
+        "url": "https://status.kraken.com/incidents/2417frs2tys7"
       }
     ]
   },
@@ -4266,6 +4261,220 @@
       {
         "label": "Tether announcement",
         "url": "https://tether.io/news/tether-assists-singapore-police-force-in-recovering-3-84-million-in-stolen-cryptocurrency-within-six-hours/"
+      }
+    ]
+  },
+  "australia-betstop-per-bet-rules-january-2027": {
+    "published": "2026-12-30",
+    "contentType": "news",
+    "key": [
+      "The ACMA says the revised obligations apply to interactive wagering providers from January 1, 2027.",
+      "The regulator says providers must close an account as soon as practicable and within seven days, even with bets outstanding."
+    ],
+    "body": [
+      "Australia is changing how it counts breaches when a wagering provider continues serving someone on BetStop. Under the previous approach, a day of service counted as one contravention. The ACMA says each bet may now count separately under the amended Interactive Gambling Act.",
+      "## A customer can register mid-session",
+      "In a December 18 announcement, the ACMA said a PointsBet customer continued betting for nearly four hours after registering in April 2025. The regulator cautioned against relying on periodic checks alone and directed PointsBet Australia to arrange an independent compliance audit.",
+      "That case predates the new counting rule. The ACMA also identified delays in returning credit balances to two customers after account closure.",
+      "## Outstanding bets and account closure",
+      "From January 1, a pending bet no longer changes the closure deadline, according to the regulator. The seven-day limit concerns closing the account. The ACMA separately requires providers to return credit balances as soon as practicable."
+    ],
+    "sources": [
+      {
+        "label": "ACMA guidance on sections 61KA and 61MB",
+        "url": "https://www.acma.gov.au/compliance-changes-coming-betstop-national-self-exclusion-register"
+      },
+      {
+        "label": "ACMA PointsBet findings and audit requirement",
+        "url": "https://www.acma.gov.au/articles/2026-12/pointsbet-breaches-gambling-self-exclusion-rules"
+      }
+    ]
+  },
+  "bittensor-tao-coinbase-kraken-funding-staking": {
+    "published": "2026-12-30",
+    "contentType": "news",
+    "key": [
+      "Coinbase posted its first notice at 23:20 Pacific time on December 29, already December 30 in New York.",
+      "Kraken distinguished delays on its funding gateway from unavailable deposits, withdrawals and staking on Kraken Custody at 12:03 UTC."
+    ],
+    "body": [
+      "Coinbase said customers could face delays sending or receiving Bittensor (TAO) and could no longer trade or stake the asset when it issued its December 29 Pacific time alert. The exchange said fiat deposits and withdrawals were unaffected.",
+      "## Two different service levels at Kraken",
+      "Kraken first warned of possible TAO funding delays at 08:56 UTC on December 30. Its update at 12:03 UTC specified a separate restriction for Kraken Custody customers. On that platform, TAO deposits, withdrawals and staking were unavailable.",
+      "For other customers, Kraken continued to describe deposits and withdrawals as potentially delayed. Its notice did not announce a TAO trading suspension.",
+      "Neither incident notice gave a restoration time or established a common cause."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase Bittensor incident, Pacific time",
+        "url": "https://status.coinbase.com/incidents/s6h7wngjbs7h"
+      },
+      {
+        "label": "Kraken Bittensor funding and custody incident",
+        "url": "https://status.kraken.com/incidents/jxpsvyxv8hhb"
+      }
+    ]
+  },
+  "crypto-sportsbook-bet-builders": {
+    "published": "2026-12-30",
+    "data": "bet-builders",
+    "key": [
+      "All 30 crypto sportsbooks we checked offer some kind of bet builder, under names including Same Game Multi (Stake, Shuffle, Goated), Same Game Parlay (Dicey) and Match Parlay (Dustbit).",
+      "Every selection has to win: Stake, BC.Game, Shuffle, Winna, Thrill and Duel say so outright. At Duelbits, a single voided selection voids the whole bet.",
+      "Several sportsbooks won't let you cash out a bet builder: Stake, Shuffle and Goated exclude Same Game Multis from cash-out, and Gamba excludes bet builders. Dicey does offer cash-out on them, but only in full.",
+      "Most say the feature is offered at their discretion, and Cloudbet's is pre-match only, on selected leagues in nine sports."
+    ],
+    "body": [
+      "A bet builder lets you combine several outcomes from the same match into one bet: a winner, a total goals line and a player to score, say. The odds multiply, which is the appeal, and every leg has to land, so one wrong pick loses the whole bet. Below is what the crypto casino sportsbooks we cover say about their bet builders, read from their own sports rules, terms and help centres in September 2026. Every casino's wording is in the table at the end, linked to the page it came from.",
+      "## One feature, several names",
+      "All 30 offer something of the kind. Roobet, BC.Game, Cloudbet, Duelbits, Rainbet, Sportsbet.io, Winna, Thrill and others call it Bet Builder. Stake, Shuffle and Goated call it a Same Game Multi, Dicey a Same Game Parlay, which it says is also called a bet builder, Dustbit a Match Parlay and Gamba a Parlay Builder. Goated says it also allows combined Same Game Multis. Yeet's only reference to them is in its Yeet Boost terms.",
+      "## Every leg must win",
+      "A bet builder is an accumulator inside one match, so one losing selection loses the lot. Stake, BC.Game, Shuffle, Winna, Thrill and Duel each spell out that every selection must win. Void legs are where the rules differ: Duelbits' betting rules say that if any selection in a bet builder is voided, the whole bet is void. Sportsbet.io needs at least two selections in one.",
+      "## Where you can build one",
+      "Most sportsbooks don't promise a bet builder on every market. Rainbet, 500 Casino, FortuneJack, Winna, Duel, Degen, Qzino, Solcasino, Shock and Spartans each say availability is at their discretion, and Roobet says it may amend, suspend or remove the feature at any time. BC.Game and Razed offer it on markets marked with a Bet Builder tab. Cloudbet's is pre-match only, for selected leagues in American football, baseball, basketball, soccer, tennis, rugby league, rugby union, ice hockey and cricket. Stake says its Same Game Multi is popular for the NBA, NFL, MLB and NHL.",
+      "## You often can't cash them out",
+      "This is the rule that catches people out. Stake doesn't offer cash-out on Same Game Multi bets. Shuffle's sports rules exclude Same-Game Multis and outright markets from cash-out. Goated excludes Same Game Multi bets, and Gamba says bet builders and player props can't be cashed out. Dicey is the exception among the ones that say: it offers cash-out on selected Same Game Parlays, but only in full.",
+      "If you might want to settle a bet builder early, check this before you place it. Our guide to maximum payouts covers cash-out more generally, including Rollbit's note that its cash-out price is lower than the odds you'd get by letting the bet run.",
+      "## Big odds, but the payout cap still applies",
+      "Because the odds multiply, a bet builder is one of the quickest ways to reach a sportsbook's winnings cap. MetaWin caps sports winnings at $100,000 per customer per day, and Roobet caps winnings at USD 500,000 with maximum odds of x1000. Check the cap before a long bet builder, not after."
+    ],
+    "sources": [
+      {
+        "label": "500 Casino: bet builder, read 16 September 2026",
+        "url": "https://500.casino/terms-of-service/sportsbook"
+      },
+      {
+        "label": "BC.Game: bet builder, read 18 September 2026",
+        "url": "https://bc.game/help/terms-sports"
+      },
+      {
+        "label": "BetFury: bet builder, read 16 September 2026",
+        "url": "https://docs.betfury.com/betfury/terms-of-services/sports-betting-terms-and-conditions"
+      },
+      {
+        "label": "Betplay: bet builder, read 16 September 2026",
+        "url": "https://betplay.io/info/sports-betting-rules"
+      },
+      {
+        "label": "Cloudbet: bet builder, read 16 September 2026",
+        "url": "https://www.cloudbet.com/en/support/articles/372750-how-to-place-a-same-game-parlay-with-bet-builder"
+      },
+      {
+        "label": "Cybet: bet builder, read 16 September 2026",
+        "url": "https://s3.ap-south-1.amazonaws.com/cybet.com/BettingRules"
+      },
+      {
+        "label": "Degen: bet builder, read 18 September 2026",
+        "url": "https://degen.com/policies/sportsbook-policy"
+      },
+      {
+        "label": "Dicey: bet builder, read 16 September 2026",
+        "url": "https://help.dicey.com/en/articles/15220417-same-game-parlays-at-dicey"
+      },
+      {
+        "label": "Duel: bet builder, read 18 September 2026",
+        "url": "https://duel.com/policies/sports-betting-rules"
+      },
+      {
+        "label": "Duelbits: bet builder, read 16 September 2026",
+        "url": "https://assets.ctfassets.net/im9yudtc78wp/4OboyHmjneSScIQIBDq93x/cb8f79993a1f96d32a462cb00cbb8db7/RULESNEW.pdf"
+      },
+      {
+        "label": "Dustbit: bet builder, read 16 September 2026",
+        "url": "https://dustbit.com/legal/sportsbook-rules"
+      },
+      {
+        "label": "Flush: bet builder, read 16 September 2026",
+        "url": "https://flush.com/faq/games-sports/"
+      },
+      {
+        "label": "FortuneJack: bet builder, read 16 September 2026",
+        "url": "https://fortunejack.com/promotions/bet-builder"
+      },
+      {
+        "label": "Gamba: bet builder, read 16 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271639-why-can-t-i-cash-out-my-sports-bet"
+      },
+      {
+        "label": "Goated: bet builder, read 16 September 2026",
+        "url": "https://www.goated.com/policies/sports"
+      },
+      {
+        "label": "JackpotBet: bet builder, read 16 September 2026",
+        "url": "https://jackpot.bet/assets/legal/sport-settlement-rules.pdf"
+      },
+      {
+        "label": "MetaWin: bet builder, read 16 September 2026",
+        "url": "https://metawin.com/hub/sports/american-football/super-bowl/"
+      },
+      {
+        "label": "Qzino: bet builder, read 16 September 2026",
+        "url": "https://qzino.tech/docs/Qzino_Sports_Betting_Rules.pdf"
+      },
+      {
+        "label": "Rainbet: bet builder, read 16 September 2026",
+        "url": "https://rainbet.com/sportsbook-rules"
+      },
+      {
+        "label": "Razed: bet builder, read 16 September 2026",
+        "url": "https://www.razed.com/policy/sports-terms/"
+      },
+      {
+        "label": "Roobet: bet builder, read 16 September 2026",
+        "url": "https://roobet.com/sportsbook-policy"
+      },
+      {
+        "label": "Shock: bet builder, read 16 September 2026",
+        "url": "https://www.shock.com/policies/sportsbook"
+      },
+      {
+        "label": "Shuffle: bet builder, read 16 September 2026",
+        "url": "https://shuffle.com/sports?section=all"
+      },
+      {
+        "label": "Solcasino: bet builder, read 16 September 2026",
+        "url": "https://docs.solcasino.io/rules-and-conditions/sportsbook-terms-and-conditions"
+      },
+      {
+        "label": "Spartans: bet builder, read 16 September 2026",
+        "url": "https://spartans.com/help-center/sportsbook-rules-odds88"
+      },
+      {
+        "label": "Sportsbet.io: bet builder, read 16 September 2026",
+        "url": "https://sportsbet.io/blog/sportsbet-tips/bet-builder-betting-tips"
+      },
+      {
+        "label": "Stake: bet builder, read 16 September 2026",
+        "url": "https://help.stake.com/en/articles/9949694-what-is-a-same-game-multi"
+      },
+      {
+        "label": "Thrill: bet builder, read 16 September 2026",
+        "url": "https://intercom.help/thrill/en/articles/11464076-sportsbook-bet-types"
+      },
+      {
+        "label": "Winna: bet builder, read 18 September 2026",
+        "url": "https://winna.com/sports-terms"
+      },
+      {
+        "label": "Yeet: bet builder, read 16 September 2026",
+        "url": "https://help.yeet.com/en/articles/16973186-yeet-boost"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-sportsbook-maximum-payouts",
+        "label": "Sportsbook maximum payouts",
+        "hint": "How much a winning bet can actually pay, and the cash-out rules."
+      },
+      {
+        "href": "/guides/sportsbook-margin-explained",
+        "label": "Sportsbook margin, explained",
+        "hint": "Why combining legs adds to what the odds take."
+      },
+      {
+        "href": "/guides/crypto-sportsbook-welcome-bonuses",
+        "label": "Sportsbook welcome bonuses",
+        "hint": "Who has one, and the odds and wagering it needs."
       }
     ]
   }

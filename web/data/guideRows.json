@@ -1,5 +1,35 @@
 [
   {
+    "slug": "crypto-sportsbook-bet-builders",
+    "title": "Bet builders at crypto sportsbooks: who has them, and the rules that catch people out",
+    "mono": "BB",
+    "tint": "#57E39A",
+    "standfirst": "Almost every crypto sportsbook now offers a bet builder or same-game multi. We read the rules at 30, from what happens when a leg is void to which ones you can't cash out.",
+    "category": "Betting",
+    "readMins": 5,
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "bittensor-tao-coinbase-kraken-funding-staking",
+    "title": "Coinbase and Kraken report different restrictions on Bittensor transfers",
+    "mono": "TA",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase disabled TAO trading and staking. Kraken warned of transfer delays and separately suspended three services on Kraken Custody.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "australia-betstop-per-bet-rules-january-2027",
+    "title": "Australia moves to a per-bet test for BetStop breaches on January 1",
+    "mono": "AU",
+    "tint": "#6FB7FF",
+    "standfirst": "Australia’s communications regulator says each wager placed by a self-excluded customer could count as a separate breach from January 1.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-30"
+  },
+  {
     "slug": "singapore-police-tether-usdt-recovery",
     "title": "Singapore police say they recovered 3.84 million USDT with Tether’s help",
     "mono": "SG",
@@ -221,13 +251,13 @@
   },
   {
     "slug": "kraken-pix-spei-argentina-bank-transfers",
-    "title": "Kraken reports deposit and withdrawal problems in Brazil, Mexico and Argentina",
+    "title": "Kraken identifies issue affecting local transfers in Brazil, Mexico and Argentina",
     "mono": "KR",
     "tint": "#6FB7FF",
-    "standfirst": "Kraken says customers using Pix, SPEI and Argentine domestic bank transfers may also have trouble loading exchange rates.",
+    "standfirst": "Kraken said on December 29 that it was implementing a fix for an issue affecting three local funding methods.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   {
     "slug": "crypto-casino-christmas-new-year-promotions-2026",
@@ -301,13 +331,13 @@
   },
   {
     "slug": "kraken-tac-ton-deposit-delays",
-    "title": "Kraken clarifies GALA trading status as TAC deposit delays remain under investigation",
-    "mono": "KR",
+    "title": "Kraken says TAC deposits and withdrawals on TON are unavailable",
+    "mono": "TK",
     "tint": "#6FB7FF",
-    "standfirst": "Kraken says GALA trading remains available while it monitors Ethereum transfers. Its separate TAC notice concerns deposits on The Open Network.",
+    "standfirst": "Kraken expanded its TAC funding alert on December 30 after initially warning of possible deposit delays.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "slug": "goated-dana-white-1-million-race",
@@ -541,13 +571,13 @@
   },
   {
     "slug": "kraken-creditcoin-migration-december-2026",
-    "title": "Kraken delays Creditcoin migration; Ethereum funding remains available",
+    "title": "Kraken pauses Creditcoin transfers for rescheduled mainnet migration",
     "mono": "CT",
     "tint": "#6FB7FF",
-    "standfirst": "The exchange says the December 7–11 migration will not proceed as planned. A replacement date has not been confirmed.",
+    "standfirst": "Kraken says it disabled CTC deposits and withdrawals on December 29. The exchange expects trading to remain available during the move.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-10"
+    "updated": "2026-12-30"
   },
   {
     "slug": "curacao-register-4-december-2026",
