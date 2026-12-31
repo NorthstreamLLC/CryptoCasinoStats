@@ -1,4 +1,372 @@
 {
+  "crypto-casino-sponsorships": {
+    "published": "2026-12-31",
+    "data": "partners",
+    "key": [
+      "Six English football clubs appear on the sponsorship pages we read: Everton (Stake), Chelsea (Roobet), Leicester City (BC.Game), Sunderland (Shuffle), and Tottenham Hotspur and Aston Villa (Sportsbet.io).",
+      "Combat sports are the other favourite: Stake lists the UFC, Cloudbet sponsors the PFL and Karate Combat, and Rainbet names BKFC and several UFC fighters.",
+      "Esports deals run deep: Rollbit partners FaZe Clan, Duelbits is title sponsor of Team Liquid’s CS2 roster, Razed sponsors Heroic and Stake lists Team Vitality and Astralis.",
+      "Britain plans to ban sponsorship by operators without a Gambling Commission licence from August 2027, with no exemption for existing deals."
+    ],
+    "body": [
+      "Crypto casino names are on football shirts, fight canvases and esports jerseys, and many sign musicians and athletes as ambassadors. Below is what 16 casinos we cover say about their partners on their own sponsorship pages, menus and help centres, read between September and October 2026. Each casino’s own wording is in the table at the end, linked to the page it came from. Deals start and end often, so treat this as what each casino said on the day we read it.",
+      "## Football",
+      "Six English clubs appear. Stake’s sponsorships menu lists Everton, and Roobet’s homepage calls it an Official Partner of Chelsea FC. BC.Game says it became Leicester City’s Official Principal Partner in 2024. Shuffle says it is an official partner of Sunderland AFC, with a promotions hub for the club’s matches. Sportsbet.io lists two Premier League clubs: Tottenham Hotspur, which it says named it Official North America & Africa Betting Partner in a three-year deal from the 2026/27 season, and Aston Villa, its Official Crypto Betting Partner. In Scotland, Dunfermline Athletic’s own site lists Gamdom News as a front-of-shirt level partner.",
+      "Further afield, Stake lists Fortaleza FC, and BC.Game names the football clubs O’Higgins and Kwara United, as well as cricket’s St Kitts & Nevis Patriots, Deccan Gladiators and the Abu Dhabi T10 League.",
+      "## Fighting sports",
+      "Combat sports are the other big draw. Stake lists the UFC and fighter Alex Pereira. Cloudbet says it sponsors the Professional Fighters League and Karate Combat, and names UFC heavyweight champion Tom Aspinall as a partner. Rainbet calls itself an Official Partner of BKFC (Bare Knuckle Fighting Championship) and of fighters Sean Strickland, Justin Gaethje and Joshua Van. Roobet lists Charles Oliveira, Diego Lopes, Karate Combat and the boxing promoter Matchroom. 1win names Jon Jones as an ambassador, Duelbits names former UFC middleweight champion Michael Bisping, and Spartans has official partnership pages for the boxer Conor Benn and UFC contender Arman Tsarukyan.",
+      "## Esports",
+      "Rollbit says it is the official Counter-Strike gaming partner of FaZe Clan, with its logo on the team’s jerseys. Duelbits is title sponsor of Team Liquid’s Counter-Strike 2 roster, Razed sponsors Heroic, and Stake lists Team Vitality and Astralis. Roobet names 100 Thieves, and BC.Game runs its own BC Game Esports team.",
+      "## Stars and ambassadors",
+      "Stake’s list runs to more than 20 partners, including Drake, Kun Agüero, Iker Casillas and Eden Hazard. 1win names Luis Suárez, BC.Game lists Jason Derulo and Lil Pump, and Rainbet names 6ix9ine. Vave announced snooker player Judd Trump as its global brand ambassador in February 2023, and Spartans names the singer Era Istrefi. Duelbits also sponsors Battle of the Beasts, Eddie Hall’s strongman series, and the CUPRA KIRO Formula E team for the 2025/26 season.",
+      "Not every casino goes this route. Dicey names no sports team or ambassador, and instead credits its backers: Magic Eden, which it says built the site, and the investors Sequoia, Greylock and Paradigm. JackpotBet names only one partner, IBankroll.",
+      "## What Britain’s 2027 rules could change",
+      "Several of these deals are with British clubs and British sport. On 26 December 2026 the British government said it would bar gambling companies without a Gambling Commission licence from sponsorship and physical advertising from August 2027, including shirt sleeves, pitchside boards and naming rights, with no exemption for deals already signed. Whether a particular deal is affected depends on whether the operator holds a British licence, which the sponsorship pages we read don’t say. Our report on the plan has the detail.",
+      "A sponsorship tells you a casino has money to spend on marketing. It says nothing about its licence, its terms or how quickly it pays, so check those on its review before you sign up."
+    ],
+    "sources": [
+      {
+        "label": "1win: partners, read 17 September 2026",
+        "url": "https://1win.com/blog/ambassadors"
+      },
+      {
+        "label": "BC.Game: partners, read 18 September 2026",
+        "url": "https://bc.game/sponsorship"
+      },
+      {
+        "label": "Cloudbet: partners, read 17 September 2026",
+        "url": "https://www.cloudbet.com/en/lp/partnerships"
+      },
+      {
+        "label": "Dicey: partners, read 17 September 2026",
+        "url": "https://dicey.com/promotions"
+      },
+      {
+        "label": "Duelbits: partners, read 18 September 2026",
+        "url": "https://help.duelbits.com/en/articles/16844073-duelbits-sponsorships"
+      },
+      {
+        "label": "Gamdom: partners, read 18 September 2026",
+        "url": "https://www.dafc.co.uk/"
+      },
+      {
+        "label": "JackpotBet: partners, read 17 September 2026",
+        "url": "https://jackpot.bet/loyalty"
+      },
+      {
+        "label": "Rainbet: partners, read 17 September 2026",
+        "url": "https://rainbet.com/"
+      },
+      {
+        "label": "Razed: partners, read 1 October 2026",
+        "url": "https://www.razed.com/promotions/heroic/"
+      },
+      {
+        "label": "Rollbit: partners, read 18 September 2026",
+        "url": "https://rollbit.com/sponsorships/faze-clan"
+      },
+      {
+        "label": "Roobet: partners, read 18 September 2026",
+        "url": "https://roobet.com/"
+      },
+      {
+        "label": "Shuffle: partners, read 20 October 2026",
+        "url": "https://shuffle.com/promotions"
+      },
+      {
+        "label": "Spartans: partners, read 17 September 2026",
+        "url": "https://spartans.com/conor-benn"
+      },
+      {
+        "label": "Sportsbet.io: partners, read 18 September 2026",
+        "url": "https://sportsbet.io/partnerships"
+      },
+      {
+        "label": "Stake: partners, read 18 September 2026",
+        "url": "https://stake.com/"
+      },
+      {
+        "label": "Vave: partners, read 17 September 2026",
+        "url": "https://blog.vave.com/our-news/judd-trump-is-vaves-first-global-ambassador/"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/britain-gambling-sponsorship-ban-august-2027",
+        "label": "Britain’s sponsorship ban",
+        "hint": "What the August 2027 rules cover, and what they don’t."
+      },
+      {
+        "href": "/legal/curacao-licence-tracker",
+        "label": "Curaçao licence tracker",
+        "hint": "Where each casino stands on the regulator’s own register."
+      },
+      {
+        "href": "/guides/crypto-esports-betting-sites",
+        "label": "Esports betting compared",
+        "hint": "Which titles each sportsbook covers."
+      }
+    ]
+  },
+  "crypto-casino-races-raffles-challenges": {
+    "published": "2026-12-31",
+    "data": "races",
+    "key": [
+      "Most races rank you by how much you wager, but not all: Duelbits scores wager × (1 − RTP), so $100 on a 96% slot earns 400 points and $100 on 99.29% blackjack earns 71.",
+      "Pay depth varies hugely. Stake’s $100,000 Daily Race pays the top 5,000, Shuffle’s $100,000 weekly leaderboard the top 1,000, while Flush’s $10,000 weekly race pays 15 places.",
+      "Weekly raffles reward volume more gently: Roobet’s $100,000 raffle and Stake’s $75,000 raffle give one ticket per $1,000 wagered; Rainbet gives every participant a free ticket.",
+      "Challenges (first to hit a target multiplier at a minimum bet) run at Shuffle, Winna, Rainbet, Betplay and Wager.com. Winna doesn’t count bonus buys."
+    ],
+    "body": [
+      "Alongside the welcome bonus and rakeback, most crypto casinos run something that never ends: a daily or weekly wager race, a raffle, or a board of challenges. They are the promotions you’re in by default, so it is worth knowing how each one ranks you. Below is what 41 casinos we cover say about theirs, read from their own promotions pages, terms and help centres between September and December 2026. Every casino’s wording is in the table at the end, linked to the page it came from. Prize pools change often, so treat the figures as what the page said on the day we read it.",
+      "## How races rank you",
+      "A wager race is a leaderboard: the more you bet in the period, the higher you place, and the top places share a prize pool. Most count every dollar the same, but several weight bets by game. Duelbits scores wager × (1 − RTP), so $100 on a 96% RTP slot is worth 400 points and $100 on 99.29% blackjack is worth 71. Housebets and Thrill rank by XP rather than by amount wagered, and Housebets weights XP by each game’s house edge; Acebet says its points vary with house edge too.",
+      "Others weight by category. Winna’s races count slots about 4x, sports about 3x and its Originals about 1x. Rainbet counts sportsbook bets 3x in its daily, weekly and monthly races. Qzino gives 0.75 points per $1 on its originals, 1 point on slots and 40 on sports. The practical upshot is the same everywhere: low-edge games such as blackjack or Originals move you up the board slowly, by design.",
+      "## The biggest standing pools",
+      "Duel lists a $3,000,000 monthly race alongside a $25,000 daily race. Rainbet’s monthly race page is headlined “$1M Monthly Race”, paying $100,000 for first and still $1,600 at 100th. Gamdom’s King of the Hill pays $500,000 to the top 1,000 twice a month, plus a $30,000 daily board for the top 200. Stake runs a $100,000 Daily Race, Shuffle a $100,000 weekly leaderboard and Razed a $100,000 monthly race.",
+      "## Who gets paid",
+      "The number of places paid matters more to most players than the headline pool. Stake’s daily race pays the top 5,000, and Shuffle and Gamdom (bi-weekly) pay the top 1,000. Thrill’s $50,000 weekly race pays 350 places, down to $8. At the other end, Flush’s $10,000 weekly race pays 15 places, from $2,000 to $100, Degen’s $25,000 weekly race pays the top 20 with $10,000 for first, and MetaWin’s $15,000 race pays 20 places with $7,500 for first. Gamdom says King of the Hill prizes need no extra wagering and don’t expire; Acebet says race rewards must be claimed within 7 days.",
+      "## Raffles: tickets for volume",
+      "A raffle draws winners at random from tickets earned by wagering, so a small player can win, though more volume still means more tickets. Roobet’s weekly raffle is usually $100,000 split among 100 winners, with one ticket per $1,000 of qualified wagers. Stake’s $75,000 Weekly Raffle also gives one ticket per $1,000. Toshibet’s $25,000 raffle gives one ticket per $100 on casino and three per $100 on sports. BC.Game’s $20,000 Weekly Raffle draws 150 winners every Monday at 12:00 UTC, and Solcasino’s $10,000 raffle draws every Saturday at 23:55 UTC, with one ticket per $500 wagered.",
+      "Rainbet gives every participant one free ticket and one more per $500 wagered, then draws 50 tickets worth $400 each. Gamba runs a weekly progressive lottery from $10,000, drawn every Saturday at 15:00 UTC, with a free ticket per $100 wagered and extra tickets at $0.10. Shuffle’s SHFL Lottery is different again: each ticket needs 50 staked SHFL, its own token.",
+      "## Challenges: first past the post",
+      "A challenge sets a target, such as hitting a set multiplier on a named slot at a minimum bet, and the first player to do it wins the prize. Shuffle, Winna, Rainbet, Betplay and Wager.com run these. The rules are strict: Winna counts only base-game bets, not bonus buys; Shuffle needs at least Wood rank ($500 wagered) to claim; Rainbet requires a verified account. BC.Game, Acebet and Whale.io run mission or quest systems instead. Acebet’s 15 missions pay $0.10 to $5.00 each for tasks such as depositing $10 or enabling 2FA, while BC.Game’s quest hub pays cash, free bets or bonuses per task, with long-term medals on top.",
+      "## Where the casinos’ own pages disagree",
+      "Three casinos contradict themselves. 500 Casino’s rewards overview describes weekly and daily Royales, while its Royales article describes a monthly one with a $250,000 pool. MetaWin’s race page says daily while its terms and promotions list say weekly. Spartans’ leaderboard page showed an empty table marked “Coming soon” while its promotions page advertised a monthly leaderboard as live. Check the live page before you chase any of them.",
+      "A race doesn’t change the odds of the games you play. Its prizes are a rebate on volume, and only the top places get back a meaningful share of what they wagered, so it is worth entering races with the play you were going to do anyway rather than betting more to climb a board."
+    ],
+    "sources": [
+      {
+        "label": "1win: races, read 17 September 2026",
+        "url": "https://1win.com/rules"
+      },
+      {
+        "label": "500 Casino: races, read 17 September 2026",
+        "url": "https://help.500.casino/en/articles/5971517-what-are-royales-and-how-do-they-work"
+      },
+      {
+        "label": "7Bit: races, read 18 September 2026",
+        "url": "https://7bitcasino.com/tournaments"
+      },
+      {
+        "label": "Acebet: races, read 17 September 2026",
+        "url": "https://acebet.co/race"
+      },
+      {
+        "label": "Acebet: challenges, read 16 September 2026",
+        "url": "https://acebet.co/"
+      },
+      {
+        "label": "BC.Game: races, read 18 September 2026",
+        "url": "https://help.bc.support/en/articles/7831135-the-ultimate-collection-of-all-the-bonuses"
+      },
+      {
+        "label": "BC.Game: raffle, read 18 September 2026",
+        "url": "https://help.bc.support/en/articles/8278975-weekly-raffle"
+      },
+      {
+        "label": "BC.Game: challenges, read 18 September 2026",
+        "url": "https://help.bc.support/en/articles/14480749-quest"
+      },
+      {
+        "label": "BetFury: races, read 29 October 2026",
+        "url": "https://docs.betfury.com/betfury/battles-and-tournaments/fight-and-share-up-to-usd100-000.md"
+      },
+      {
+        "label": "Betplay: races, read 15 September 2026",
+        "url": "https://betplay.io/en/info/promotions"
+      },
+      {
+        "label": "Betplay: challenges, read 18 September 2026",
+        "url": "https://betplay.io/"
+      },
+      {
+        "label": "Bitcasino.io: races, read 17 September 2026",
+        "url": "https://bitcasino.io/promotions"
+      },
+      {
+        "label": "BitStarz: races, read 17 September 2026",
+        "url": "https://www.bitstarz.com/tournaments/slotwars"
+      },
+      {
+        "label": "CoinCasino: challenges, read 18 September 2026",
+        "url": "https://www.coincasino.com/en/promotions"
+      },
+      {
+        "label": "Degen: races, read 29 October 2026",
+        "url": "https://api.degen.com/v1/promo/weekly-race-content"
+      },
+      {
+        "label": "Dicey: races, read 17 September 2026",
+        "url": "https://dicey.com/promotions/9d5f00e4-e7c9-4f80-b07c-21341bac4732"
+      },
+      {
+        "label": "Dicey: raffle, read 17 September 2026",
+        "url": "https://help.dicey.com/en/articles/15630583-what-is-rain-and-how-does-it-work"
+      },
+      {
+        "label": "Duel: races, read 16 October 2026",
+        "url": "https://duel.com/casino#leaderboard"
+      },
+      {
+        "label": "Duelbits: races, read 29 October 2026",
+        "url": "https://help.duelbits.com/en/articles/5351385-leaderboard-explained"
+      },
+      {
+        "label": "Dustbit: races, read 17 September 2026",
+        "url": "https://dustbit.com/promotions/community-share"
+      },
+      {
+        "label": "Flush: races, read 17 September 2026",
+        "url": "https://flush.com/promotion-page/race/flush-races/"
+      },
+      {
+        "label": "FortuneJack: races, read 17 September 2026",
+        "url": "https://fortunejack.com/tournaments"
+      },
+      {
+        "label": "Gamba: raffle, read 17 September 2026",
+        "url": "https://help.gamba.com/en/articles/8271541-weekly-progressive-lottery"
+      },
+      {
+        "label": "Gamdom: races, read 29 October 2026",
+        "url": "https://help.gamdom.com/en/articles/9721638-what-is-king-of-the-hill-and-how-does-it-work"
+      },
+      {
+        "label": "Goated: races, read 29 October 2026",
+        "url": "https://www.goated.com/llms-full.txt"
+      },
+      {
+        "label": "Housebets: races, read 5 December 2026",
+        "url": "https://help.housebets.com/en/articles/819716-how-do-weekly-and-monthly-leaderboards-work"
+      },
+      {
+        "label": "JackpotBet: races, read 17 September 2026",
+        "url": "https://jackpot.bet/blog/jackpot-weekly-competitions-52"
+      },
+      {
+        "label": "MetaWin: races, read 18 September 2026",
+        "url": "https://metawin.com/promotions/daily-race/"
+      },
+      {
+        "label": "Qzino: races, read 17 September 2026",
+        "url": "https://qzino.ai/promotions/weekly-race"
+      },
+      {
+        "label": "Rainbet: races, read 20 October 2026",
+        "url": "https://rainbet.com/monthly-race"
+      },
+      {
+        "label": "Rainbet: raffle, read 17 September 2026",
+        "url": "https://rainbet.com/raffle"
+      },
+      {
+        "label": "Rainbet: challenges, read 29 October 2026",
+        "url": "https://help.rainbet.com/en/articles/10331015-challenges"
+      },
+      {
+        "label": "Razed: races, read 15 September 2026",
+        "url": "https://www.razed.com/promotions/"
+      },
+      {
+        "label": "Rollbit: races, read 18 September 2026",
+        "url": "https://rollbit.com/race"
+      },
+      {
+        "label": "Roobet: raffle, read 29 October 2026",
+        "url": "https://roobet.com/promotions"
+      },
+      {
+        "label": "Shock: races, read 17 September 2026",
+        "url": "https://help.shock.com/en/articles/10070298-ranks-rewards-and-bonuses"
+      },
+      {
+        "label": "Shuffle: races, read 29 October 2026",
+        "url": "https://help.shuffle.com/en/articles/10397850-weekly-100-000-leaderboard-promotion"
+      },
+      {
+        "label": "Shuffle: raffle, read 18 September 2026",
+        "url": "https://help.shuffle.com/en/articles/10024769-how-to-participate-in-the-shfl-lottery"
+      },
+      {
+        "label": "Shuffle: challenges, read 29 October 2026",
+        "url": "https://help.shuffle.com/en/articles/8117078-challenges-terms-conditions"
+      },
+      {
+        "label": "Solcasino: races, read 17 September 2026",
+        "url": "https://docs.solcasino.io/promotions-and-collaborations/promotions/usd25k-weekly-race-leaderboard.md"
+      },
+      {
+        "label": "Solcasino: raffle, read 17 September 2026",
+        "url": "https://docs.solcasino.io/promotions-and-collaborations/promotions/usd10k-weekly-raffle.md"
+      },
+      {
+        "label": "Spartans: races, read 17 September 2026",
+        "url": "https://spartans.com/leaderboard"
+      },
+      {
+        "label": "Sportsbet.io: races, read 17 September 2026",
+        "url": "https://sportsbet.io/promotions"
+      },
+      {
+        "label": "Stake: races, read 20 October 2026",
+        "url": "https://stake.com/promotions/category/casino"
+      },
+      {
+        "label": "Stake: raffle, read 29 October 2026",
+        "url": "https://stake.com/vip-club"
+      },
+      {
+        "label": "Thrill: races, read 29 October 2026",
+        "url": "https://intercom.help/thrill/en/articles/13159968-75-000-weekly-race"
+      },
+      {
+        "label": "Toshibet: raffle, read 18 September 2026",
+        "url": "https://toshi.bet/"
+      },
+      {
+        "label": "Vave: races, read 17 September 2026",
+        "url": "https://vave.com/tournaments/slot-race"
+      },
+      {
+        "label": "Wager.com: races, read 17 September 2026",
+        "url": "https://wager.com/challenges/"
+      },
+      {
+        "label": "Whale.io: challenges, read 18 September 2026",
+        "url": "https://whale.io/rewards"
+      },
+      {
+        "label": "Winna: races, read 29 October 2026",
+        "url": "https://winna.com/races/daily"
+      },
+      {
+        "label": "Winna: challenges, read 29 October 2026",
+        "url": "https://help.winna.com/en/articles/15054381-how-to-use-challenges"
+      },
+      {
+        "label": "Yeet: races, read 29 October 2026",
+        "url": "https://help.yeet.com/en/articles/12052425-offers-vip-program"
+      }
+    ],
+    "next": [
+      {
+        "href": "/bonuses#drops",
+        "label": "Running promotions",
+        "hint": "Time-limited tournaments and drops, soonest-ending first."
+      },
+      {
+        "href": "/guides/crypto-casino-cashback-and-reloads",
+        "label": "Cashback and reloads",
+        "hint": "What each casino gives back, and how often."
+      },
+      {
+        "href": "/guides/crypto-casino-vip-programmes-compared",
+        "label": "VIP programmes compared",
+        "hint": "Levels, perks and what it takes to climb."
+      }
+    ]
+  },
   "crypto-esports-betting-sites": {
     "published": "2026-12-31",
     "data": "esports",
@@ -797,7 +1165,9 @@
       "Confirmation requirements vary by network and receiving platform. Ethereum fees rise or fall with network demand and are paid in ETH. Solana transactions include network fees paid in SOL. Tron and other networks use their own fee models. The label 'crypto withdrawal' therefore does not describe one fixed cost or arrival time.",
       "## Common mistakes",
       "The costly errors are usually operational: selecting a different network at the casino than at the destination; omitting an exchange memo or tag; withdrawing below the receiving platform's crediting minimum; reusing an address without rechecking it; or contacting the wrong support team before identifying which stage has stalled.",
-      "If the casino marks a withdrawal complete, save the transaction ID and a screenshot of the cashier record. If the explorer shows the transaction confirmed but the destination has not credited it, contact the destination with that evidence. If there is no transaction ID, contact the casino. That distinction gets the issue to the team that can actually investigate it."
+      "If the casino marks a withdrawal complete, save the transaction ID and a screenshot of the cashier record. If the explorer shows the transaction confirmed but the destination has not credited it, contact the destination with that evidence. If there is no transaction ID, contact the casino. That distinction gets the issue to the team that can actually investigate it.",
+      "## What network confirmations mean",
+      "A confirmation is a measure of where a transaction sits in the receiving network's history. The exact reporting rules vary by network, and the receiving service decides when to credit a balance. Look up the TXID on the named network. If the transfer is visible but the balance remains unchanged, compare the destination and token with the cashier instructions, then keep the amount, time and transaction ID for official support. Check finality and the operator’s crediting threshold separately."
     ],
     "sources": [
       {
@@ -819,6 +1189,10 @@
       {
         "label": "Coinbase: prohibited and conditional-use policy",
         "url": "https://www.coinbase.com/legal/prohibited_use"
+      },
+      {
+        "label": "Ethereum documentation on transactions",
+        "url": "https://ethereum.org/developers/docs/transactions/"
       }
     ],
     "next": [
@@ -836,6 +1210,11 @@
         "href": "/guides/bankroll-separation",
         "label": "Choose a wallet route",
         "hint": "When a self-custody wallet adds useful control."
+      },
+      {
+        "href": "/guides/what-a-crypto-transaction-hash-can-tell-you",
+        "label": "Read a transaction ID",
+        "hint": "See the information the block explorer can confirm."
       }
     ]
   },
@@ -4491,24 +4870,30 @@
     "published": "2026-12-30",
     "contentType": "news",
     "key": [
-      "Coinbase posted its first notice at 23:20 Pacific time on December 29, already December 30 in New York.",
-      "Kraken distinguished delays on its funding gateway from unavailable deposits, withdrawals and staking on Kraken Custody at 12:03 UTC."
+      "Coinbase re-enabled TAO trading and staking 25 minutes before sends and receives on December 30.",
+      "Kraken marked its TAO incident resolved at 10:32 UTC on December 31."
     ],
     "body": [
-      "Coinbase said customers could face delays sending or receiving Bittensor (TAO) and could no longer trade or stake the asset when it issued its December 29 Pacific time alert. The exchange said fiat deposits and withdrawals were unaffected.",
-      "## Two different service levels at Kraken",
-      "Kraken first warned of possible TAO funding delays at 08:56 UTC on December 30. Its update at 12:03 UTC specified a separate restriction for Kraken Custody customers. On that platform, TAO deposits, withdrawals and staking were unavailable.",
-      "For other customers, Kraken continued to describe deposits and withdrawals as potentially delayed. Its notice did not announce a TAO trading suspension.",
-      "Neither incident notice gave a restoration time or established a common cause."
+      "Kraken and Coinbase have both closed their Bittensor incidents. The service notices distinguish the ability to trade TAO from the ability to move the asset between accounts.",
+      "## Coinbase restored services in stages",
+      "Coinbase reported the disruption late on December 29 Pacific time. At 10:21 a.m. Pacific on December 30 it said trading and staking were back while transfers remained disabled. Sends and receives followed at 10:46 a.m., with a warning that some customers could still experience delays.",
+      "Coinbase closed the incident at 3:08 p.m. Pacific that day. It said fiat deposits and withdrawals were unaffected.",
+      "## What Kraken restored",
+      "Kraken had warned on December 30 of potential transfer delays and separately described unavailable deposits, withdrawals and staking for Kraken Custody clients. Its December 31 resolution recorded the funding, institutional custody and institutional staking components as operational.",
+      "The exchanges did not identify a shared cause in these notices. Neither closure confirms the settlement time of any individual transfer."
     ],
     "sources": [
       {
-        "label": "Coinbase Bittensor incident, Pacific time",
+        "label": "Coinbase | TAO incident in Pacific time",
         "url": "https://status.coinbase.com/incidents/s6h7wngjbs7h"
       },
       {
-        "label": "Kraken Bittensor funding and custody incident",
+        "label": "Kraken incident notice",
         "url": "https://status.kraken.com/incidents/jxpsvyxv8hhb"
+      },
+      {
+        "label": "Kraken public incident history | jxpsvyxv8hhb in UTC",
+        "url": "https://status.kraken.com/api/v2/incidents.json"
       }
     ]
   },
@@ -4672,6 +5057,270 @@
         "href": "/guides/crypto-sportsbook-welcome-bonuses",
         "label": "Sportsbook welcome bonuses",
         "hint": "Who has one, and the odds and wagering it needs."
+      }
+    ]
+  },
+  "crypto-casino-trends-to-watch-in-2027": {
+    "published": "2026-12-31",
+    "key": [
+      "Watch payment routes and network crediting separately.",
+      "Compare published eligibility and opt-in terms rather than headline prize pools.",
+      "Check wallet coverage before interpreting on-chain figures."
+    ],
+    "body": [
+      "Going into 2027, three useful questions are changing faster than most lists of casinos. Which payment routes work for which users? Where are promotion rules published? And what does the site actually disclose about deposits and withdrawals? These are areas to monitor, and each can be checked against public evidence.",
+      "## Payment methods are only part of the experience",
+      "One operator may offer cards through an on-ramp and settle balances or withdrawals in crypto. Another may support deposits on several networks but accept a particular asset on only one of them. Follow changes in supported networks, minimums, fees and account verification together. The relevant test is whether the complete withdrawal route is documented for your location.",
+      "## Look for the rule behind a promotion",
+      "Rewards pages can emphasize very different things, such as the size of a prize pool, the number of places paid or a temporary challenge. The useful signals are the date range, participation requirements, eligible games and claim step. This is also where terms and promotional pages can diverge. A dated source lets you distinguish an actual policy change from a banner that describes a previous cycle.",
+      "## Ask what a public data point covers",
+      "On-chain dashboards can report transactions attributed to listed wallets. Coverage can change as providers identify more wallets or support new chains. Put the source, observation date, currency and metric beside any reported figure. A wallet balance and a deposit-flow total have different units of meaning.",
+      "## How we will watch changes",
+      "Save the primary page when a claimed feature changes. Record what changed, what was available previously and whether the new wording applies to your location or account. Use the site’s guides below to check the current rules for a specific topic."
+    ],
+    "sources": [
+      {
+        "label": "FairGambling on-chain analytics methodology and display",
+        "url": "https://www.fairgambling.com/analytics"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-casinos-card-and-bank-deposits",
+        "label": "Card and bank deposits",
+        "hint": "Distinguish operator deposits from on-ramp conversions."
+      },
+      {
+        "href": "/guides/crypto-casino-races-raffles-challenges",
+        "label": "Races, raffles and challenges",
+        "hint": "Compare published eligibility and scoring rules."
+      },
+      {
+        "href": "/guides/casino-wallet-balances-vs-deposit-volume-explained",
+        "label": "Read wallet and deposit data",
+        "hint": "Identify what the metric actually measures."
+      }
+    ]
+  },
+  "what-a-crypto-transaction-hash-can-tell-you": {
+    "published": "2026-12-31",
+    "key": [
+      "Start with the exact network and transaction ID from the cashier.",
+      "An on-chain success and a credited casino balance are separate events.",
+      "Keep the network, time, amount and transaction reference for support."
+    ],
+    "body": [
+      "A transaction hash, often called a TXID in a cashier, is a reference for looking up a transfer on a specific network. It can tell you whether a transaction is visible and what the network records about it. It does not show the private crediting decision on an exchange or a casino account.",
+      "## Start with the right network",
+      "Copy the transaction reference from the sender’s transaction or withdrawal history. Open a reputable explorer for the network stated there. Two networks can use similar-looking addresses or identifiers. Use the network named in your receipt and compare the full destination, asset and amount shown by the explorer.",
+      "## Read the transfer rather than the headline",
+      "On Ethereum, the transaction result and any token transfer are distinct fields in an explorer. When you are moving a token, check the token and transfer amount within that record. Also check the timestamp and whether the transaction is included in a block. A sending service may mark its own request complete before a receiving service credits the balance.",
+      "## Keep the evidence you can share safely",
+      "If the wallet or casino still has not credited the transfer, save the asset, network, transaction ID, destination, amount and time. Privately contact the operator through its official support page. A transaction ID can let someone inspect public activity around the address, so avoid posting it together with account details in public chat. Passwords, recovery phrases and one-time codes are never needed to look up a public transaction."
+    ],
+    "sources": [
+      {
+        "label": "Ethereum documentation on transactions",
+        "url": "https://ethereum.org/developers/docs/transactions/"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-casino-withdrawals",
+        "label": "Confirmations and cashier status",
+        "hint": "Read the refreshed guide to network confirmations and operator review."
+      },
+      {
+        "href": "/guides/crypto-casino-withdrawal-fees-and-limits",
+        "label": "Withdrawal fees and limits",
+        "hint": "Review the operator requirements before sending."
+      }
+    ]
+  },
+  "casino-wallet-balances-vs-deposit-volume-explained": {
+    "published": "2026-12-31",
+    "key": [
+      "Wallet balances have a timestamp. Deposit volumes have a period.",
+      "Both figures depend on wallet attribution and tracked chains.",
+      "Look separately at published withdrawal terms and the operator’s records."
+    ],
+    "body": [
+      "A crypto casino dashboard can show a large deposit total beside a smaller wallet balance. The numbers can both be correct. One reports incoming activity during a window. The other reports what is visible at a particular moment in the wallets the source tracks.",
+      "## Spot the difference between a stock and a flow",
+      "Suppose that a source attributes $12 million of deposits to a casino over 30 days and $2 million in balances to its tracked hot wallets on the final day. The first is a flow. The second is a snapshot. Subtracting the second from the first does not reveal how much the casino earned or how much it paid out. You would need wallet movements, withdrawals, internal transfers and other records to answer those questions.",
+      "## Read the attribution notes",
+      "A monitoring service can only count wallets and chains it has mapped. It may exclude cold storage, fiat activity, wallets managed by another service and addresses it cannot identify. A sharp change can reflect a newly attributed wallet or a price move as well as activity. Check the coverage date and the category definitions before comparing two operators.",
+      "## Use the metric for the right decision",
+      "For payment and withdrawal questions, go to current published limits and the operator’s account or cashier records. An on-chain dashboard gives evidence about tracked activity. Whether a platform covers all obligations requires separate evidence and analysis."
+    ],
+    "sources": [
+      {
+        "label": "FairGambling tracker and wallet transparency",
+        "url": "https://www.fairgambling.com/transparency"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-casino-withdrawals",
+        "label": "Crypto casino withdrawals",
+        "hint": "Check the operator and network steps independently."
+      },
+      {
+        "href": "/guides/what-a-crypto-transaction-hash-can-tell-you",
+        "label": "Read a transaction ID",
+        "hint": "Learn what a transfer record can show."
+      }
+    ]
+  },
+  "how-to-identify-fake-crypto-casino-support-accounts": {
+    "published": "2026-12-31",
+    "key": [
+      "Open support independently from the operator’s website.",
+      "Keep recovery phrases, passwords and authentication codes private.",
+      "Record suspicious contact details and reach the actual operator if you already responded."
+    ],
+    "body": [
+      "A direct message asking about your withdrawal can seem credible when the timing is right. A profile picture, familiar name or copied support badge is easy to imitate. Start a fresh support session on the operator’s own website and ask whether it has an open request for your account.",
+      "## Check the request against a known route",
+      "Type the official website address or use your saved bookmark. Open the operator’s help page from there. A community moderator may be able to point you toward a guide, and an official payment or identity question belongs in the operator’s support flow. Keep documents out of public chat and only open an upload request after verifying the route.",
+      "## Slow down when the message creates pressure",
+      "Pause if someone asks you to pay a separate fee to release funds, install a remote access tool or share a wallet recovery phrase. Close the conversation. If the sender claims a deadline, confirm that it is real through official support before you act. Keep screenshots of the sender and the request without showing private account information.",
+      "## If you already responded",
+      "Contact the operator through the verified channel, secure the email and password connected to the account, and review any active sessions. For a wallet-related issue, use independently verified guidance from your wallet provider. Keep the transaction reference and timeline without sending passwords, codes or recovery phrases. The FTC publishes separate advice on reporting scams and what to do after paying a scammer."
+    ],
+    "sources": [
+      {
+        "label": "FTC consumer guidance on avoiding and reporting scams",
+        "url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/what-a-crypto-transaction-hash-can-tell-you",
+        "label": "Read a transaction reference",
+        "hint": "Gather useful evidence without exposing credentials."
+      },
+      {
+        "href": "/guides/crypto-casino-withdrawals",
+        "label": "Withdrawal troubleshooting",
+        "hint": "Identify which part of the transfer is delayed."
+      }
+    ]
+  },
+  "bet365-operating-loss-annual-accounts-march-2026": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "The group filed accounts with Companies House on December 29 for the 52 weeks ended March 29, 2026.",
+      "Its operating loss was GBP 378,000. Profit before tax reached GBP 173.874 million."
+    ],
+    "body": [
+      "bet365 Group recorded a small operating loss on turnover of GBP 4.038 billion for the 52 weeks ended March 29. The accounts filed on December 29 show why the company still earned GBP 85.711 million after tax.",
+      "## Direct costs climbed as turnover held steady",
+      "Sports and gaming turnover edged up from GBP 4.036 billion in the preceding 52 weeks. Direct costs rose from GBP 896.542 million to GBP 1.171 billion. That left GBP 2.867 billion in gross profit for the latest period.",
+      "After administrative expenses and other operating income, the group recorded a GBP 378,000 operating loss. In the previous period sports and gaming produced GBP 227.631 million in operating profit. The prior consolidated figure was lower at GBP 217.405 million because it included losses from discontinued football operations.",
+      "## What brought the group back into profit",
+      "Interest and similar income added GBP 60.397 million. Gains from changes in the fair value of investments added another GBP 113.855 million. Together they lifted the result to GBP 173.874 million before tax.",
+      "After a tax charge of GBP 88.163 million, profit for the period came to GBP 85.711 million, down from GBP 249.697 million in the preceding period."
+    ],
+    "sources": [
+      {
+        "label": "Companies House | bet365 Group Limited filing history",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04241161/filing-history"
+      },
+      {
+        "label": "bet365 Group accounts | printed page 25, consolidated statement",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04241161/filing-history/MzU2MjU2NTU0MWFkaXF6a2N4/document?format=pdf&download=0"
+      }
+    ]
+  },
+  "binance-loans-req-tusd-collateral-january-2027": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "Binance named Request and TrueUSD in its December 31 collateral notice.",
+      "The cutoff is January 6, 2027 at 10:00 UTC, or 5 a.m. in New York."
+    ],
+    "body": [
+      "Binance will stop accepting Request (REQ) and TrueUSD (TUSD) as collateral for its loan products on January 6. The change also reaches borrowers who already have open positions secured by either token.",
+      "## Which positions will close",
+      "The exchange says both Flexible Loans and VIP Loans will automatically close all outstanding positions backed by the two assets at the cutoff. Binance says it will do so without another reminder and advises affected customers to repay before then to avoid potential losses.",
+      "## Collateral and trading are separate",
+      "The decisive detail is which asset secures the loan. The notice covers REQ and TUSD pledged as collateral. It does not announce the removal of either asset from spot trading or a suspension of wallet transfers."
+    ],
+    "sources": [
+      {
+        "label": "Binance Loans | REQ and TUSD collateral notice",
+        "url": "https://www.binance.com/en/support/announcement/detail/8018a51c99cf408085463de26184550b"
+      }
+    ]
+  },
+  "coinbase-january-8-2027-maintenance": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "The December 28 notice puts the start around 9 p.m. Eastern on Friday, January 8.",
+      "The scheduled window extends to 1 a.m. Eastern on Saturday, January 9. Coinbase says the timing could change."
+    ],
+    "body": [
+      "Coinbase has scheduled system maintenance for Friday, January 8, 2027. The exchange says some customers may experience reduced performance across multiple products for up to four hours.",
+      "## One window across two dates",
+      "The status page displays a 6 p.m. to 10 p.m. Pacific window. In New York that corresponds to 9 p.m. Friday through 1 a.m. Saturday. In UTC the entire window falls on January 9, from 02:00 to 06:00.",
+      "## What Coinbase has confirmed",
+      "The exchange describes a potential slowdown for some users. Its December 28 announcement does not identify individual assets or networks, specify which products could be affected or announce a blanket suspension of deposits, withdrawals or trading.",
+      "Coinbase says the timing is an estimate and that it will post progress updates on the incident page. The scheduled end time is not a guarantee of normal service by that minute."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase | January 8 scheduled maintenance",
+        "url": "https://status.coinbase.com/incidents/9kzmw64rnx20"
+      }
+    ]
+  },
+  "ethereum-staking-legacy-withdrawal-credentials": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "The Foundation expects Heze in early 2027. No mainnet date has been set.",
+      "Existing validators using 0x00 would keep operating through Heze. Those still using it at Izar are expected to exit."
+    ],
+    "body": [
+      "Ethereum validators using the original 0x00 withdrawal format face two different cutoffs. The Ethereum Foundation names the first consensus upgrade as Heze in its December 31 notice. It expects Heze in early 2027 but has yet to announce an activation date.",
+      "The notice concerns validator operators and people depositing directly into the staking contract. The Foundation says ordinary ETH holders need take no action. Staking providers handle credentials for their customers.",
+      "## A queued deposit can miss the cutoff",
+      "At Heze, the network is set to skip deposits that would create new validators using 0x00 credentials. The Foundation warns that the ETH in those deposits would be lost. This includes deposits sent before activation that are still waiting in the queue when the rules take effect.",
+      "## Existing balances face a different risk",
+      "Existing 0x00 validators would continue earning rewards and receiving top-ups through Heze. Their operators would still have time to convert before Izar, the following consensus upgrade.",
+      "The Foundation expects Izar to remove that conversion route and force remaining 0x00 validators to exit. Their ETH would stay in the validator balance without a usable withdrawal address. The Foundation leaves open the possibility of future recovery but gives no assurance or timetable.",
+      "Neither upgrade has a confirmed activation date. These plans concern staking credentials and do not announce a suspension of ordinary ETH transfers."
+    ],
+    "sources": [
+      {
+        "label": "Ethereum Foundation | legacy validator withdrawal credentials",
+        "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators"
+      }
+    ]
+  },
+  "kraken-gnot-deposits-withdrawals-paused": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "Kraken first reported GNOT withdrawal problems and delays to incoming deposits on December 26.",
+      "On December 31 the exchange described both deposits and withdrawals as paused."
+    ],
+    "body": [
+      "Kraken says customers still cannot deposit or withdraw Gno.land tokens through its GNOT funding service. In a December 31 update at 12:23 UTC, the exchange attributed the continuing pause to disabled token transfers on the Gno.land network.",
+      "## What the first notice covered",
+      "Kraken opened the incident at 13:17 UTC on December 26. It described withdrawals as unavailable and warned that deposits already sent could take longer to appear in customer accounts.",
+      "Twenty-four minutes later, Kraken said it had identified the issue and was implementing a fix. That update did not announce a return to service.",
+      "## What remains unresolved",
+      "The December 31 notice explicitly covers both directions of transfer. It gives no estimate for reopening and no timetable for crediting individual deposits.",
+      "Kraken identifies the affected service as GNOT funding. The incident notice does not announce a trading halt, a delisting or a restriction on other assets."
+    ],
+    "sources": [
+      {
+        "label": "Kraken | Gno.land funding incident",
+        "url": "https://status.kraken.com/incidents/x5x6kxhs5252"
       }
     ]
   }

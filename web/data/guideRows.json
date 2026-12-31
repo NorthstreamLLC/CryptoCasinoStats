@@ -1,5 +1,115 @@
 [
   {
+    "slug": "kraken-gnot-deposits-withdrawals-paused",
+    "title": "Kraken says Gno.land deposits and withdrawals remain paused",
+    "mono": "GN",
+    "tint": "#6FB7FF",
+    "standfirst": "Kraken said on December 31 that GNOT transfers remain disabled on Gno.land. The exchange gave no reopening time.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "ethereum-staking-legacy-withdrawal-credentials",
+    "title": "Ethereum outlines two deadlines for legacy staking credentials",
+    "mono": "ET",
+    "tint": "#6FB7FF",
+    "standfirst": "The Ethereum Foundation names Heze as the first upgrade and Izar as the next. Recovery of locked funds remains uncertain.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "coinbase-january-8-2027-maintenance",
+    "title": "Coinbase schedules January 8 maintenance that could run past midnight in New York",
+    "mono": "CB",
+    "tint": "#6FB7FF",
+    "standfirst": "Coinbase says some customers may see slower service across several products during an estimated four-hour window.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "binance-loans-req-tusd-collateral-january-2027",
+    "title": "Binance sets January 6 deadline for loans backed by REQ and TUSD",
+    "mono": "BN",
+    "tint": "#6FB7FF",
+    "standfirst": "Binance says it will automatically close outstanding Flexible and VIP loans using either token as collateral at 10:00 UTC on January 6.",
+    "category": "Crypto",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "bet365-operating-loss-annual-accounts-march-2026",
+    "title": "bet365 records a GBP 378,000 operating loss but remains profitable",
+    "mono": "B3",
+    "tint": "#6FB7FF",
+    "standfirst": "Investment gains and interest helped bet365 Group finish the 52 weeks to March 29 with GBP 85.7 million in profit after tax.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "crypto-casino-sponsorships",
+    "title": "Crypto casino sponsorships: the clubs, fighters and teams each casino names",
+    "mono": "SP",
+    "tint": "#FF7EB6",
+    "standfirst": "From Everton and Chelsea to FaZe Clan and the UFC, crypto casinos spend heavily on sport. We read the sponsorship pages of the casinos we cover to see who backs whom, and which deals Britain’s 2027 rules could reach.",
+    "category": "Industry",
+    "readMins": 5,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "how-to-identify-fake-crypto-casino-support-accounts",
+    "title": "How to Identify Fake Crypto Casino Support Accounts",
+    "mono": "SC",
+    "tint": "#71E1BA",
+    "standfirst": "Check whether a support message is genuine before sharing anything about a casino account, wallet or payment.",
+    "category": "Crypto",
+    "readMins": 2,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "casino-wallet-balances-vs-deposit-volume-explained",
+    "title": "Casino Wallet Balances vs. Deposit Volume Explained",
+    "mono": "WV",
+    "tint": "#71E1BA",
+    "standfirst": "Read a hot-wallet balance and a rolling deposit total without treating either number as a casino’s reserves or revenue.",
+    "category": "Crypto",
+    "readMins": 2,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "what-a-crypto-transaction-hash-can-tell-you",
+    "title": "What a Crypto Transaction Hash Can Tell You",
+    "mono": "TX",
+    "tint": "#71E1BA",
+    "standfirst": "Read a transaction ID in the right block explorer and separate its network status from the operator’s deposit or withdrawal records.",
+    "category": "Crypto",
+    "readMins": 2,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "crypto-casino-trends-to-watch-in-2027",
+    "title": "Crypto Casino Trends to Watch in 2027",
+    "mono": "27",
+    "tint": "#71E1BA",
+    "standfirst": "A practical 2027 watchlist for payment routes, published promotion rules and how crypto casinos disclose their operating data.",
+    "category": "News",
+    "readMins": 2,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "crypto-casino-races-raffles-challenges",
+    "title": "Crypto casino races, raffles and challenges: what each one runs, and how you are ranked",
+    "mono": "RR",
+    "tint": "#FFB648",
+    "standfirst": "Most crypto casinos run a standing wager race, and a growing number add weekly raffles and multiplier challenges. We read the rules at 41, from who pays 5,000 places to whose points favour slots.",
+    "category": "Bonuses",
+    "readMins": 6,
+    "updated": "2026-12-31"
+  },
+  {
     "slug": "crypto-esports-betting-sites",
     "title": "Esports betting at crypto casinos: which titles each sportsbook covers",
     "mono": "ES",
@@ -21,13 +131,13 @@
   },
   {
     "slug": "bittensor-tao-coinbase-kraken-funding-staking",
-    "title": "Coinbase and Kraken report different restrictions on Bittensor transfers",
+    "title": "Kraken closes Bittensor incident after Coinbase restores TAO transfers",
     "mono": "TA",
     "tint": "#6FB7FF",
-    "standfirst": "Coinbase disabled TAO trading and staking. Kraken warned of transfer delays and separately suspended three services on Kraken Custody.",
+    "standfirst": "Kraken marked funding, custody and staking operational on December 31. Coinbase closed its own incident the previous afternoon Pacific time.",
     "category": "Crypto",
     "readMins": 1,
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   {
     "slug": "australia-betstop-per-bet-rules-january-2027",
@@ -857,7 +967,7 @@
     "standfirst": "A withdrawal is not finished when the casino approves it. Check the network, address, transaction ID and receiving-wallet policy before moving funds.",
     "category": "Crypto",
     "readMins": 8,
-    "updated": "2026-11-16"
+    "updated": "2026-12-31"
   },
   {
     "slug": "sportsbook-margin-explained",
