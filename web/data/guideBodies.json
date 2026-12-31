@@ -1,4 +1,201 @@
 {
+  "crypto-esports-betting-sites": {
+    "published": "2026-12-31",
+    "data": "esports",
+    "key": [
+      "All 38 crypto sportsbooks that name their esports titles include Counter-Strike. Dota 2 is named by 36 and League of Legends by 32.",
+      "Valorant drops to 27 and Rainbow Six to 15. Roobet, BC.Game, Gamdom, Duelbits and Winna don’t list Valorant among their esports titles.",
+      "Thrill names the most titles (29), ahead of Duel (21) and Shock (17). Only those three name Deadlock and Marvel Rivals.",
+      "A short list isn’t always a short book: several casinos only name their headline games, so check the esports lobby before you deposit."
+    ],
+    "body": [
+      "Most crypto casinos with a sportsbook take esports bets, but the range runs from one game to almost thirty. Below is what each sportsbook we cover names on its own esports page, in its sports rules or in its help centre, read in September 2026. The full list for every casino, with its own wording and a link to the page, is in the table at the end.",
+      "## Counter-Strike, Dota 2 and League of Legends are everywhere",
+      "Of the 38 sportsbooks that name any titles, all 38 name Counter-Strike (CS2, or CS:GO on older pages). Dota 2 is named by 36 and League of Legends by 32. If those three are what you bet on, almost any of them will do, and the choice comes down to odds, limits and bonuses rather than coverage.",
+      "## Valorant and Rainbow Six thin the field",
+      "Valorant is named by 27 sportsbooks. The ones that don’t name it include Roobet, BC.Game, Gamdom, Duelbits, Winna, 500 Casino, Whale.io, JackpotBet, Vave, Housebets and Degen. Rainbow Six is named by 15, Mobile Legends by 14 and Honor of Kings (also listed as King of Glory) by 11. Call of Duty is named by nine: Duel, Flush, Goated, JackpotBet, Shock, Spartans, Stake, Thrill and Vave.",
+      "## Newer games are rare",
+      "Only Duel, Shock and Thrill name Deadlock and Marvel Rivals. Fortnite is named by Shock, Shuffle and Thrill, and PUBG by Acebet, Flush, Shock and Thrill. Rocket League is wider, at nine: Betplay, CoinCasino, Dicey, Duel, Razed, Shock, Shuffle, Thrill and Toshibet.",
+      "## The widest lists",
+      "Thrill names 29 titles, Duel 21 and Shock 17, followed by Acebet with 16 and 1win, CoinCasino and Toshibet with 13 each. Thrill’s list runs from CS2 and Dota 2 to StarCraft, Warcraft III, Age of Empires and GeoGuessr. Shock’s comes from its sportsbook rules, which have sections for each title, including battle-royale games such as Free Fire and Apex Legends.",
+      "## Sports simulations count too",
+      "Several books file football, basketball and cricket video games under esports. EA Sports FC (or FIFA) is named by nine sportsbooks, NBA 2K by eight and Cricket 24 by seven. Stake’s esports page also names Madden, and CS2 Duels and Dota 2 Duels, head-to-head formats; Dicey’s lobby lists CS2 Duels too.",
+      "## A short list isn’t proof of a small book",
+      "Roobet, Gamdom and Duelbits name three titles each, BC.Game, Winna and Whale.io two, and 500 Casino one. In most of these cases the page we read only named its headline games: Roobet’s sports page says there are more, and 500 Casino’s help centre uses CS:GO as an example without giving a full list. Degen is the uncertain one: Counter-Strike appears only as a menu item in its sports section, and it makes no explicit statement about esports. Spartans’ sportsbook rules cover CS2, Dota 2, Valorant, League of Legends and Call of Duty, but the lobby menu we saw did not list esports.",
+      "Esports calendars also change quickly, so a title with no tournament running may disappear from a lobby for weeks. If you bet on one game, open the casino’s esports lobby and check it has markets before you deposit."
+    ],
+    "sources": [
+      {
+        "label": "1win: esports titles, read 16 September 2026",
+        "url": "https://1win.com/betting/esport"
+      },
+      {
+        "label": "500 Casino: esports titles, read 16 September 2026",
+        "url": "https://help.500.casino/en/articles/5970866-guide-to-matchbetting"
+      },
+      {
+        "label": "Acebet: esports titles, read 18 September 2026",
+        "url": "https://acebet.co/sports"
+      },
+      {
+        "label": "BC.Game: esports titles, read 16 September 2026",
+        "url": "https://betting.bc.game/guidebook/how-to-bet-on-cs2-bc-game/"
+      },
+      {
+        "label": "BetFury: esports titles, read 16 September 2026",
+        "url": "https://bf1.io/esports"
+      },
+      {
+        "label": "Betplay: esports titles, read 18 September 2026",
+        "url": "https://betplay.io/en/sportsbook"
+      },
+      {
+        "label": "Cloudbet: esports titles, read 16 September 2026",
+        "url": "https://www.cloudbet.com/en/esports"
+      },
+      {
+        "label": "CoinCasino: esports titles, read 18 September 2026",
+        "url": "https://www.coincasino.com/en/sports"
+      },
+      {
+        "label": "Cybet: esports titles, read 16 September 2026",
+        "url": "https://guidebook.cybet.com/solana-casino/"
+      },
+      {
+        "label": "Degen: esports titles, read 16 September 2026",
+        "url": "https://degen.com/sports?sport=counter-strike"
+      },
+      {
+        "label": "Dicey: esports titles, read 16 September 2026",
+        "url": "https://dicey.com/esports"
+      },
+      {
+        "label": "Duel: esports titles, read 18 September 2026",
+        "url": "https://duel.com/policies/sports-betting-rules"
+      },
+      {
+        "label": "Duelbits: esports titles, read 16 September 2026",
+        "url": "https://duelbits.com/blog/guide/duelbits-review/"
+      },
+      {
+        "label": "Dustbit: esports titles, read 16 September 2026",
+        "url": "https://dustbit.com/legal/sportsbook-rules"
+      },
+      {
+        "label": "Flush: esports titles, read 16 September 2026",
+        "url": "https://flush.com/sports/"
+      },
+      {
+        "label": "FortuneJack: esports titles, read 16 September 2026",
+        "url": "https://fortunejack.com/best-dogecoin-casino/"
+      },
+      {
+        "label": "Gamba: esports titles, read 16 September 2026",
+        "url": "https://gamba.com/policies/sportsbook"
+      },
+      {
+        "label": "Gamdom: esports titles, read 16 September 2026",
+        "url": "https://help.gamdom.com/en/articles/13239748-getting-started-at-gamdom"
+      },
+      {
+        "label": "Goated: esports titles, read 16 September 2026",
+        "url": "https://www.goated.com/policies/sports"
+      },
+      {
+        "label": "Housebets: esports titles, read 18 September 2026",
+        "url": "https://www.housebets.com/sports"
+      },
+      {
+        "label": "JackpotBet: esports titles, read 16 September 2026",
+        "url": "https://jackpot.bet/assets/legal/sport-settlement-rules.pdf"
+      },
+      {
+        "label": "MetaWin: esports titles, read 16 September 2026",
+        "url": "https://metawin.com/hub/sports/"
+      },
+      {
+        "label": "Qzino: esports titles, read 16 September 2026",
+        "url": "https://qzino.tech/docs/Qzino_Sports_Betting_Rules.pdf"
+      },
+      {
+        "label": "Rainbet: esports titles, read 16 September 2026",
+        "url": "https://rainbet.com/sportsbook"
+      },
+      {
+        "label": "Razed: esports titles, read 17 September 2026",
+        "url": "https://www.razed.com/sports"
+      },
+      {
+        "label": "Rollbit: esports titles, read 16 September 2026",
+        "url": "https://blog.rollbit.com/sports-event-of-the-week-esports/"
+      },
+      {
+        "label": "Roobet: esports titles, read 16 September 2026",
+        "url": "https://roobet.com/sports"
+      },
+      {
+        "label": "Shock: esports titles, read 16 September 2026",
+        "url": "https://www.shock.com/policies/sportsbook"
+      },
+      {
+        "label": "Shuffle: esports titles, read 16 September 2026",
+        "url": "https://shuffle.com/sports/esports"
+      },
+      {
+        "label": "Solcasino: esports titles, read 16 September 2026",
+        "url": "https://docs.solcasino.io/rules-and-conditions/sportsbook-terms-and-conditions"
+      },
+      {
+        "label": "Spartans: esports titles, read 16 September 2026",
+        "url": "https://spartans.com/help-center/sportsbook-rules-odds88"
+      },
+      {
+        "label": "Sportsbet.io: esports titles, read 16 September 2026",
+        "url": "https://sportsbet.io/sports/esports-betting"
+      },
+      {
+        "label": "Stake: esports titles, read 16 September 2026",
+        "url": "https://stake.com/sports/esports"
+      },
+      {
+        "label": "Thrill: esports titles, read 18 September 2026",
+        "url": "https://thrill.com/policies/sports-rules"
+      },
+      {
+        "label": "Toshibet: esports titles, read 18 September 2026",
+        "url": "https://toshi.bet/"
+      },
+      {
+        "label": "Vave: esports titles, read 16 September 2026",
+        "url": "https://blog.vave.com/betting/vave-casino-sports-betting-options-odds-tips/"
+      },
+      {
+        "label": "Whale.io: esports titles, read 18 September 2026",
+        "url": "https://whale.io/"
+      },
+      {
+        "label": "Winna: esports titles, read 16 September 2026",
+        "url": "https://winna.com/"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/crypto-sportsbook-bet-builders",
+        "label": "Bet builders at crypto sportsbooks",
+        "hint": "Who has them, and the cash-out rules that catch people out."
+      },
+      {
+        "href": "/guides/crypto-sportsbook-maximum-payouts",
+        "label": "Sportsbook maximum payouts",
+        "hint": "How much a winning bet can actually pay."
+      },
+      {
+        "href": "/guides/crypto-sportsbook-welcome-bonuses",
+        "label": "Sportsbook welcome bonuses",
+        "hint": "Who has one, and the odds and wagering it needs."
+      }
+    ]
+  },
   "brazil-bans-sports-betting-and-online-casinos": {
     "published": "2026-10-05",
     "key": [
