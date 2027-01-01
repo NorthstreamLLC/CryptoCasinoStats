@@ -1,5 +1,65 @@
 [
   {
+    "slug": "wynn-billings-contract-al-marjan-island-2030",
+    "title": "Wynn ties CEO stock grant to Al Marjan Island performance",
+    "mono": "WY",
+    "tint": "#6FB7FF",
+    "standfirst": "Wynn Resorts extended Craig Billings’ employment agreement through March 2030 and tied a one-time stock award to the resort’s performance.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "connecticut-kalshi-novig-self-exclusion-list",
+    "title": "Connecticut denies Kalshi and Novig access to self-exclusion identities",
+    "mono": "CT",
+    "tint": "#6FB7FF",
+    "standfirst": "Connecticut declined to share the identities of people who signed up for voluntary self-exclusion with Kalshi and Novig.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "singapore-pools-identity-incident-sms-notifications",
+    "title": "Singapore Pools changes its SMS guidance after identity data incident",
+    "mono": "SG",
+    "tint": "#6FB7FF",
+    "standfirst": "Singapore Pools now says it will text affected people who have no registered email address. Those messages will contain no clickable links.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "kentucky-north-carolina-prediction-market-tax-bases",
+    "title": "Kentucky and North Carolina set different tax bases for prediction markets",
+    "mono": "US",
+    "tint": "#6FB7FF",
+    "standfirst": "Two statutes specify January 1, 2027. Kentucky includes contract purchase amounts in its definition of fees, while North Carolina taxes net trading fee revenue.",
+    "category": "Law",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "doubleu-games-doubledown-tender-january-2027",
+    "title": "DoubleU accepts 13.8 million DoubleDown depositary shares and opens a second window",
+    "mono": "DU",
+    "tint": "#6FB7FF",
+    "standfirst": "The company says the tendered shares and its existing holding represent about 94.9% of DoubleDown, just short of the threshold for one proposed route to full ownership.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "bragg-gaming-december-2026-insider-financing",
+    "title": "Bragg closes US$2.4 million financing led by its chair",
+    "mono": "BG",
+    "tint": "#6FB7FF",
+    "standfirst": "The gaming supplier issued two-year notes paying 12% annual interest and warrants for nearly 1.46 million common shares.",
+    "category": "News",
+    "readMins": 1,
+    "updated": "2026-12-31"
+  },
+  {
     "slug": "kraken-gnot-deposits-withdrawals-paused",
     "title": "Kraken says Gno.land deposits and withdrawals remain paused",
     "mono": "GN",

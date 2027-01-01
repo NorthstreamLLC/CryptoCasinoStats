@@ -5323,5 +5323,146 @@
         "url": "https://status.kraken.com/incidents/x5x6kxhs5252"
       }
     ]
+  },
+  "bragg-gaming-december-2026-insider-financing": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "Bragg announced the initial closing on December 29. Insiders took US$2.4 million in unsecured subordinated notes.",
+      "The placement has a US$3 million ceiling. Bragg has not counted potential subsequent closings in the initial amount."
+    ],
+    "body": [
+      "Bragg Gaming Group raised US$2.4 million in the first closing of its private placement. Tekkorp Consolidated Holdings LP, controlled by Bragg chair Matt Davey, led the group of insiders who took part.",
+      "## How the borrowing works",
+      "The notes mature two years after issuance. Interest accrues at 12% per year, compounds quarterly and is payable at maturity. The debt is unsecured and ranks behind obligations to senior creditors, including the company's Bank of Montreal credit facility.",
+      "Bragg said it will use the net proceeds for working capital and general corporate purposes.",
+      "## The warrants carry a Canadian dollar price",
+      "Bragg also issued 1,456,800 warrants. Each allows its holder to purchase one common share for C$1.175 within 36 months of issuance. Issuing warrants does not establish that holders have exercised them.",
+      "The company said further investors could participate on the same terms up to an overall US$3 million limit. Its December 29 announcement confirms only the first US$2.4 million."
+    ],
+    "sources": [
+      {
+        "label": "Bragg Gaming Group | initial private placement close",
+        "url": "https://www.bragg.group/bragg-gaming-group-closes-us-2-4-million-financing-led-by-chair-matt-davey/"
+      }
+    ]
+  },
+  "doubleu-games-doubledown-tender-january-2027": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "DoubleU reported on December 30 that it had accepted 13,796,021 DoubleDown depositary shares for payment.",
+      "The subsequent offer at US$16.25 per depositary share is scheduled to end January 11 at 5 p.m. New York time unless extended."
+    ],
+    "body": [
+      "DoubleU Games has accepted roughly 84.5% of DoubleDown Interactive's outstanding American depositary shares for payment. The initial tender expired at 5 p.m. New York time on December 29, according to a company announcement filed with the US Securities and Exchange Commission.",
+      "## Why the two percentages differ",
+      "The 84.5% figure counts depositary shares tendered and still in the offer at the deadline. DoubleU also holds ordinary shares directly. Combining the interests brings the total to approximately 94.9% of DoubleDown's outstanding common shares, the company said.",
+      "## What happens at 95%",
+      "DoubleU opened a subsequent offer period on December 30. It offers the same US$16.25 per depositary share in cash, less applicable withholding taxes and without interest. The scheduled closing time is January 11, 2027 at 5 p.m. in New York, subject to extension.",
+      "DoubleU says its holding after that window will determine how it pursues the remaining shares. At 95% or more, it intends to use a controlling shareholder squeeze-out. The December 30 filing does not establish that the threshold has been reached or that the remaining shares have changed hands."
+    ],
+    "sources": [
+      {
+        "label": "DoubleU Games | SEC tender offer exhibit",
+        "url": "https://www.sec.gov/Archives/edgar/data/1815365/000119312526513951/d168519dex99a5c.htm"
+      }
+    ]
+  },
+  "kentucky-north-carolina-prediction-market-tax-bases": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "Kentucky KRS 138.506 specifies 14.25% of operator transaction fees and a monthly return.",
+      "North Carolina Session Law 2026-41 sets a 6% tax on net trading fee revenue allocated to the state, with an annual return."
+    ],
+    "body": [
+      "Kentucky and North Carolina use different measures of prediction market activity in tax provisions dated to take effect January 1, 2027. Both put the tax on operators. The statutory percentages apply to different amounts.",
+      "## Kentucky includes the contract purchase",
+      "Kentucky defines a transaction fee to include the operator charge for completing an event contract transaction and the amount a consumer pays to buy a contract from the operator. The statute sets a 14.25% rate and calls for payment and a return by the twentieth day of the following month.",
+      "## North Carolina allows deductions",
+      "North Carolina sets a 6% rate on net trading fee revenue attributable to the state. The law allows deductions including broker or market maker compensation, incentives and rebates, certain platform or clearing fees and withdrawal fees. It specifies an annual return.",
+      "Section 44.9 expressly separates the tax from licensing or registration requirements. Its effective date applies to qualifying revenue received from January 1.",
+      "These dates and rates describe the enacted texts. They do not establish whether a court has restricted collection or whether an individual platform may operate in either state."
+    ],
+    "sources": [
+      {
+        "label": "Kentucky KRS 138.506 | both pages",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58271#page=2"
+      },
+      {
+        "label": "North Carolina SL 2026-41 | section 44.9",
+        "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html"
+      }
+    ]
+  },
+  "singapore-pools-identity-incident-sms-notifications": {
+    "published": "2026-12-31",
+    "contentType": "news",
+    "key": [
+      "Singapore Pools said on December 29 that the incident affected about 494,000 people.",
+      "On December 31 it added a limited exception to its earlier email-only notification plan."
+    ],
+    "body": [
+      "Singapore Pools has begun emailing people affected by an incident involving its identity checks. Its December 31 update says anyone without an email address on file will instead receive a text message. Two days earlier, the operator had ruled out text notifications.",
+      "## How to check a message",
+      "The operator says its texts will contain no clickable links. It will not ask recipients for personal information, passwords, one-time codes or banking credentials during notification. Anyone unsure about a message can verify it directly with Singapore Pools on +65 6786 6688.",
+      "## Which information was accessed",
+      "Singapore Pools identified the incident on December 26 and suspended the affected onboarding system. It said the exposure involved people who had verified their identity at branches or by video. People who used Singpass for verification were unaffected, according to the operator.",
+      "The information included names, identification numbers, home addresses, birth dates and nationalities. About 500 supporting documents were also accessed. That figure counts documents, separate from the estimated 494,000 people affected.",
+      "The operator said it found no evidence of compromised betting accounts, passwords or balances, or of unauthorised bets or financial transactions connected to the incident. Its December 29 statement described the investigation as ongoing."
+    ],
+    "sources": [
+      {
+        "label": "Singapore Pools | notification amendment on the same page",
+        "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+      }
+    ]
+  },
+  "connecticut-kalshi-novig-self-exclusion-list": {
+    "published": "2026-12-30",
+    "contentType": "news",
+    "key": [
+      "The companies made a joint request dated November 19, according to the state response.",
+      "Connecticut said access is limited to licensed gaming operators for the purpose of blocking gaming services and marketing to those listed."
+    ],
+    "body": [
+      "The Connecticut Department of Consumer Protection rejected a joint request from Kalshi and Novig for the identities of people on the state’s voluntary self-exclusion list. The department released its response on December 28.",
+      "## Who can receive the data",
+      "The department said Connecticut law limits disclosure to licensed gaming operators so they can withhold gambling services and marketing from those who opted out. It said neither company held a Connecticut licence to provide gaming services.",
+      "The state’s response describes the options available to people who register, including preventing new accounts, preventing wagers or restricting how much they can spend. The decision concerned access to personal information under Connecticut’s system."
+    ],
+    "sources": [
+      {
+        "label": "Connecticut Department of Consumer Protection announcement",
+        "url": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/consumer-protection-denies-kalshi-novig-requests-for-identities"
+      },
+      {
+        "label": "Department response to the joint request",
+        "url": "https://portal.ct.gov/dcp/-/media/dcp/news-releases-from-the-department-of-consumer-protection/2026/kalshi--novig-vse-list.pdf?hash=2C74E5AA68BF54F424EC428422F75552&rev=6c14ab81a7064112aac73f09f8b61a8c"
+      }
+    ]
+  },
+  "wynn-billings-contract-al-marjan-island-2030": {
+    "published": "2026-12-30",
+    "contentType": "news",
+    "key": [
+      "Wynn amended three executive contracts effective December 23, 2026.",
+      "Wynn said the value of the CEO award will depend on adjusted EBITDAM at Wynn Al Marjan Island."
+    ],
+    "body": [
+      "Wynn Resorts has extended chief executive Craig Billings’ contract through March 31, 2030. Its December 23 securities filing also links a one-time grant of common stock to a financial measure at Wynn Al Marjan Island.",
+      "## A property-specific measure",
+      "Wynn identified the resort’s adjusted EBITDAM as the basis for valuing the grant. The agreement sets a compensation measure. It gives no operating result for the property.",
+      "## Other executive agreements",
+      "The same filing extended general counsel Jacqui Krum’s agreement through December 23, 2029. Her base salary rises from $825,000 to $925,000. Her target annual restricted-stock grant increases from 135% to 200% of base salary.",
+      "Wynn also amended chief financial officer Craig Fullalove’s agreement. The company said all three amendments took effect on December 23."
+    ],
+    "sources": [
+      {
+        "label": "Wynn Resorts Form 8-K, Item 5.02",
+        "url": "https://investors.wynnresorts.com/node/21686/html"
+      }
+    ]
   }
 }
