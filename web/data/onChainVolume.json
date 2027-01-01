@@ -5,16 +5,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$117.5M",
-        "note": "3.0% market share · 64.1K unique depositors · 402.2K total deposits",
+        "value": "$118.4M",
+        "note": "3.0% market share · 64.8K unique depositors · 407.7K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/1win"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$35.2M",
-        "note": "TRX, ETH, BSC, SOL, TON, POLYGON, LTC, BTC, XRP, STELLAR, DOGE",
+        "value": "$35.4M",
+        "note": "TRX, ETH, BSC, SOL, TON, LTC, POLYGON, BTC, XRP, STELLAR, DOGE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/1win"
       },
@@ -34,16 +34,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$24.5M",
-        "note": "0.6% market share · 10.9K unique depositors · 77.3K total deposits",
+        "value": "$25.1M",
+        "note": "0.6% market share · 11.0K unique depositors · 78.7K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/500casino"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$3.9M",
-        "note": "TRX, SOL, ETH, BSC, LTC, POLYGON, BTC, AVAX, CARDANO, DOGE, XRP, BCH, STELLAR",
+        "value": "$4.0M",
+        "note": "TRX, SOL, ETH, BSC, LTC, POLYGON, BTC, AVAX, CARDANO, DOGE, BCH, XRP, STELLAR",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/500casino"
       },
@@ -92,16 +92,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$148.4M",
-        "note": "3.8% market share · 50.5K unique depositors · 253.9K total deposits",
+        "value": "$150.4M",
+        "note": "3.8% market share · 50.8K unique depositors · 256.6K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/bcgame"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$16.0M",
-        "note": "SOL, BSC, TRX, ARBITRUM, ETH, POLYGON, BASE, XRP",
+        "value": "$15.7M",
+        "note": "SOL, BSC, TRX, ARBITRUM, ETH, POLYGON, XRP, BASE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/bcgame"
       },
@@ -121,8 +121,8 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$19.6M",
-        "note": "0.5% market share · 8.6K unique depositors · 40.9K total deposits",
+        "value": "$20.2M",
+        "note": "0.5% market share · 8.6K unique depositors · 41.2K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/betfury"
       },
@@ -130,7 +130,7 @@
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
         "value": "$3.8M",
-        "note": "TRX, ETH, SOL, BSC, TON, POLYGON, OPTIMISM, ARBITRUM, XRP, AVAX",
+        "note": "ETH, TRX, BSC, POLYGON, TON, OPTIMISM, ARBITRUM, SOL, AVAX, XRP",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/betfury"
       },
@@ -163,7 +163,7 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$33.9M",
+        "value": "$34.0M",
         "note": "0.9% market share · 7.4K unique depositors · 14.9K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/cloudbet"
@@ -171,8 +171,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$16.1M",
-        "note": "ETH, SOL, TRX, BSC, POLYGON, AVAX, BTC, BASE, CARDANO, TON, BCH, LTC, STELLAR, DASH, DOGE",
+        "value": "$15.9M",
+        "note": "ETH, SOL, TRX, BSC, POLYGON, AVAX, BTC, BASE, TON, CARDANO, BCH, LTC, STELLAR, DASH, DOGE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/cloudbet"
       },
@@ -192,15 +192,15 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$2.7M",
-        "note": "0.1% market share · 1.7K unique depositors · 11.3K total deposits",
+        "value": "$2.8M",
+        "note": "0.1% market share · 1.7K unique depositors · 11.5K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/coincasino"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$3.3M",
+        "value": "$3.4M",
         "note": "ETH, TRX, BSC, SOL, TON",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/coincasino"
@@ -251,14 +251,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$4.9M",
-        "note": "0.1% market share · 7.5K unique depositors · 26.8K total deposits",
+        "note": "0.1% market share · 7.5K unique depositors · 27.1K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/degen"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$589.5K",
+        "value": "$597.5K",
         "note": "SOL, ETH, LTC, TRX, BTC, DOGE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/degen"
@@ -300,16 +300,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$15.1M",
-        "note": "0.4% market share · 5.0K unique depositors · 22.0K total deposits",
+        "value": "$15.2M",
+        "note": "0.4% market share · 5.0K unique depositors · 22.2K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/dicey"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$6.9M",
-        "note": "ETH, SOL, TRX, BTC",
+        "value": "$6.8M",
+        "note": "SOL, ETH, TRX, BTC",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/dicey"
       },
@@ -329,15 +329,15 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$237.0M",
-        "note": "6.0% market share · 46.1K unique depositors · 223.7K total deposits",
+        "value": "$240.5M",
+        "note": "6.1% market share · 46.4K unique depositors · 226.4K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/duel"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$24.5M",
+        "value": "$23.9M",
         "note": "TRX, ETH, SOL, BSC, POLYGON, XRP, TON, AVAX, HEDERA",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/duel"
@@ -358,8 +358,8 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$16.1M",
-        "note": "0.4% market share · 10.1K unique depositors · 47.2K total deposits",
+        "value": "$16.3M",
+        "note": "0.4% market share · 10.1K unique depositors · 47.6K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/duelbits"
       },
@@ -388,14 +388,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$1.2M",
-        "note": "0.0% market share · 563 unique depositors · 976 total deposits",
+        "note": "0.0% market share · 569 unique depositors · 992 total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/dustbit"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$411.1K",
+        "value": "$402.2K",
         "note": "ETH, SOL, TRX, BSC",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/dustbit"
@@ -408,15 +408,15 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$37.3K",
-        "note": "0.0% market share · 100 unique depositors · 180 total deposits",
+        "value": "$37.4K",
+        "note": "0.0% market share · 100 unique depositors · 181 total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/flush"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$4.8K",
+        "value": "$4.9K",
         "note": "TRX, POLYGON, BTC, BSC, DOGE, ETH",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/flush"
@@ -438,14 +438,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$8.2M",
-        "note": "0.2% market share · 10.3K unique depositors · 77.1K total deposits",
+        "note": "0.2% market share · 10.4K unique depositors · 77.8K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/gamba"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$630.9K",
+        "value": "$644.4K",
         "note": "SOL, ETH, TRX, BSC, POLYGON, TON, XRP",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/gamba"
@@ -466,16 +466,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$166.4M",
-        "note": "4.2% market share · 25.3K unique depositors · 417.1K total deposits",
+        "value": "$170.5M",
+        "note": "4.3% market share · 25.4K unique depositors · 423.6K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/gamdom"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$2.1M",
-        "note": "SOL, ETH, TRX, XRP, BSC, BASE",
+        "value": "$3.2M",
+        "note": "BASE, ETH, SOL, XRP, TRX, BSC",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/gamdom"
       },
@@ -496,14 +496,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$3.3M",
-        "note": "0.1% market share · 3.7K unique depositors · 22.0K total deposits",
+        "note": "0.1% market share · 3.7K unique depositors · 22.3K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/goated"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$667.0K",
+        "value": "$672.5K",
         "note": "TRX, BSC, ETH, SOL, XRP, BTC, LTC",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/goated"
@@ -532,8 +532,8 @@
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$322.0K",
-        "note": "ETH, BSC, POLYGON, TRX, SOL",
+        "value": "$674.2K",
+        "note": "TRX, ETH, BSC, POLYGON, SOL",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/housebets"
       },
@@ -582,8 +582,8 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$20.9M",
-        "note": "0.5% market share · 11.8K unique depositors · 81.3K total deposits",
+        "value": "$21.7M",
+        "note": "0.5% market share · 11.9K unique depositors · 82.3K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/metawin"
       },
@@ -612,14 +612,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$3.9M",
-        "note": "0.1% market share · 5.1K unique depositors · 19.5K total deposits",
+        "note": "0.1% market share · 5.1K unique depositors · 19.7K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/qzino"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$906.3K",
+        "value": "$905.7K",
         "note": "TRX, BSC, ETH, SOL, TON, POLYGON",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/qzino"
@@ -640,15 +640,15 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$355.9M",
-        "note": "9.1% market share · 89.3K unique depositors · 955.8K total deposits",
+        "value": "$358.3M",
+        "note": "9.0% market share · 89.7K unique depositors · 966.8K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/rainbet"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$68.2M",
+        "value": "$66.8M",
         "note": "SOL, ETH, BASE, BSC, TRX, POLYGON, LTC, BTC, ARBITRUM, DOGE, CARDANO, TON",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/rainbet"
@@ -669,8 +669,8 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$26.5M",
-        "note": "0.7% market share · 13.3K unique depositors · 46.5K total deposits",
+        "value": "$26.7M",
+        "note": "0.7% market share · 13.4K unique depositors · 46.9K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/razed"
       },
@@ -711,16 +711,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$317.4M",
-        "note": "8.1% market share · 56.8K unique depositors · 712.8K total deposits",
+        "value": "$321.0M",
+        "note": "8.1% market share · 57.2K unique depositors · 722.2K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/roobet"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$40.6M",
-        "note": "ETH, TRX, SOL, BSC, BTC, XRP, BASE, ARBITRUM, LTC, DOGE",
+        "value": "$40.7M",
+        "note": "ETH, TRX, SOL, BSC, BTC, BASE, XRP, ARBITRUM, LTC, DOGE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/roobet"
       },
@@ -740,16 +740,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$3.4M",
-        "note": "0.1% market share · 1.4K unique depositors · 5.4K total deposits",
+        "value": "$3.5M",
+        "note": "0.1% market share · 1.5K unique depositors · 5.4K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/shock"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$129.2K",
-        "note": "ETH, LTC, SOL, BTC, XRP",
+        "value": "$47.4K",
+        "note": "ETH, BTC, LTC, SOL, XRP",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/shock"
       },
@@ -769,16 +769,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$252.4M",
-        "note": "6.4% market share · 75.9K unique depositors · 630.7K total deposits",
+        "value": "$258.0M",
+        "note": "6.5% market share · 76.6K unique depositors · 639.6K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/shuffle"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$17.6M",
-        "note": "BASE, SOL, ETH, POLYGON, BSC, TRX, BTC, XRP, TON, ARBITRUM, LTC, AVAX, DOGE",
+        "value": "$16.9M",
+        "note": "SOL, ETH, BSC, POLYGON, BASE, TRX, BTC, XRP, ARBITRUM, TON, LTC, AVAX, DOGE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/shuffle"
       },
@@ -798,15 +798,15 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$10.6M",
-        "note": "0.3% market share · 7.2K unique depositors · 56.1K total deposits",
+        "value": "$10.7M",
+        "note": "0.3% market share · 7.2K unique depositors · 56.6K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/solcasino"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$5.1M",
+        "value": "$4.0M",
         "note": "SOL, TRX, ETH, XRP, POLYGON, BSC, HYPE, ARBITRUM, AVAX, TON, BASE, DOGE, OPTIMISM",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/solcasino"
@@ -853,16 +853,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$1.80B",
-        "note": "46.0% market share · 790.6K unique depositors · 2.88M total deposits",
+        "value": "$1.82B",
+        "note": "45.9% market share · 793.3K unique depositors · 2.91M total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/stake"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$116.8M",
-        "note": "TRX, ETH, SOL, BSC, POLYGON, XRP",
+        "value": "$108.2M",
+        "note": "TRX, SOL, ETH, BSC, POLYGON, XRP",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/stake"
       },
@@ -882,8 +882,8 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$31.5M",
-        "note": "0.8% market share · 10.5K unique depositors · 126.1K total deposits",
+        "value": "$31.8M",
+        "note": "0.8% market share · 10.6K unique depositors · 127.9K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/thrill"
       },
@@ -912,14 +912,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$5.9M",
-        "note": "0.2% market share · 3.4K unique depositors · 23.7K total deposits",
+        "note": "0.2% market share · 3.5K unique depositors · 23.8K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/toshibet"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$896.9K",
+        "value": "$894.4K",
         "note": "ETH, SOL, TRX, BTC, BASE, POLYGON, BSC, ARBITRUM, LTC, DASH, DOGE, AVAX, MONAD",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/toshibet"
@@ -954,14 +954,14 @@
         "source": "FairGambling",
         "metric": "30-day deposit volume",
         "value": "$2.4M",
-        "note": "0.1% market share · 2.3K unique depositors · 9.4K total deposits",
+        "note": "0.1% market share · 2.3K unique depositors · 9.5K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/whaleio"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$76.3K",
+        "value": "$79.9K",
         "note": "BSC, SOL, TRX, ETH",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/whaleio"
@@ -982,16 +982,16 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$48.0M",
-        "note": "1.2% market share · 13.6K unique depositors · 161.6K total deposits",
+        "value": "$48.6M",
+        "note": "1.2% market share · 13.7K unique depositors · 163.5K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/winna"
       },
       {
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
-        "value": "$1.7M",
-        "note": "ETH, SOL, BSC, TRX, BASE, POLYGON, XRP, ARBITRUM, TON, LTC, DOGE, BTC",
+        "value": "$1.4M",
+        "note": "ETH, SOL, BSC, TRX, BASE, POLYGON, BTC, XRP, ARBITRUM, TON, LTC, DOGE",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/winna"
       },
@@ -1011,8 +1011,8 @@
       {
         "source": "FairGambling",
         "metric": "30-day deposit volume",
-        "value": "$36.9M",
-        "note": "0.9% market share · 4.5K unique depositors · 33.0K total deposits",
+        "value": "$37.3M",
+        "note": "0.9% market share · 4.5K unique depositors · 33.3K total deposits",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/yeet"
       },
@@ -1020,7 +1020,7 @@
         "source": "FairGambling",
         "metric": "Hot wallet balance (all chains)",
         "value": "$1.8M",
-        "note": "ETH, SOL, TRX, BSC, POLYGON, BASE, ARBITRUM, BTC, XRP, DOGE, LTC",
+        "note": "ETH, SOL, BSC, POLYGON, TRX, BASE, ARBITRUM, BTC, XRP, DOGE, LTC",
         "asOf": "2027-01-01",
         "sourceUrl": "https://www.fairgambling.com/yeet"
       },

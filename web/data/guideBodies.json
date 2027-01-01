@@ -1,4 +1,83 @@
 {
+  "crypto-casino-prediction-markets": {
+    "published": "2027-01-01",
+    "data": "predictions",
+    "key": [
+      "Nine crypto casinos we cover have a prediction-market section: 1win, BC.Game, BetFury, Betplay, CoinCasino, Cybet, Duelbits, Roobet and Toshibet.",
+      "Roobet’s are powered by Polymarket: you buy Yes or No shares priced $0.01 to $0.99, each winning share pays $1.00, and you can sell before the market resolves.",
+      "BetFury and Cybet describe theirs as fixed-odds betting on real-world events, and Duelbits pays stake × odds, with early cashout on some markets.",
+      "Roobet says money spent on positions doesn’t count toward Roobet Rewards, and that availability varies by region."
+    ],
+    "body": [
+      "Prediction markets let you bet on whether something will happen: an election result, a Bitcoin price by a set date, a film’s box office, even the weather. In the US they are at the centre of a legal fight over Kalshi and sports contracts, and several crypto casinos have added their own versions. Below is what nine casinos we cover say about theirs, read from their own sportsbook pages, menus and help centres in September 2026. Each casino’s wording is in the table at the end, linked to the page it came from.",
+      "## Who has them",
+      "1win calls its section Markets, BC.Game Predictions, Duelbits Predict and Roobet Prediction Markets. BetFury, Betplay, CoinCasino, Cybet and Toshibet each have a Predictions tab or section in their sportsbook. The topics overlap heavily: politics and elections, crypto prices, economy and finance, tech, culture and sport appear across most of them. CoinCasino says it lists more than 100 markets, and BC.Game’s categories run to weather, geopolitics and “Mentions”.",
+      "## Two different products under one name",
+      "The word covers two quite different things. Roobet’s markets are powered by Polymarket and work like an exchange: you buy Yes or No shares priced between $0.01 and $0.99, each winning share pays $1.00, and you can sell your position at any time before the market resolves. The price is the market’s view of the probability, and it moves as people trade.",
+      "Others describe a bookmaker’s product. BetFury says its Predictions are fixed-odds betting: each event has defined outcomes with their own odds, settled on publicly available data when the event concludes. Cybet’s are fixed-odds markets too, with each market’s settlement rules, deadline and official result source shown beside it. Duelbits’ markets are Yes/No or multiple-choice, pay stake × odds, and some offer an early cashout based on live odds and liquidity; Duelbits says a prediction can’t be changed or cancelled once confirmed.",
+      "1win, BC.Game, CoinCasino and Toshibet show their Yes/No markets priced as percentages, and BC.Game adds Orders and a Pro view. Their pages don’t say whether you are trading against other players or betting against the house, so check the rules of a market before you use it.",
+      "## Settlement can take a while",
+      "A sports market settles soon after the game. Roobet warns that complex events such as geopolitics can take much longer to resolve, and until then your money is tied up unless you sell. Cybet’s tooltip naming each market’s official result source is worth reading for the same reason: a market is only as clear as the rule that decides it.",
+      "## Rewards and regions",
+      "Roobet says money spent on prediction positions doesn’t count toward Roobet Rewards, so it won’t earn rakeback or progress there. It also says availability varies by region. The rest don’t say either way on the pages we read.",
+      "In the US, whether these markets are gambling is being fought out in court and in state legislatures. Kentucky and North Carolina have set taxes on prediction-market operators’ fees, and Connecticut refused Kalshi and Novig’s request for the identities of people on its self-exclusion list because neither holds a Connecticut gaming licence. None of that changes what an offshore crypto casino offers, but it shows how regulators are treating the product."
+    ],
+    "sources": [
+      {
+        "label": "1win: prediction markets, read 18 September 2026",
+        "url": "https://1win.com/betting/markets"
+      },
+      {
+        "label": "BC.Game: prediction markets, read 18 September 2026",
+        "url": "https://bc.game/predictions"
+      },
+      {
+        "label": "BetFury: prediction markets, read 18 September 2026",
+        "url": "https://betfury.com/sports/predictions"
+      },
+      {
+        "label": "Betplay: prediction markets, read 18 September 2026",
+        "url": "https://betplay.io/en/sportsbook"
+      },
+      {
+        "label": "CoinCasino: prediction markets, read 18 September 2026",
+        "url": "https://www.coincasino.com/en/sports"
+      },
+      {
+        "label": "Cybet: prediction markets, read 18 September 2026",
+        "url": "https://s3.ap-south-1.amazonaws.com/cybet.com/BettingRules"
+      },
+      {
+        "label": "Duelbits: prediction markets, read 18 September 2026",
+        "url": "https://help.duelbits.com/en/articles/13056070-duelbits-predict"
+      },
+      {
+        "label": "Roobet: prediction markets, read 18 September 2026",
+        "url": "https://help.roobet.com/en/articles/16056273-prediction-markets"
+      },
+      {
+        "label": "Toshibet: prediction markets, read 18 September 2026",
+        "url": "https://toshi.bet/"
+      }
+    ],
+    "next": [
+      {
+        "href": "/guides/kentucky-north-carolina-prediction-market-tax-bases",
+        "label": "Kentucky and North Carolina’s prediction-market tax",
+        "hint": "How two states plan to tax them."
+      },
+      {
+        "href": "/guides/connecticut-kalshi-novig-self-exclusion-list",
+        "label": "Connecticut refuses Kalshi and Novig",
+        "hint": "Why the state kept its self-exclusion list from them."
+      },
+      {
+        "href": "/guides/crypto-esports-betting-sites",
+        "label": "Esports betting compared",
+        "hint": "Which titles each sportsbook covers."
+      }
+    ]
+  },
   "crypto-casino-sponsorships": {
     "published": "2026-12-31",
     "data": "partners",
